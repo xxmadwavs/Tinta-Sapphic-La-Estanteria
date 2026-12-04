@@ -3469,6 +3469,7 @@
     "sagaName": null,
     "sagaNum": null,
     "source": "thais",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -3483,8 +3484,11 @@
     ],
     "saficlub": false,
     "safi_categories": [],
-    "thaiclub": false,
-    "thai_categories": [],
+    "thaiclub": true,
+    "thai_categories": [
+      "2026"
+    ],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -96507,7 +96511,7 @@
     "authors": [
       "C.L. Smoke"
     ],
-    "year": 2025,
+    "year": 2024,
     "cover": "https://s3.amazonaws.com/romance.io/books/large/68aeaea2cc810a27fc6f5b45.jpg",
     "synopsis": "Kadence llegó a Westhaven buscando un nuevo comienzo para sanar su pasado y esconderse de sus traumas. Sin embargo, su deseo de una vida tranquila se desmorona al conocer a Blaize, una mujer tan cruel como ardiente que desequilibra su mundo por completo.\nTras una noche de pasión desenfrenada, la indiferencia de Blaize deja a Kadence luchando por sacarla de su cabeza. Aunque el amor ya le rompió el corazón una vez, el despertar de sus sentidos la empuja hacia un destino peligroso. En esta espiral de tensión y deseo, entregarse de nuevo podría ser su salvación o su perdición absoluta.\n¿Será este amor el inicio de su nueva vida o el fuego que termine por consumirla?",
     "pages": 258,
@@ -96515,28 +96519,92 @@
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Thriller",
+      "Psicológico"
     ],
     "subgenres": [
       "Dark Romance",
       "Mafia",
       "BDSM",
-      "Small Town"
+      "Small Town",
+      "Erótica",
+      "Crimen",
+      "Queer",
+      "Familia",
+      "Autodescubrimiento",
+      "Segunda Oportunidad",
+      "Feminismo",
+      "Bisexual",
+      "Omegaverse",
+      "Magia",
+      "Sobrenatural",
+      "Poliamor"
     ],
-    "identidades": [],
-    "characters": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Artista",
+      "Camarera",
+      "Empresaria",
+      "Bailarina",
+      "Psicóloga",
+      "Bailarina exótica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmx99vyy39m9",
+        "nombre": "Blaize",
+        "profesiones": [
+          "Empresaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 32
+      },
+      {
+        "id": "pmx99vyy30wi",
+        "nombre": "Kadence",
+        "profesiones": [
+          "Camarera",
+          "Bailarina exótica"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 23
+      }
+    ],
     "dinamicas": [
       "Dominante × Sumisa",
-      "Grumpy × Sunshine"
+      "Grumpy × Sunshine",
+      "Boss × Employee",
+      "Femme × Femme",
+      "Protectora × Delicada",
+      "Feroz × Tierna"
     ],
     "tropes": [
       "Age Gap",
       "Enemies to Lovers",
       "Slow Burn",
       "Forced Proximity",
-      "Sex Toys / Juguetes Sexuales"
+      "Sex Toys / Juguetes Sexuales",
+      "Workplace Romance",
+      "Hurt/Comfort",
+      "Forbidden Love",
+      "Friends with Benefits",
+      "One Night Stand → More",
+      "Secret Relationship",
+      "Reencarnación"
     ],
-    "edad": [],
+    "edad": [
+      "25–39",
+      "New Adult (18–24)"
+    ],
     "pais_cultura": [
       "Estados Unidos"
     ],
@@ -96547,12 +96615,43 @@
         "ciudad": null,
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": "Washington aparece como referencia geográfica relacionada con la llegada de Blaize y Olivia",
+        "ciudad": "Westhaven",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Sterling Heights",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Bellevue",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Nueva York",
+        "localidad": null,
+        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
-    "tipo_mundo": null,
-    "entornos": [],
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Universidad",
+      "Ciudad"
+    ],
     "idioma_original": "Inglés",
     "pais_origen": null,
     "ambientacion": [],
@@ -96568,16 +96667,19 @@
       "Violación"
     ],
     "spicy": 5,
+    "rapidez_romance": 3,
     "formato": "Dúo",
     "adaptacion": null,
     "sagaName": "Hades Duet",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -97403,48 +97505,160 @@
     "synopsis": "Blumwald vive bajo la sombra de una antigua maldición: una monstruosa bruja habita en un castillo siniestro en el bosque y, cada generación, reclama a un habitante para no ser visto jamás. Afligida, sola y sin esperanzas de un futuro, Mina, la hija del duque, decide ofrecerse voluntaria cuando llega el momento de entregar al próximo compañero, ignorando el destino que le aguarda.\nAtrapada junto a su oscura y seductora captora, Mina empieza a desentrañar el misterio de lo que les ocurrió a los anteriores elegidos. Esta búsqueda la arrastrará al corazón de un secreto aterrador que podría ser su salvación o el final de su vida.",
     "pages": 368,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Gótico",
+      "Histórica",
+      "Drama",
+      "Horror",
+      "Aventura",
+      "Ciencia Ficción",
+      "Comedia Romántica",
+      "Dark Academia",
+      "Distopía",
+      "Misterio",
+      "Psicológico",
+      "Paranormal",
+      "Juvenil",
+      "New Adult"
     ],
     "subgenres": [
-      "Magia"
+      "Magia",
+      "Omegaverse",
+      "Poliamor",
+      "Erótica",
+      "Dark Romance",
+      "Coming of Age",
+      "Bisexual",
+      "BDSM",
+      "Bullying",
+      "Crimen",
+      "Feminismo",
+      "Interracial",
+      "Mafia",
+      "Música",
+      "Poesía",
+      "Navidad",
+      "Small Town",
+      "Viaje en el Tiempo",
+      "Universidad"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
-      "Bruja"
+      "Bruja",
+      "Herborista",
+      "Vendedora de remedios herbales",
+      "Aprende a cocinar",
+      "Lleva libros"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmx9ams2drvt",
+        "nombre": "Mina",
+        "profesiones": [
+          "Herborista",
+          "Vendedora de remedios herbales",
+          "Aprende a cocinar"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmx9ams2dkt6",
+        "nombre": "Holda",
+        "profesiones": [
+          "Bruja",
+          "Lleva libros"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
     ],
     "dinamicas": [
-      "Grumpy × Sunshine"
+      "Grumpy × Sunshine",
+      "Femme × Femme",
+      "Bruja × Mortal",
+      "Fría × Cálida",
+      "Ice Queen × Softie",
+      "Protectora × Delicada",
+      "Feroz × Tierna",
+      "Dominante × Sumisa",
+      "Top × Bottom",
+      "Switch × Switch",
+      "Jefa × Subordinada"
     ],
     "tropes": [
       "Slow Burn",
       "Enemies to Lovers",
-      "Forced Proximity"
+      "Forced Proximity",
+      "Age Gap",
+      "Hurt/Comfort",
+      "Opposites Attract",
+      "Ice Queen × Toaster Oven",
+      "Lesbian Awakening",
+      "Childhood Friends",
+      "Friends to Lovers",
+      "Found Family",
+      "Unrequited Love",
+      "Forbidden Love",
+      "Love Triangle",
+      "Only One Bed",
+      "One Night Stand → More",
+      "Friends with Benefits",
+      "Arranged Marriage",
+      "Marriage of Convenience",
+      "Road Trip",
+      "Vacation Romance",
+      "Roommates",
+      "Bodyguard / VIP",
+      "Reencarnación"
     ],
     "edad": [],
     "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Histórica",
+    "periodo": "Siglo XIX, en un contexto histórico inspirado en la unificación alemana.",
+    "tipo_mundo": "Fantasía",
+    "entornos": [
+      "Pueblo pequeño",
+      "Palacio",
+      "Ciudad"
+    ],
+    "idioma_original": null,
+    "pais_origen": [
+      "Reino Unido"
+    ],
     "ambientacion": [],
     "content_warnings": [],
     "spicy": 3,
+    "rapidez_romance": null,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": [],
-    "pais_origen": [
-      "Reino Unido"
-    ]
+    "my_rec_categories": []
   },
   {
     "id": "b_1781551642101_aont0",
@@ -97559,45 +97773,172 @@
     "synopsis": "«Si quieres bailar en la oscuridad, te dejaré que tomes la iniciativa…»\n\nSiendo una bruja sin poderes en una familia de ocultistas asesinos, Natalia sabe que no debe hacer ningún tipo de trato con una criatura sobrenatural. Pero cuando se encuentra cara a cara con la Nocnitsa que la atormenta en sus pesadillas, no puede negar que se siente tentada. Después de todo, el espíritu de las pesadillas le ofrece todo lo que ha soñado y solo pide algo sencillo a cambio: probar sus deliciosas noches.",
     "pages": 150,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Paranormal",
+      "Horror",
+      "Acción",
+      "Thriller",
+      "Misterio",
+      "New Adult",
+      "Gótico",
+      "Aventura",
+      "Biografía",
+      "Ciencia Ficción",
+      "Comedia Romántica",
+      "Dark Academia",
+      "Distopía",
+      "Ensayo",
+      "Filosofía",
+      "Histórica",
+      "Juvenil",
+      "No Ficción",
+      "Psicológico"
     ],
     "subgenres": [
-      "Magia"
+      "Magia",
+      "Erótica",
+      "Dark Romance",
+      "Queer",
+      "Sobrenatural",
+      "Autodescubrimiento",
+      "Familia",
+      "Feminismo",
+      "BDSM",
+      "Crimen",
+      "Coming Out",
+      "Música",
+      "Poesía",
+      "Mafia",
+      "GL Thai 🇹🇭",
+      "Omegaverse",
+      "Poliamor",
+      "Universidad",
+      "Small Town"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
       "Bruja",
-      "Demonio"
+      "Demonio",
+      "Bailarina",
+      "Empresaria",
+      "Profesora de mitología",
+      "Ocultismo en el ámbito universitario",
+      "Investiga criaturas sobrenaturales"
     ],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
+    "protagonistas": [
+      {
+        "id": "pmx9apx3jh6r",
+        "nombre": "Natalia",
+        "profesiones": [
+          "Profesora de mitología",
+          "Ocultismo en el ámbito universitario",
+          "Investiga criaturas sobrenaturales"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmx9apx3jo6b",
+        "nombre": "Nox",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Bruja × Mortal",
+      "Feroz × Tierna",
+      "Protectora × Delicada",
+      "Fría × Cálida",
+      "Grumpy × Sunshine",
+      "Cazadora × Monstruo"
+    ],
+    "tropes": [
+      "Conexión Mental / Bond",
+      "Hurt/Comfort",
+      "Opposites Attract",
+      "Reencarnación",
+      "Friends to Lovers",
+      "Childhood Friends",
+      "Enemies to Lovers",
+      "Forbidden Love",
+      "Friends with Benefits",
+      "Unrequited Love",
+      "Love Triangle",
+      "Age Gap",
+      "Only One Bed",
+      "One Night Stand → More",
+      "Bodyguard / VIP",
+      "Forced Proximity",
+      "Jealousy Trope",
+      "Workplace Romance"
+    ],
+    "edad": [
+      "25–39"
+    ],
     "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Pensilvania",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Club Violet",
+          "Campus universitario",
+          "Apartamento de Natalia",
+          "Bosque",
+          "Jardín",
+          "Garaje",
+          "Invernadero y salón de baile de la mansión"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Paranormal",
+    "entornos": [
+      "Universidad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
       "Estados Unidos"
     ],
     "ambientacion": [],
     "content_warnings": [],
     "spicy": 5,
+    "rapidez_romance": 4,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "Dreamers & Demons: Sapphic Monsters",
     "sagaNum": 2,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ]
+    "my_rec_categories": []
   },
   {
     "id": "b_1781552018588_njjrp",
@@ -97610,34 +97951,117 @@
     "synopsis": "Anna:\n\"Verás morir a tu verdadero amor tres veces antes de unirte a él en la muerte.\"\nHe vivido con la maldición de ese conocimiento durante años. Dado que la primera parte de esa profecía ya se ha cumplido, voy a pasar lo que me queda de vida cazando al vampiro que mató a mi novio.\nCuando me ofrece un puesto a su lado, no tiene ni idea de que me dirijo a una tumba prematura, y estoy decidida a arrastrarla conmigo.\nTan pronto como pueda dejar de pensar en ella y en lo mucho que me tienta quedarme y servirla.\n\nMarzanna:\nMi extraño ángel no me ha visitado en siglos.\nAsí que cuando aparece en mi sala del trono con sangre en la cara y odio en los ojos, estoy decidida a hacer lo que sea necesario para que se quede.\nPara que recuerde.\nPara que sea mía.",
     "pages": 150,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Gótico",
+      "Paranormal",
+      "New Adult"
     ],
     "subgenres": [
       "BDSM",
-      "Magia"
+      "Magia",
+      "Queer",
+      "Bisexual",
+      "Autodescubrimiento",
+      "Familia",
+      "Sobrenatural",
+      "Erótica",
+      "Crimen",
+      "Mitología",
+      "Feminismo",
+      "Dark Romance"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme",
+      "Lesbiana",
+      "Bisexual"
+    ],
     "characters": [
       "Vampira",
-      "Mujer Lobo",
-      "Guardaespaldas"
+      "Guardaespaldas",
+      "Agente de campo"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmx9azzgptk4",
+        "nombre": "Anna",
+        "profesiones": [
+          "Agente de campo"
+        ],
+        "identidades": [
+          "Femme",
+          "Bisexual"
+        ],
+        "edad": 32
+      },
+      {
+        "id": "pmx9b0arzekk",
+        "nombre": "Marzanna",
+        "profesiones": [
+          "Vampira"
+        ],
+        "identidades": [],
+        "edad": null
+      }
     ],
     "dinamicas": [
-      "Dominante × Sumisa"
+      "Dominante × Sumisa",
+      "Femme × Femme",
+      "Boss × Employee",
+      "Realeza × Plebeya",
+      "Vampira × Humana",
+      "Feroz × Tierna",
+      "Cazadora × Monstruo",
+      "Bruja × Mortal"
     ],
     "tropes": [
       "Age Gap",
       "Enemies to Lovers",
       "Forbidden Love",
-      "Forced Proximity"
+      "Forced Proximity",
+      "Bodyguard / VIP",
+      "Opposites Attract",
+      "Reencarnación",
+      "Conexión Mental / Bond",
+      "Destined Lovers",
+      "Found Family",
+      "Hurt/Comfort",
+      "Workplace Romance",
+      "Friends to Lovers",
+      "Childhood Friends",
+      "Love Triangle",
+      "One Night Stand → More",
+      "WhyChoose",
+      "Alpha/Beta/Omega",
+      "Arranged Marriage",
+      "Marriage of Convenience"
     ],
-    "edad": [],
+    "edad": [
+      "25–39"
+    ],
     "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Cordillera y zona montañosa donde se encuentra el Castillo Nav",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": null,
+    "periodo": null,
+    "tipo_mundo": "Paranormal",
+    "entornos": [],
+    "idioma_original": "Inglés",
+    "pais_origen": [
       "Estados Unidos"
     ],
     "ambientacion": [],
@@ -97648,21 +98072,23 @@
       "Violencia Gráfica"
     ],
     "spicy": 5,
+    "rapidez_romance": 3,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "Dreamers & Demons: Sapphic Monsters",
     "sagaNum": 3,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ]
+    "my_rec_categories": []
   },
   {
     "id": "b_1781552063211_vkint",
@@ -97675,28 +98101,158 @@
     "synopsis": "En un mundo lleno de complejidades y desafíos, dos jóvenes se encuentran inesperadamente en el camino. En medio del torbellino de dificultades que las rodea, descubren un profundo y duradero afecto mutuo, que florece en una profunda amistad. Esta historia se desarrolla como un relato conmovedor de amor y conexión, donde, en medio de la adversidad, el vínculo amoroso entre estas dos personas brilla como un faro de esperanza y alegría.",
     "pages": 192,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Aventura",
+      "Acción",
+      "Drama",
+      "Horror",
+      "Ciencia Ficción",
+      "Juvenil",
+      "YA",
+      "Contemporánea",
+      "Thriller",
+      "Gótico",
+      "Fantasía",
+      "Fantasía Urbana",
+      "Paranormal"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Queer",
+      "Coming of Age",
+      "Autodescubrimiento",
+      "Familia",
+      "Coming Out",
+      "Crimen",
+      "Dark Romance",
+      "Erótica",
+      "BDSM",
+      "Música",
+      "Universidad",
+      "Sobrenatural",
+      "Magia",
+      "Mitología",
+      "Omegaverse",
+      "Mafia",
+      "Poliamor",
+      "Segunda Oportunidad",
+      "Deporte"
+    ],
     "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
-    "pais_cultura": [],
+    "characters": [
+      "Estudiante",
+      "Recolectora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmx9alyox9s9",
+        "nombre": "Ellie",
+        "profesiones": [],
+        "identidades": [],
+        "edad": 16
+      },
+      {
+        "id": "pmx9alyoxgsw",
+        "nombre": "Cassie",
+        "profesiones": [
+          "Recolectora"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Butch × Femme",
+      "Protectora × Delicada",
+      "Feroz × Tierna"
+    ],
+    "tropes": [
+      "Friends to Lovers",
+      "Hurt/Comfort",
+      "Unrequited Love",
+      "Found Family",
+      "Childhood Friends",
+      "Forced Proximity",
+      "Love Triangle",
+      "Enemies to Lovers",
+      "Forbidden Love",
+      "Only One Bed",
+      "Friends with Benefits",
+      "One Night Stand → More",
+      "Reencarnación"
+    ],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Massachusetts",
+        "ciudad": "Boston",
+        "localidad": null,
+        "lugares": [
+          "Calles abandonadas",
+          "Edificios derruidos",
+          "Estaciones",
+          "Carreteras",
+          "Tiendas saqueadas",
+          "Viviendas abandonadas",
+          "Zonas boscosas",
+          "Campamentos improvisados"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Kansas City",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Atlanta",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Georgia",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Futurista",
+    "periodo": "Futuro postapocalíptico.",
+    "tipo_mundo": "Distópico",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": null,
+    "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": null,
+    "spicy": 0,
+    "rapidez_romance": 2,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -104345,7 +104901,7 @@
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1753931284i/239522734.jpg",
     "synopsis": "Diez años de silencio separan a Ava y Aliya. Mientras la vida de Ava se ha estancado, Aliya ha logrado el éxito editorial que ambas anhelaban. Obligadas a reencontrarse en una despedida de soltera en Londres, Ava regresa dispuesta a desenterrar la verdad sobre su intensa historia compartida. En la universidad, su conexión fue eléctrica; juntas crearon un universo literario donde las fronteras entre su trabajo y sus sentimientos se desdibujaron.\nSin embargo, el mundo real terminó por separarlas, dejando preguntas sin respuesta. Ahora, frente a frente, deberán descubrir si su vínculo fue real o solo una ficción compartida.\n¿Podrán reconciliar el pasado con sus versiones actuales o las historias que se contaron terminarán por destruirlas?",
     "pages": 320,
-    "isbn": null,
+    "isbn": "9798217179527",
     "wattpad": null,
     "ship": [],
     "genres": [
@@ -104353,10 +104909,22 @@
       "Romance",
       "YA",
       "Juvenil",
-      "New Adult"
+      "New Adult",
+      "Drama",
+      "Psicológico"
     ],
     "subgenres": [
-      "Interracial"
+      "Interracial",
+      "Queer",
+      "Autodescubrimiento",
+      "Coming of Age",
+      "Familia",
+      "Universidad",
+      "Feminismo",
+      "Bisexual",
+      "GL Thai 🇹🇭",
+      "Omegaverse",
+      "Mafia"
     ],
     "identidades": [
       "Masc",
@@ -104365,10 +104933,35 @@
     "characters": [
       "Estudiante",
       "Camarera",
-      "Escritora"
+      "Escritora",
+      "Profesional de gestión cultural"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmx99en5yc2h",
+        "nombre": "Ava",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 19
+      },
+      {
+        "id": "pmx99en5y49i",
+        "nombre": "Aliya",
+        "profesiones": [
+          "Profesional de gestión cultural"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 20
+      }
     ],
     "dinamicas": [
-      "Masc × Femme"
+      "Masc × Femme",
+      "Femme × Femme",
+      "Introvertida × Extrovertida"
     ],
     "tropes": [
       "Childhood Friends",
@@ -104377,7 +104970,11 @@
       "Jealousy Trope",
       "Forbidden Love",
       "Hurt/Comfort",
-      "Secret Relationship"
+      "Secret Relationship",
+      "Lesbian Awakening",
+      "Workplace Romance",
+      "Friends with Benefits",
+      "Only One Bed"
     ],
     "edad": [
       "New Adult (18–24)"
@@ -104412,24 +105009,32 @@
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
-    "entornos": [],
-    "idioma_original": "Inglés",
+    "entornos": [
+      "Universidad",
+      "Hospital",
+      "Librería",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
     "pais_origen": [
       "Bangladés"
     ],
     "ambientacion": [],
     "content_warnings": [],
     "spicy": 3,
+    "rapidez_romance": null,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "asian",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -104891,32 +105496,167 @@
     "synopsis": "Helena Richards es la presentadora más controlada de la televisión, pero su mundo se tambalea al escuchar una voz familiar en su auricular. Su nueva productora ejecutiva es Valerie Clark, la ex que la abandonó hace trece años. Val asegura haber aceptado el puesto por dinero, pero en realidad empieza a comprender el error que cometió al marcharse.\nNoche tras noche, las instrucciones de Val resuenan en la cabeza de Helena de forma íntima, desenterrando recuerdos dolorosos y una pasión que creía enterrada. Mientras el público ve una transmisión impecable en directo, detrás de las cámaras Helena se desmorona ante una atracción que amenaza con devorarlas.",
     "pages": 269,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
-      "Romance"
+      "Romance",
+      "Drama",
+      "Thriller",
+      "Comedia Romántica",
+      "Dark Academia",
+      "New Adult",
+      "YA"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Dark Romance",
+      "Queer",
+      "Segunda Oportunidad",
+      "Autodescubrimiento",
+      "Familia",
+      "Feminismo",
+      "Bisexual",
+      "Coming of Age",
+      "Crimen",
+      "Universidad",
+      "Poliamor",
+      "Erótica",
+      "Mafia",
+      "Omegaverse",
+      "Magia",
+      "Sobrenatural"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Reportera / Periodista",
+      "Empresaria",
+      "Periodista",
+      "Presentadora de noticias de televisión",
+      "Periodista documental, periodista de investigación",
+      "Productora ejecutiva de televisión"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmx9a3pg6i05",
+        "nombre": "Helena",
+        "profesiones": [
+          "Periodista",
+          "Presentadora de noticias de televisión"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 22
+      },
+      {
+        "id": "pmx9a3pg6mhr",
+        "nombre": "Valerie",
+        "profesiones": [
+          "Periodista documental, periodista de investigación",
+          "Productora ejecutiva de televisión"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 22
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Ice Queen × Softie",
+      "Fría × Cálida",
+      "Caos × Control",
+      "Jefa × Subordinada",
+      "Boss × Employee",
+      "Introvertida × Extrovertida",
+      "Feroz × Tierna",
+      "Protectora × Delicada"
+    ],
     "tropes": [
       "Forced Proximity",
-      "Second Chance Romance"
+      "Second Chance Romance",
+      "Age Gap",
+      "Slow Burn",
+      "Workplace Romance",
+      "Ice Queen × Toaster Oven",
+      "Friends to Lovers",
+      "Strangers to Lovers",
+      "One Night Stand → More",
+      "Secret Relationship",
+      "Forbidden Love",
+      "Enemies to Lovers",
+      "Love Triangle",
+      "Marriage of Convenience",
+      "Friends with Benefits",
+      "Rich / Poor Romance",
+      "Hurt/Comfort",
+      "Reencarnación"
     ],
-    "edad": [],
-    "pais_cultura": [],
+    "edad": [
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Virginia y Washington D",
+        "ciudad": "Washington DC",
+        "localidad": null,
+        "lugares": [
+          "Alepo",
+          "Kabul",
+          "Juárez y Mogadiscio. Se mencionan",
+          "Yemen y Siria",
+          "Vinculadas a sus documentales e investigaciones. No se confirma que todos los reportajes se desarrollaran mediante estancias presenciales"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Fredericksburg",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Virginia",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Universidad",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": null,
+    "spicy": 4,
+    "rapidez_romance": 2,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -106588,28 +107328,121 @@
     "synopsis": "Sigue a nuestra protagonista mientras asume un papel fundamental en el Dharmstapna. ¿Con qué facción se aliará, con los Kauravas o con los Pandavas? ¿Ayudará a los Pandavas a reunirse con su miembro mayor? ¿Participará en la reconciliación de Radha y Krishna? ¿Encontrará el amor y, de ser así, con quién? ¿Es realmente descendiente de Shiva y Parvati? Sé testigo de cómo nuestra protagonista rompe todas las barreras y apoya a su hermano menor.",
     "pages": 321,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Fantasía",
+      "Acción",
+      "Aventura",
+      "Drama",
+      "Gótico",
+      "Histórica",
+      "Juvenil",
+      "Ciencia Ficción",
+      "Distopía",
+      "Paranormal",
+      "Comedia Romántica",
+      "Contemporánea",
+      "Thriller"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Magia",
+      "Mitología",
+      "Autodescubrimiento",
+      "Familia",
+      "Coming of Age",
+      "Feminismo",
+      "Música",
+      "Sobrenatural",
+      "Queer",
+      "Erótica",
+      "BDSM",
+      "Dark Romance",
+      "Mafia",
+      "Omegaverse",
+      "Poliamor",
+      "Crimen",
+      "Universidad",
+      "Deporte",
+      "Poesía",
+      "Navidad",
+      "Small Town",
+      "Viaje en el Tiempo"
+    ],
     "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
+    "characters": [
+      "Psicóloga",
+      "Psicóloga clínica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmx9ap0bkrr9",
+        "nombre": "Hastinapur",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmx9ap0bkyyu",
+        "nombre": "Bhagirathi",
+        "profesiones": [
+          "Psicóloga clínica"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Bruja × Mortal"
+    ],
+    "tropes": [
+      "Reencarnación",
+      "Found Family",
+      "Friends to Lovers",
+      "Enemies to Lovers",
+      "Forbidden Love",
+      "Hurt/Comfort",
+      "Destined Lovers",
+      "Coming Out tardío",
+      "Love Triangle",
+      "Only One Bed",
+      "One Night Stand → More",
+      "Friends with Benefits",
+      "Marriage of Convenience",
+      "Road Trip",
+      "Roommates",
+      "Workplace Romance",
+      "Alpha/Beta/Omega",
+      "WhyChoose"
+    ],
+    "edad": [
+      "25–39"
+    ],
     "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": null,
+    "periodo": "Dwapara Yuga, época mítica del Mahabharata.",
+    "tipo_mundo": "Fantasía",
+    "entornos": [],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": null,
+    "spicy": 0,
+    "rapidez_romance": 0,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -107107,7 +107940,9 @@
       "Romance",
       "Contemporánea",
       "Comedia Romántica",
-      "Drama"
+      "Drama",
+      "Psicológico",
+      "Dark Academia"
     ],
     "subgenres": [
       "Dark Romance",
@@ -107115,35 +107950,120 @@
       "Música",
       "Bullying",
       "Autodescubrimiento",
-      "Familia"
+      "Familia",
+      "BDSM",
+      "Erótica",
+      "Universidad",
+      "Bisexual",
+      "Coming of Age",
+      "Mafia",
+      "Omegaverse",
+      "Magia",
+      "Sobrenatural",
+      "Poliamor"
     ],
     "identidades": [
       "Masc",
-      "Femme"
+      "Femme",
+      "Butch",
+      "Lesbiana"
     ],
-    "characters": [],
+    "characters": [
+      "Tatuadora",
+      "Música",
+      "Perforadora corporal profesional",
+      "Baterista",
+      "Trabajadora de un refugio de animales",
+      "Videojuegos"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmx99xl07gai",
+        "nombre": "Remy",
+        "profesiones": [
+          "Perforadora corporal profesional",
+          "Baterista"
+        ],
+        "identidades": [
+          "Butch",
+          "Lesbiana"
+        ],
+        "edad": 24
+      },
+      {
+        "id": "pmx99xl078kj",
+        "nombre": "Fauna",
+        "profesiones": [
+          "Trabajadora de un refugio de animales",
+          "Videojuegos"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 22
+      }
+    ],
     "dinamicas": [
       "Grumpy × Sunshine",
       "Dominante × Sumisa",
-      "Masc × Femme"
+      "Masc × Femme",
+      "Butch × Femme",
+      "Top × Bottom",
+      "Caos × Control",
+      "Feroz × Tierna",
+      "Protectora × Delicada"
     ],
     "tropes": [
       "Forbidden Love",
       "Fake Relationship",
       "Secret Relationship",
       "Opposites Attract",
-      "Jealousy Trope"
+      "Jealousy Trope",
+      "Love Triangle",
+      "Friends to Lovers",
+      "Strangers to Lovers",
+      "One Night Stand → More",
+      "Sex Toys / Juguetes Sexuales",
+      "Age Gap",
+      "Workplace Romance",
+      "Slow Burn",
+      "Enemies to Lovers",
+      "Childhood Friends",
+      "Roommates",
+      "Reencarnación"
     ],
-    "edad": [],
+    "edad": [
+      "New Adult (18–24)"
+    ],
     "pais_cultura": [
       "Estados Unidos"
     ],
-    "ubicaciones": [],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Apartamento compartido de los gemelos Monroe",
+          "Estudio de tatuajes",
+          "Centro comercial",
+          "Sala recreativa Mall Ratz",
+          "Cine",
+          "Casa familiar de los Monroe",
+          "Refugio de animales",
+          "Casa del árbol",
+          "Residencia de ancianos Sunny Side y universidad"
+        ]
+      }
+    ],
     "epoca": "Contemporánea",
     "periodo": null,
-    "tipo_mundo": null,
-    "entornos": [],
-    "idioma_original": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Universidad"
+    ],
+    "idioma_original": "Inglés",
     "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [
@@ -107151,17 +108071,19 @@
       "Abuso Sexual"
     ],
     "spicy": 5,
-    "rapidez_romance": 3,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
