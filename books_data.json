@@ -94361,20 +94361,54 @@
       "Familia",
       "Autodescubrimiento",
       "Coming Out",
-      "Erótica"
+      "Feminismo"
     ],
     "identidades": [
       "Femme",
-      "Masc"
+      "Masc",
+      "Butch",
+      "Lesbiana"
     ],
     "characters": [
       "Madre Soltera",
-      "Artista"
+      "Artista",
+      "Manitas profesional",
+      "Trabajadora de mantenimiento",
+      "Reparaciones domésticas",
+      "Abogado",
+      "Socio de un bufete de abogados"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxatn8lklca",
+        "nombre": "Sam",
+        "profesiones": [
+          "Manitas profesional",
+          "Trabajadora de mantenimiento",
+          "Reparaciones domésticas"
+        ],
+        "identidades": [
+          "Butch",
+          "Lesbiana"
+        ],
+        "edad": 37
+      },
+      {
+        "id": "pmxatn8lkcig",
+        "nombre": "Gillian",
+        "profesiones": [],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
     ],
     "dinamicas": [
       "Masc × Femme",
       "Rich × Poor",
-      "Butch × Femme"
+      "Butch × Femme",
+      "Switch × Switch"
     ],
     "tropes": [
       "Opposites Attract",
@@ -94382,7 +94416,11 @@
       "Strangers to Lovers",
       "One Night Stand → More",
       "Hurt/Comfort",
-      "Sex Toys / Juguetes Sexuales"
+      "Sex Toys / Juguetes Sexuales",
+      "Jealousy Trope",
+      "Coming Out tardío",
+      "Found Family",
+      "Slow Burn"
     ],
     "edad": [
       "25–39"
@@ -94405,29 +94443,15 @@
           "Casa de Victoria",
           "Zoológico de Springfield",
           "Trattoria",
-          "L’Aubergine"
+          "L’Aubergine",
+          "Apartamento de los Wallace",
+          "Viviendas de clientes de Sam",
+          "Domicilio de Gillian",
+          "Cafeterías",
+          "Restaurantes",
+          "Tiendas",
+          "Parque y zona comercial de Springfield"
         ]
-      },
-      {
-        "pais": "Estados Unidos",
-        "region": null,
-        "ciudad": "No se confirma una segunda ciudad visitada",
-        "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Estados Unidos",
-        "region": null,
-        "ciudad": "Boston aparece",
-        "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Estados Unidos",
-        "region": null,
-        "ciudad": "no es una localización principal de la acción presente",
-        "localidad": null,
-        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
@@ -94440,18 +94464,20 @@
     "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 5,
+    "spicy": 4,
     "rapidez_romance": 3,
     "formato": "Dúo",
     "adaptacion": null,
     "sagaName": "The Springfield Romance",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -94476,28 +94502,68 @@
       "Thriller",
       "Psicológico",
       "Drama",
-      "Acción"
+      "Acción",
+      "Contemporánea",
+      "Fantasía"
     ],
     "subgenres": [
       "Crimen",
       "Queer",
-      "Familia"
+      "Familia",
+      "Erótica",
+      "Feminismo"
     ],
-    "identidades": [],
+    "identidades": [
+      "Lesbiana",
+      "Femme"
+    ],
     "characters": [
       "Policía",
-      "Detective"
+      "Detective",
+      "Detective de policía"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxaw8bxxrmv",
+        "nombre": "Sali",
+        "profesiones": [],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxaw8bxx107",
+        "nombre": "Maggie",
+        "profesiones": [
+          "Detective de policía"
+        ],
+        "identidades": [
+          "Lesbiana",
+          "Femme"
+        ],
+        "edad": null
+      }
     ],
     "dinamicas": [
-      "Feroz × Tierna"
+      "Feroz × Tierna",
+      "Femme × Femme",
+      "Masc × Femme",
+      "Dominante × Sumisa"
     ],
     "tropes": [
       "Workplace Romance",
       "Hurt/Comfort",
-      "Forced Proximity"
+      "Forced Proximity",
+      "Friends to Lovers",
+      "Enemies to Lovers",
+      "One Night Stand → More",
+      "Love Triangle",
+      "Found Family"
     ],
     "edad": [
-      "25–39"
+      "25–39",
+      "+40"
     ],
     "pais_cultura": [
       "Estados Unidos"
@@ -94507,6 +94573,13 @@
         "pais": "Estados Unidos",
         "region": null,
         "ciudad": "Tacoma",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": "Washington",
+        "ciudad": null,
         "localidad": null,
         "lugares": []
       }
@@ -94528,11 +94601,13 @@
     "sagaName": "Four Point Trilogy",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -94558,27 +94633,91 @@
       "Psicológico",
       "Drama",
       "Acción",
-      "Contemporánea"
+      "Contemporánea",
+      "Paranormal",
+      "Fantasía",
+      "Horror",
+      "Comedia Romántica"
     ],
     "subgenres": [
       "Crimen",
       "Queer",
       "Familia",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "BDSM",
+      "Coming Out",
+      "Bisexual",
+      "Erótica",
+      "Mafia",
+      "Omegaverse",
+      "Magia",
+      "Segunda Oportunidad",
+      "Dark Romance",
+      "Deporte",
+      "Universidad"
     ],
-    "identidades": [],
+    "identidades": [
+      "Lesbiana",
+      "Femme"
+    ],
     "characters": [
       "Detective",
-      "Policía"
+      "Homicidios",
+      "Enfermera"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmxawlysp8zw",
+        "nombre": "Sali",
+        "profesiones": [
+          "Homicidios"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxawlysprmo",
+        "nombre": "Maggie",
+        "profesiones": [
+          "Detective"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Caos × Control",
+      "Femme × Femme",
+      "Dominante × Sumisa",
+      "Protectora × Delicada",
+      "Veterana × Novata"
+    ],
     "tropes": [
       "Hurt/Comfort",
-      "Forced Proximity"
+      "Forced Proximity",
+      "Found Family",
+      "Strangers to Lovers",
+      "Workplace Romance",
+      "Friends to Lovers",
+      "Enemies to Lovers",
+      "Slow Burn",
+      "Second Chance Romance",
+      "One Night Stand → More",
+      "Love Triangle",
+      "Secret Relationship",
+      "Marriage of Convenience",
+      "Only One Bed",
+      "Opposites Attract",
+      "Soulmates",
+      "Sex Toys / Juguetes Sexuales",
+      "Reencarnación"
     ],
-    "edad": [
-      "25–39"
-    ],
+    "edad": [],
     "pais_cultura": [
       "Estados Unidos"
     ],
@@ -94604,6 +94743,13 @@
         "ciudad": "Lynden",
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": "Grays Harbor",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
@@ -94617,18 +94763,20 @@
     "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 5,
+    "spicy": 3,
     "rapidez_romance": 3,
     "formato": "Trilogía",
     "adaptacion": null,
     "sagaName": "Four Point Trilogy",
     "sagaNum": 2,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -94653,26 +94801,81 @@
       "Thriller",
       "Psicológico",
       "Drama",
-      "Acción"
+      "Acción",
+      "Contemporánea",
+      "Paranormal",
+      "Fantasía",
+      "Horror",
+      "Gótico",
+      "New Adult",
+      "Comedia Romántica"
     ],
     "subgenres": [
       "Crimen",
       "Queer",
       "Familia",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "BDSM",
+      "Bisexual",
+      "Erótica",
+      "Magia"
     ],
-    "identidades": [],
+    "identidades": [
+      "Lesbiana",
+      "Femme",
+      "Bisexual"
+    ],
     "characters": [
-      "Detective"
+      "Detective",
+      "Investigadora",
+      "Jubilada de la policía"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmxawg83rkat",
+        "nombre": "Sali",
+        "profesiones": [
+          "Jubilada de la policía"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxawg83rrt3",
+        "nombre": "Maggie",
+        "profesiones": [
+          "Jubilada de la policía"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Caos × Control",
+      "Femme × Femme",
+      "Dominante × Sumisa",
+      "Protectora × Delicada",
+      "Feroz × Tierna"
+    ],
     "tropes": [
       "Hurt/Comfort",
-      "Forced Proximity"
+      "Forced Proximity",
+      "Found Family",
+      "Workplace Romance",
+      "Friends to Lovers",
+      "Enemies to Lovers",
+      "One Night Stand → More",
+      "Only One Bed",
+      "Love Triangle",
+      "Opposites Attract",
+      "Sex Toys / Juguetes Sexuales"
     ],
-    "edad": [
-      "25–39"
-    ],
+    "edad": [],
     "pais_cultura": [
       "Estados Unidos"
     ],
@@ -94699,6 +94902,13 @@
         "ciudad": "Hawái",
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": "Área de Grays Harbor y zona metropolitana de Seattle",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
@@ -94712,18 +94922,20 @@
     "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 5,
+    "spicy": 4,
     "rapidez_romance": null,
     "formato": "Trilogía",
     "adaptacion": null,
     "sagaName": "Four Point Trilogy",
     "sagaNum": 3,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -97671,22 +97883,110 @@
     "synopsis": "¿Qué anhelas, Lenore?\n\nLenore es la esposa del magnate del acero Henry, pero tras diez años de matrimonio, la relación se ha deteriorado y no ha llegado ningún hijo para llenar el vacío que los separa. Las ambiciones de Henry los llevan fuera de Londres, a la imponente mansión Nethershaw en el campo, donde Henry planea organizar una cacería con la alta sociedad. Lenore guarda un terrible secreto de la última vez que su marido cazó, y aunque nunca hablan de ello, los atormenta hasta el día de hoy.\n\nLos preparativos para el evento dan un giro inesperado cuando un accidente de carruaje cerca de su remoto hogar trae a la misteriosa Carmilla a la vida de Lenore. Carmilla, débil y pálida durante el día, pero vibrante por la noche; Carmilla, que despierta un hambre profunda en Lenore. Pronto, las muchachas de los pueblos cercanos comienzan a enfermar antes de ser consumidas por un hambre sangrienta.\n\nDividida entre recuperar el afecto de su marido y la creciente presencia de Carmilla, Lenore comienza a desentrañar su pasado y, al hacerlo, descubre una oscuridad en su hogar que la pondrá en grave peligro...",
     "pages": 336,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
       "Horror",
       "Misterio",
-      "Romance"
+      "Romance",
+      "Gótico",
+      "Paranormal",
+      "Histórica",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
+    "subgenres": [
+      "Sobrenatural",
+      "Familia",
+      "Erótica",
+      "Dark Romance",
+      "BDSM"
+    ],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
       "Vampira"
     ],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
+    "protagonistas": [
+      {
+        "id": "pmxatji94ub1",
+        "nombre": "Lenore",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 30
+      },
+      {
+        "id": "pmxatji94wdh",
+        "nombre": "Carmilla",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Vampira × Humana",
+      "Caos × Control",
+      "Feroz × Tierna",
+      "Fría × Cálida",
+      "Protectora × Delicada",
+      "Dominante × Sumisa",
+      "Cazadora × Monstruo",
+      "Bruja × Mortal",
+      "Realeza × Plebeya"
+    ],
+    "tropes": [
+      "Opposites Attract",
+      "Hurt/Comfort",
+      "Enemies to Lovers",
+      "Age Gap",
+      "Forbidden Love",
+      "Love Triangle",
+      "Jealousy Trope",
+      "Conexión Mental / Bond",
+      "Destined Lovers",
+      "Reencarnación",
+      "Friends to Lovers",
+      "Childhood Friends",
+      "Friends with Benefits",
+      "One Night Stand → More",
+      "Only One Bed",
+      "Forced Proximity",
+      "Revenge Romance",
+      "Marriage of Convenience"
+    ],
+    "edad": [
+      "25–39"
+    ],
     "pais_cultura": [
+      "Reino Unido"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Reino Unido",
+        "region": "Peak District",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Sheffield",
+          "Hathersage",
+          "Nethershaw y los caminos y páramos del Peak District. Londres forma parte de la vida anterior de Lenore y Henry"
+        ]
+      }
+    ],
+    "epoca": "Victoriana",
+    "periodo": null,
+    "tipo_mundo": "Realista con elementos sobrenaturales",
+    "entornos": [
+      "Campo"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
       "Reino Unido"
     ],
     "ambientacion": [],
@@ -97696,21 +97996,23 @@
       "Muerte"
     ],
     "spicy": 3,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": [],
-    "pais_origen": [
-      "Reino Unido"
-    ]
+    "my_rec_categories": []
   },
   {
     "id": "b_1781551718012_qvwke",
@@ -97722,45 +98024,126 @@
     "cover": "https://s3.amazonaws.com/romance.io/books/large/61f252a377663e0e1b45135b.jpg",
     "synopsis": "Nadezhda huye del peligroso culto sobrenatural de su familia para refugiarse en una cabaña aislada al borde de una reserva pantanosa, un legado de su abuela. Sin embargo, pronto descubre que la casa no es lo único que ha heredado: una antigua kikimora, la criatura mitológica que siguió a sus antepasados desde Ucrania, habita en el pantano y reclama una ofrenda.\nA medida que se desvanece el terror de las viejas leyendas, Nadezhda se siente irremediablemente atraída por el ser que acecha en el agua. Dispuesta a desafiar su instinto de huir, decidirá arriesgarlo todo para entregarse al monstruo más hermoso y descubrir que la criatura de sus pesadillas es la mujer de sus sueños.",
     "pages": 104,
-    "isbn": null,
+    "isbn": "9798416958879",
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Paranormal",
+      "Horror",
+      "Drama",
+      "Gótico"
     ],
     "subgenres": [
-      "Magia"
+      "Magia",
+      "Familia",
+      "Sobrenatural",
+      "Mafia"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
-      "Bruja"
+      "Bruja",
+      "Artista",
+      "Artista visual",
+      "Pintora"
     ],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
+    "protagonistas": [
+      {
+        "id": "pmxati9emwk3",
+        "nombre": "Nadezhda",
+        "profesiones": [
+          "Artista visual",
+          "Pintora"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxati9emqo7",
+        "nombre": "Mora",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Vampira × Humana",
+      "Bruja × Mortal",
+      "Hada × Humana",
+      "Cazadora × Monstruo",
+      "Protectora × Delicada",
+      "Feroz × Tierna",
+      "Dominante × Sumisa"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Opposites Attract",
+      "Hurt/Comfort",
+      "Enemies to Lovers",
+      "Conexión Mental / Bond",
+      "Found Family",
+      "Forbidden Love",
+      "Forced Proximity",
+      "Friends to Lovers",
+      "Childhood Friends",
+      "One Night Stand → More",
+      "Love Triangle",
+      "Workplace Romance",
+      "Revenge Romance"
+    ],
+    "edad": [
+      "+40"
+    ],
     "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Florida",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Paranormal",
+    "entornos": [
+      "Restaurante"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
       "Estados Unidos"
     ],
     "ambientacion": [],
     "content_warnings": [],
     "spicy": 4,
+    "rapidez_romance": 4,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "Dreamers & Demons: Sapphic Monsters",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ]
+    "my_rec_categories": []
   },
   {
     "id": "b_1781551853413_c9e8m",
@@ -105923,32 +106306,139 @@
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1767762583i/243155955.jpg",
     "synopsis": "En un régimen tiránico donde un aborto espontáneo es considerado un crimen, Abaddon Ordell es condenada a nueve años en la brutal prisión de Dream Stone. Rodeada de reclusas agresivas, guardias misóginos y una alcaidesa despiadada, Abaddon lucha contra el dolor de su pérdida y una furia incontenible hacia el sistema opresor que destruyó su vida.\nCuando todo parece perdido, una aliada inesperada le ofrece el amor y la fuerza necesarios para resistir en la oscuridad, aunque confiar en ella sea un juego peligroso. A medida que los riesgos aumentan, Abaddon planea asesinar a los líderes del régimen. Si sobrevive, demostrará que el sistema puede ser destruido; si fracasa, la tiranía ganará para siempre.",
     "pages": 272,
-    "isbn": null,
+    "isbn": "9781970289138",
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Ciencia Ficción",
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Distopía",
+      "Acción",
+      "Aventura",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
-    "pais_cultura": [],
+    "subgenres": [
+      "BDSM",
+      "Feminismo",
+      "Queer",
+      "Crimen",
+      "Familia",
+      "Autodescubrimiento"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Profesora",
+      "Florista",
+      "Profesora de secundaria",
+      "Asesina profesional Äzé",
+      "Oficial penitenciario"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxatl7gtqkc",
+        "nombre": "Abaddon",
+        "profesiones": [
+          "Profesora de secundaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 27
+      },
+      {
+        "id": "pmxatl7gtblc",
+        "nombre": "Kila",
+        "profesiones": [
+          "Asesina profesional Äzé",
+          "Florista"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxatl7gt5f7",
+        "nombre": "Benedict",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxatl7gtkcj",
+        "nombre": "Zaru",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxatl7gttww",
+        "nombre": "Manson",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxatl7gtb84",
+        "nombre": "Trevor",
+        "profesiones": [
+          "Oficial penitenciario"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Forced Proximity",
+      "Found Family",
+      "Hurt/Comfort",
+      "Slow Burn",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Futurista",
+    "periodo": "Futuro distópico y especulativo, posterior a la Fusión entre la humanidad y otras especies humanoides.",
+    "tipo_mundo": "Ciencia ficción",
+    "entornos": [],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": null,
-    "formato": null,
+    "spicy": 3,
+    "rapidez_romance": 1,
+    "formato": "Saga",
     "adaptacion": null,
-    "sagaName": null,
+    "sagaName": "Dark Stars",
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -105956,7 +106446,7 @@
   },
   {
     "id": "b_1781858155676_g3jn9",
-    "title": "Sun-Kissed Fangs: A Steamy Sapphic Vampire Romance",
+    "title": "Sun-Kissed Fangs",
     "authors": [
       "Rawnie Sabor"
     ],
@@ -105973,30 +106463,88 @@
       "Contemporánea",
       "Fantasía",
       "Acción",
-      "Drama"
+      "Drama",
+      "Fantasía Urbana",
+      "Comedia Romántica",
+      "Histórica"
     ],
     "subgenres": [
       "BDSM",
       "Queer",
       "Sobrenatural",
       "Familia",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "Magia",
+      "Bisexual"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme",
+      "Bisexual",
+      "Lesbiana"
+    ],
     "characters": [
       "Vampira",
       "Mujer Lobo",
       "Cambiaformas",
-      "Camarera"
+      "Camarera",
+      "Bailarina",
+      "Bailarina erótica",
+      "Stripper en un club de striptease",
+      "Gerente",
+      "Trabajadora de entretenimiento para adultos",
+      "Bailarina de barra",
+      "Artista de club"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxaw5oo1h48",
+        "nombre": "Harper",
+        "profesiones": [
+          "Bailarina erótica",
+          "Stripper en un club de striptease"
+        ],
+        "identidades": [
+          "Femme",
+          "Bisexual"
+        ],
+        "edad": 25
+      },
+      {
+        "id": "pmxaw5oo2rbi",
+        "nombre": "Maya",
+        "profesiones": [
+          "Vampira"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
     ],
     "dinamicas": [
-      "Vampira × Humana"
+      "Vampira × Humana",
+      "Femme × Femme",
+      "Dominante × Sumisa",
+      "Switch × Switch",
+      "Butch × Femme"
     ],
     "tropes": [
       "Strangers to Lovers",
       "Hurt/Comfort",
       "Found Family",
-      "Forced Proximity"
+      "Forced Proximity",
+      "Friends to Lovers",
+      "Workplace Romance",
+      "Conexión Mental / Bond",
+      "Age Gap",
+      "Enemies to Lovers",
+      "One Night Stand → More",
+      "Love Triangle",
+      "Jealousy Trope",
+      "Only One Bed",
+      "Vacation Romance",
+      "Bodyguard / VIP"
     ],
     "edad": [
       "25–39"
@@ -106044,17 +106592,19 @@
     "ambientacion": [],
     "content_warnings": [],
     "spicy": 5,
-    "rapidez_romance": 3,
+    "rapidez_romance": 4,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "Court of Chains",
     "sagaNum": 4,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -106082,14 +106632,49 @@
       "Queer",
       "Familia",
       "Autodescubrimiento",
-      "Erótica"
+      "Erótica",
+      "BDSM",
+      "Feminismo"
     ],
-    "identidades": [],
-    "characters": [],
-    "protagonistas": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Directora de Operaciones en L&O Marketing",
+      "Niñera profesional"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxatlzmv6d7",
+        "nombre": "Eliza",
+        "profesiones": [
+          "Directora de Operaciones en L&O Marketing"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxatlzmvbp1",
+        "nombre": "Rowyn",
+        "profesiones": [
+          "Niñera profesional"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
     "dinamicas": [
       "Boss × Employee",
-      "Switch × Switch"
+      "Switch × Switch",
+      "Femme × Femme",
+      "Caos × Control",
+      "Fría × Cálida",
+      "Ice Queen × Sunshine",
+      "Seria × Divertida"
     ],
     "tropes": [
       "Age Gap",
@@ -106099,7 +106684,9 @@
       "Hurt/Comfort",
       "Opposites Attract",
       "Sex Toys / Juguetes Sexuales",
-      "Forbidden Love"
+      "Forbidden Love",
+      "Strangers to Lovers",
+      "Slow Burn"
     ],
     "edad": [
       "+40",
@@ -106139,11 +106726,13 @@
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -106160,33 +106749,85 @@
     "synopsis": "Tras descubrir la infidelidad de su novia de diez años, el mundo de Maya Vega se derrumba en silencio. Decidida a escapar de sus rutinas y su futuro roto, se deja arrastrar a Cartagena por Liv, su mejor amiga y la única persona capaz de mantenerla a salvo. Maya se convence de que solo será un viaje de sol, distancia y recuperación.\nSin embargo, la proximidad forzada en una habitación con una sola cama cambia las reglas del juego. Bajo el calor tropical, Liv empieza a mirarla de otra manera, desenterrando un sentimiento contenido durante años. En este viaje de vacaciones a fuego lento, Maya descubrirá que perderlo todo la ha hecho libre para desear a la persona correcta.",
     "pages": 295,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
-      "Romance"
+      "Romance",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Queer",
+      "Autodescubrimiento"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Fotógrafa profesional"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxatk7f19ht",
+        "nombre": "Maya",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 32
+      },
+      {
+        "id": "pmxatk7f1n86",
+        "nombre": "Liv",
+        "profesiones": [
+          "Fotógrafa profesional"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Caos × Control"
+    ],
     "tropes": [
       "Forced Proximity",
       "Friends to Lovers",
-      "Slow Burn"
+      "Slow Burn",
+      "Only One Bed",
+      "Vacation Romance",
+      "Love Triangle",
+      "Jealousy Trope"
     ],
-    "edad": [],
+    "edad": [
+      "25–39"
+    ],
     "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": null,
+    "spicy": 3,
+    "rapidez_romance": 1,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -106216,16 +106857,52 @@
       "Familia",
       "Autodescubrimiento",
       "Coming Out",
-      "Erótica"
+      "Erótica",
+      "Mafia",
+      "Omegaverse"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme",
+      "Lesbiana",
+      "Atracción romántica",
+      "Sexual hacia mujeres"
+    ],
     "characters": [
       "Deportista",
-      "Abogada"
+      "Abogada",
+      "Ojeadora de béisbol"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxato1pd2q8",
+        "nombre": "Abby",
+        "profesiones": [
+          "Ojeadora de béisbol"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana",
+          "Atracción romántica",
+          "Sexual hacia mujeres"
+        ],
+        "edad": 20
+      },
+      {
+        "id": "pmxato1pdvj2",
+        "nombre": "Kate",
+        "profesiones": [],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
     ],
     "dinamicas": [
       "Caos × Control",
-      "Femme × Femme"
+      "Femme × Femme",
+      "Butch × Femme",
+      "Rich × Poor"
     ],
     "tropes": [
       "Friends to Lovers",
@@ -106235,7 +106912,16 @@
       "Secret Relationship",
       "Forbidden Love",
       "Hurt/Comfort",
-      "Opposites Attract"
+      "Opposites Attract",
+      "Forced Proximity",
+      "Jealousy Trope",
+      "Coming Out tardío",
+      "Found Family",
+      "Lesbian Awakening",
+      "Bi Awakening",
+      "Enemies to Lovers",
+      "Love Triangle",
+      "WhyChoose"
     ],
     "edad": [
       "New Adult (18–24)",
@@ -106250,7 +106936,20 @@
         "region": null,
         "ciudad": "Hood River",
         "localidad": null,
-        "lugares": []
+        "lugares": [
+          "Insley University",
+          "Campo de sóftbol",
+          "Casa azul donde viven Kate y sus compañeras",
+          "Campus",
+          "Granja familiar de Kate",
+          "Instalaciones deportivas",
+          "Juzgados",
+          "Bufete Cortell & Griffin",
+          "Hoteles",
+          "Aeropuertos",
+          "Iglesias",
+          "Estadios profesionales"
+        ]
       },
       {
         "pais": "Estados Unidos",
@@ -106272,27 +106971,15 @@
         "ciudad": "Tokio",
         "localidad": null,
         "lugares": []
-      },
-      {
-        "pais": "Estados Unidos",
-        "region": null,
-        "ciudad": "Puerto Rico",
-        "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Zambia",
-        "region": null,
-        "ciudad": null,
-        "localidad": null,
-        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
     "entornos": [
-      "Ciudad"
+      "Ciudad",
+      "Universidad",
+      "Campo"
     ],
     "idioma_original": "Inglés",
     "pais_origen": null,
@@ -106305,11 +106992,13 @@
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -106340,16 +107029,73 @@
       "Crimen",
       "Queer",
       "Dark Romance",
-      "Familia"
+      "Familia",
+      "BDSM",
+      "Bisexual"
     ],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "identidades": [
+      "Femme",
+      "Queer",
+      "Butch",
+      "Sexual con Lee"
+    ],
+    "characters": [
+      "Detective",
+      "Periodista",
+      "Trabajadora de la construcción"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxatowpe8xd",
+        "nombre": "Lee",
+        "profesiones": [
+          "Periodista"
+        ],
+        "identidades": [
+          "Femme",
+          "Queer"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxatowpelq0",
+        "nombre": "Morgan",
+        "profesiones": [
+          "Trabajadora de la construcción"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": 29
+      }
+    ],
+    "dinamicas": [
+      "Butch × Femme",
+      "Caos × Control",
+      "Dominante × Sumisa",
+      "Femme × Femme",
+      "Feroz × Tierna"
+    ],
     "tropes": [
       "Hurt/Comfort",
-      "Opposites Attract"
+      "Opposites Attract",
+      "Age Gap",
+      "Coming Out tardío",
+      "Forbidden Love",
+      "Friends to Lovers",
+      "Enemies to Lovers",
+      "One Night Stand → More",
+      "Jealousy Trope",
+      "Found Family",
+      "Workplace Romance",
+      "Marriage of Convenience",
+      "Revenge Romance",
+      "Only One Bed",
+      "WhyChoose"
     ],
-    "edad": [],
+    "edad": [
+      "25–39"
+    ],
     "pais_cultura": [
       "Estados Unidos"
     ],
@@ -106369,6 +107115,13 @@
           "Restaurante Jerry’s Diner",
           "The Verdant & Vine y garaje de Tony"
         ]
+      },
+      {
+        "pais": "Francia",
+        "region": null,
+        "ciudad": "París",
+        "localidad": null,
+        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
@@ -106383,18 +107136,20 @@
     "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 3,
+    "spicy": 4,
     "rapidez_romance": null,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "The Hyacinth Homicides",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -106417,25 +107172,83 @@
       "Contemporánea",
       "Romance",
       "Comedia Romántica",
-      "Drama"
+      "Drama",
+      "Psicológico"
     ],
     "subgenres": [
       "Queer",
       "Familia",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "BDSM",
+      "Navidad",
+      "Coming Out",
+      "Feminismo",
+      "Crimen",
+      "Deporte",
+      "Universidad",
+      "Mafia",
+      "Omegaverse",
+      "Poliamor",
+      "Sobrenatural",
+      "GL Thai 🇹🇭",
+      "Small Town"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
     "characters": [
       "Empresaria",
-      "Abogada"
+      "Abogada",
+      "Propietaria"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmxau4lxpa3i",
+        "nombre": "Emily",
+        "profesiones": [],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 44
+      },
+      {
+        "id": "pmxau4lxp1lz",
+        "nombre": "Tanit",
+        "profesiones": [
+          "Propietaria"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Butch × Femme",
+      "Dominante × Sumisa",
+      "Rich × Poor"
+    ],
     "tropes": [
       "Strangers to Lovers",
       "Opposites Attract",
       "Found Family",
       "Hurt/Comfort",
-      "Sex Toys / Juguetes Sexuales"
+      "Sex Toys / Juguetes Sexuales",
+      "Friends to Lovers",
+      "Enemies to Lovers",
+      "Age Gap",
+      "Coming Out tardío",
+      "One Night Stand → More",
+      "Forbidden Love",
+      "Love Triangle",
+      "Workplace Romance",
+      "Vacation Romance",
+      "Roommates",
+      "Only One Bed"
     ],
     "edad": [
       "+40"
@@ -106462,7 +107275,14 @@
       {
         "pais": "Estados Unidos",
         "region": null,
-        "ciudad": "Washington",
+        "ciudad": "Washington D. C",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Alemania",
+        "region": null,
+        "ciudad": null,
         "localidad": null,
         "lugares": []
       }
@@ -106484,11 +107304,13 @@
     "sagaName": "The Springfield Romance",
     "sagaNum": 2,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -106513,20 +107335,71 @@
       "Romance",
       "Paranormal",
       "Drama",
-      "Acción"
+      "Acción",
+      "Contemporánea",
+      "Histórica",
+      "Comedia Romántica",
+      "YA",
+      "New Adult",
+      "Juvenil",
+      "Gótico"
     ],
     "subgenres": [
       "Queer",
       "Sobrenatural",
       "Magia",
       "Autodescubrimiento",
-      "Familia"
+      "Familia",
+      "BDSM",
+      "Música",
+      "Trans",
+      "Reencarnación"
     ],
-    "identidades": [],
-    "characters": [],
+    "identidades": [
+      "Masc",
+      "Queer",
+      "Lesbiana",
+      "Femme"
+    ],
+    "characters": [
+      "Música",
+      "Profesora",
+      "Cantante",
+      "Artista",
+      "Estudiante",
+      "Trabajadora administrativa temporal"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxaw3tu5hyx",
+        "nombre": "Ash",
+        "profesiones": [
+          "Trabajadora administrativa temporal"
+        ],
+        "identidades": [
+          "Masc",
+          "Queer",
+          "Lesbiana"
+        ],
+        "edad": 28
+      },
+      {
+        "id": "pmxaw3tu5oe3",
+        "nombre": "Lucy",
+        "profesiones": [],
+        "identidades": [
+          "Femme",
+          "Queer",
+          "Lesbiana"
+        ],
+        "edad": 28
+      }
+    ],
     "dinamicas": [
       "Cazadora × Monstruo",
-      "Cazadora × Presa"
+      "Cazadora × Presa",
+      "Masc × Femme",
+      "Butch × Femme"
     ],
     "tropes": [
       "Enemies to Lovers",
@@ -106534,10 +107407,23 @@
       "Second Chance Romance",
       "Forbidden Love",
       "Hurt/Comfort",
-      "Destined Lovers"
+      "Destined Lovers",
+      "Friends to Lovers",
+      "Found Family",
+      "Opposites Attract",
+      "Age Gap",
+      "One Night Stand → More",
+      "Reencarnación",
+      "Forced Proximity",
+      "Love Triangle",
+      "Workplace Romance",
+      "Only One Bed",
+      "Vacation Romance",
+      "WhyChoose"
     ],
     "edad": [
-      "25–39"
+      "25–39",
+      "Young Adult (15–18)"
     ],
     "pais_cultura": [
       "Estados Unidos"
@@ -106574,18 +107460,20 @@
     "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 4,
+    "spicy": 3,
     "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -106605,21 +107493,77 @@
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Comedia Romántica"
     ],
     "subgenres": [
-      "Navidad"
+      "Navidad",
+      "Queer",
+      "Celebridad",
+      "Música",
+      "Autodescubrimiento",
+      "Familia",
+      "Feminismo",
+      "Erótica",
+      "Interracial"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
-      "Cantante"
+      "Cantante",
+      "Música",
+      "Camarera",
+      "Cantante profesional de música country",
+      "Cantante profesional",
+      "Compositora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxaxo8ek9fc",
+        "nombre": "Juliet",
+        "profesiones": [
+          "Cantante profesional de música country"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 26
+      },
+      {
+        "id": "pmxaxo8ekyj1",
+        "nombre": "Darcy",
+        "profesiones": [
+          "Cantante profesional",
+          "Compositora"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 26
+      }
     ],
     "dinamicas": [
-      "Dominante × Sumisa"
+      "Dominante × Sumisa",
+      "Femme × Femme",
+      "Caos × Control",
+      "Feroz × Tierna",
+      "Rich × Poor"
     ],
     "tropes": [
       "Enemies to Lovers",
-      "Secret Relationship"
+      "Secret Relationship",
+      "Rivals to Lovers",
+      "Forced Proximity",
+      "Friends with Benefits",
+      "Opposites Attract",
+      "Jealousy Trope",
+      "Slow Burn",
+      "One Night Stand → More",
+      "Workplace Romance",
+      "Age Gap"
     ],
     "edad": [
       "25–39"
@@ -106681,7 +107625,9 @@
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
-    "entornos": [],
+    "entornos": [
+      "Ciudad"
+    ],
     "idioma_original": "Inglés",
     "pais_origen": [
       "Estados Unidos"
@@ -106691,16 +107637,19 @@
       "Queerofobia / LGTBfobia"
     ],
     "spicy": 5,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": true,
     "canal_month": "2026",
     "my_rec": false,
@@ -106728,22 +107677,83 @@
       "Small Town",
       "Queer",
       "Autodescubrimiento",
-      "Familia"
+      "Familia",
+      "Bisexual",
+      "Coming Out",
+      "Feminismo",
+      "Bullying",
+      "Universidad",
+      "Erótica",
+      "BDSM",
+      "Mafia",
+      "Omegaverse",
+      "Sobrenatural",
+      "Magia"
     ],
-    "identidades": [],
+    "identidades": [
+      "Lesbiana",
+      "Femme",
+      "Bisexual"
+    ],
     "characters": [
-      "Empresaria"
+      "Empresaria",
+      "Copropietaria",
+      "Emprendedora",
+      "Creadora de la marca personal",
+      "Comercial Mari T"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxawu3w5rux",
+        "nombre": "Maddie",
+        "profesiones": [
+          "Copropietaria"
+        ],
+        "identidades": [
+          "Lesbiana",
+          "Femme"
+        ],
+        "edad": 24
+      },
+      {
+        "id": "pmxawu3w5wm6",
+        "nombre": "Marie-Ève",
+        "profesiones": [
+          "Emprendedora",
+          "Creadora de la marca personal",
+          "Comercial Mari T"
+        ],
+        "identidades": [
+          "Bisexual",
+          "Femme"
+        ],
+        "edad": 24
+      }
     ],
     "dinamicas": [
       "Boss × Employee",
-      "Jefa × Subordinada"
+      "Jefa × Subordinada",
+      "Femme × Femme",
+      "Introvertida × Extrovertida",
+      "Dominante × Sumisa",
+      "Caos × Control",
+      "Masc × Femme",
+      "Butch × Femme",
+      "Rich × Poor"
     ],
     "tropes": [
       "Workplace Romance",
       "Forced Proximity",
       "Enemies to Lovers",
       "Hurt/Comfort",
-      "Opposites Attract"
+      "Opposites Attract",
+      "Found Family",
+      "Secret Relationship",
+      "Childhood Friends",
+      "Friends to Lovers",
+      "Second Chance Romance",
+      "Forbidden Love",
+      "Slow Burn"
     ],
     "edad": [
       "New Adult (18–24)"
@@ -106780,13 +107790,30 @@
         "ciudad": "Toronto",
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Canadá",
+        "region": "Laurentides",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Café Cloche",
+          "Mack's Bistro",
+          "Rue Principale",
+          "Feria de artesanía de La Cloche",
+          "Granja de la familia de Jacinthe",
+          "Estudio de arte del granero",
+          "Casa de Maddie y el río Huberdeau con su banco de arena"
+        ]
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
     "entornos": [
-      "Ciudad"
+      "Ciudad",
+      "Campo",
+      "Pueblo pequeño"
     ],
     "idioma_original": "Inglés",
     "pais_origen": null,
@@ -106796,17 +107823,19 @@
       "Queerofobia / LGTBfobia"
     ],
     "spicy": 4,
-    "rapidez_romance": 3,
+    "rapidez_romance": 4,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "Balsam Inn, libro 3 de una serie de novelas independientes conectadas.",
     "sagaNum": 3,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -106828,23 +107857,62 @@
     "genres": [
       "Romance",
       "Comedia Romántica",
-      "Contemporánea"
+      "Contemporánea",
+      "Drama"
     ],
     "subgenres": [
       "Queer",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "Familia",
+      "Bisexual",
+      "Coming Out",
+      "Segunda Oportunidad"
     ],
-    "identidades": [],
-    "characters": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Bibliotecaria",
+      "Organizadora de bodas"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxaxn9n90zh",
+        "nombre": "Maddy",
+        "profesiones": [
+          "Bibliotecaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 33
+      },
+      {
+        "id": "pmxaxn9n9062",
+        "nombre": "Eva",
+        "profesiones": [
+          "Organizadora de bodas"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 38
+      }
+    ],
     "dinamicas": [
       "Boss × Employee",
-      "Jefa × Subordinada"
+      "Jefa × Subordinada",
+      "Femme × Femme"
     ],
     "tropes": [
       "Forbidden Love",
       "Forced Proximity",
       "Slow Burn",
-      "Opposites Attract"
+      "Opposites Attract",
+      "Lesbian Awakening",
+      "Strangers to Lovers",
+      "Workplace Romance",
+      "Age Gap"
     ],
     "edad": [
       "25–39"
@@ -106877,7 +107945,7 @@
     ],
     "epoca": "Contemporánea",
     "periodo": null,
-    "tipo_mundo": "Realista",
+    "tipo_mundo": "Ciencia ficción",
     "entornos": [
       "Cafetería"
     ],
@@ -106894,11 +107962,13 @@
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -107044,14 +108114,23 @@
     "genres": [
       "Romance",
       "Drama",
-      "Thriller"
+      "Thriller",
+      "Contemporánea",
+      "New Adult",
+      "Acción",
+      "Comedia Romántica"
     ],
     "subgenres": [
       "Dark Romance",
       "Mafia",
       "Erótica",
       "Queer",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "Familia",
+      "Universidad",
+      "Segunda Oportunidad",
+      "BDSM",
+      "Música"
     ],
     "identidades": [
       "Femme"
@@ -107060,17 +108139,53 @@
       "Artista",
       "Bailarina"
     ],
+    "protagonistas": [
+      {
+        "id": "pmxay9zrxe7s",
+        "nombre": "Valentina",
+        "profesiones": [
+          "Artista"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 25
+      },
+      {
+        "id": "pmxay9zrxm0a",
+        "nombre": "Namazzi",
+        "profesiones": [
+          "Bailarina"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
     "dinamicas": [
       "Protectora × Delicada",
       "Feroz × Tierna",
-      "Dominante × Sumisa"
+      "Dominante × Sumisa",
+      "Femme × Femme",
+      "Ice Queen × Sunshine",
+      "Grumpy × Sunshine"
     ],
     "tropes": [
       "Strangers to Lovers",
       "Forced Proximity",
       "Hurt/Comfort",
       "Rich / Poor Romance",
-      "Sex Toys / Juguetes Sexuales"
+      "Sex Toys / Juguetes Sexuales",
+      "Jealousy Trope",
+      "Second Chance Romance",
+      "Age Gap",
+      "Workplace Romance",
+      "Found Family",
+      "Slow Burn",
+      "One Night Stand → More",
+      "Soulmates",
+      "Lesbian Awakening"
     ],
     "edad": [
       "25–39"
@@ -107084,19 +108199,33 @@
     "idioma_original": "Inglés",
     "pais_origen": null,
     "ambientacion": [],
-    "content_warnings": [],
-    "spicy": 3,
-    "rapidez_romance": 4,
+    "content_warnings": [
+      "Agresión sexual",
+      "Restricción física",
+      "Violencia Doméstica",
+      "Revictimización",
+      "Ausencia de consentimiento",
+      "Violencia armada",
+      "Acoso / Hostigamiento",
+      "Asesinato",
+      "Sangre",
+      "Tortura",
+      "Violencia Gráfica"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 5,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -107118,27 +108247,88 @@
     "genres": [
       "Romance",
       "Contemporánea",
-      "Drama"
+      "Drama",
+      "Comedia Romántica"
     ],
     "subgenres": [
       "Queer",
       "Familia",
       "Autodescubrimiento",
-      "Deporte"
+      "Deporte",
+      "Segunda Oportunidad",
+      "Erótica",
+      "Celebridad",
+      "Universidad"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
       "Estudiante",
       "Artista",
       "Abogada",
-      "Futbolista"
+      "Futbolista",
+      "Abogada de profesión",
+      "Artista plástica",
+      "Pintora",
+      "Gimnasta artística de competición",
+      "Atleta de élite",
+      "Futbolista profesional"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmxay8q2q9bj",
+        "nombre": "Sarah",
+        "profesiones": [
+          "Abogada de profesión"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 46
+      },
+      {
+        "id": "pmxay8q2q5l4",
+        "nombre": "Beth",
+        "profesiones": [
+          "Artista plástica",
+          "Pintora"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 43
+      },
+      {
+        "id": "pmxay8q2qsdf",
+        "nombre": "Lily",
+        "profesiones": [
+          "Gimnasta artística de competición",
+          "Atleta de élite"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 20
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Mentora × Aprendiz",
+      "Ice Queen × Sunshine",
+      "Grumpy × Sunshine"
+    ],
     "tropes": [
       "Friends to Lovers",
       "Second Chance Romance",
       "Hurt/Comfort",
-      "Found Family"
+      "Found Family",
+      "Age Gap",
+      "May-December Romance",
+      "Opposites Attract",
+      "Jealousy Trope",
+      "Slow Burn",
+      "Love Triangle"
     ],
     "edad": [
       "New Adult (18–24)",
@@ -107174,32 +108364,42 @@
         "ciudad": "Filadelfia",
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Minnesota",
+        "localidad": null,
+        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
-    "tipo_mundo": "Realista",
+    "tipo_mundo": "Ciencia ficción",
     "entornos": [
       "Cafetería",
       "Isla",
-      "Ciudad"
+      "Ciudad",
+      "Universidad"
     ],
     "idioma_original": "Inglés",
     "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 4,
+    "spicy": 3,
     "rapidez_romance": 4,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "Soulmate",
     "sagaNum": 3,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -107221,17 +108421,50 @@
     "genres": [
       "Romance",
       "Contemporánea",
-      "Drama"
+      "Drama",
+      "Comedia Romántica",
+      "Psicológico"
     ],
     "subgenres": [
       "Queer",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "Familia",
+      "Música",
+      "Celebridad",
+      "Segunda Oportunidad",
+      "Erótica",
+      "Feminismo"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
       "Bailarina",
       "Famosa",
-      "Estudiante"
+      "Estudiante",
+      "Bailarina profesional de ballet clásico"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxay7q2rgos",
+        "nombre": "Anna",
+        "profesiones": [
+          "Bailarina profesional de ballet clásico"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 21
+      },
+      {
+        "id": "pmxay7q2rq3u",
+        "nombre": "Victoria",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 39
+      }
     ],
     "dinamicas": [
       "Grumpy × Sunshine",
@@ -107240,7 +108473,10 @@
       "Boss × Employee",
       "Jefa × Subordinada",
       "Mentora × Aprendiz",
-      "Famosa × Anónima"
+      "Famosa × Anónima",
+      "Fría × Cálida",
+      "Ice Queen × Sunshine",
+      "Feroz × Tierna"
     ],
     "tropes": [
       "Age Gap",
@@ -107248,10 +108484,19 @@
       "Opposites Attract",
       "Rich / Poor Romance",
       "Slow Burn",
-      "Hurt/Comfort"
+      "Hurt/Comfort",
+      "May-December Romance",
+      "Forbidden Love",
+      "Forced Proximity",
+      "Strangers to Lovers",
+      "Jealousy Trope",
+      "Secret Relationship",
+      "Second Chance Romance",
+      "Friends to Lovers",
+      "Enemies to Lovers",
+      "Rivals to Lovers"
     ],
     "edad": [
-      "+40",
       "New Adult (18–24)",
       "25–39"
     ],
@@ -107270,7 +108515,18 @@
           "Vestuarios",
           "Escenario",
           "Despachos de la dirección artística",
-          "Apartamentos de las protagonistas y espacios de la vida cultural de Nueva York"
+          "Apartamentos de las protagonistas y espacios de la vida cultural de Nueva York",
+          "Metropolitan Performing Arts Center",
+          "Metropolitan Ballet",
+          "Despachos de dirección",
+          "Camerinos",
+          "Auditorio",
+          "Azotea del edificio",
+          "Apartamento de Victoria",
+          "Vivienda de Anna",
+          "Restaurantes",
+          "Cafeterías",
+          "Espacios de fisioterapia"
         ]
       },
       {
@@ -107300,18 +108556,20 @@
     ],
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 3,
+    "spicy": 5,
     "rapidez_romance": 2,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -107842,34 +109100,78 @@
       "Contemporánea",
       "Romance",
       "Drama",
-      "Psicológico"
+      "Psicológico",
+      "Misterio",
+      "Thriller"
     ],
     "subgenres": [
       "Queer",
       "Familia",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "Feminismo",
+      "Crimen",
+      "Celebridad",
+      "Segunda Oportunidad"
     ],
     "identidades": [
       "Bisexual",
-      "Ice Queen"
+      "Ice Queen",
+      "Femme",
+      "Lesbiana"
     ],
     "characters": [
       "Artista",
       "Escritora",
       "Famosa",
       "Reportera / Periodista",
-      "Camarera"
+      "Camarera",
+      "Periodista de investigación"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxaxp3ur3z4",
+        "nombre": "Vivian",
+        "profesiones": [],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 42
+      },
+      {
+        "id": "pmxaxp3ur60n",
+        "nombre": "Jamie",
+        "profesiones": [
+          "Periodista de investigación"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 27
+      }
     ],
     "dinamicas": [
       "Grumpy × Sunshine",
-      "Rich × Poor"
+      "Rich × Poor",
+      "Femme × Femme",
+      "Famosa × Anónima",
+      "Fría × Cálida"
     ],
     "tropes": [
       "Age Gap",
       "Opposites Attract",
       "Rich / Poor Romance",
       "Hurt/Comfort",
-      "Second Chance Romance"
+      "Second Chance Romance",
+      "May-December Romance",
+      "Strangers to Lovers",
+      "Slow Burn",
+      "Found Family",
+      "Workplace Romance",
+      "Forbidden Love",
+      "Enemies to Lovers",
+      "Friends to Lovers",
+      "Secret Relationship"
     ],
     "edad": [
       "+40",
@@ -107890,15 +109192,32 @@
           "Central Park",
           "Galerías de arte",
           "Pub donde trabaja Jamie",
-          "Residencia de Vivian y otros espacios de Manhattan"
+          "Residencia de Vivian y otros espacios de Manhattan",
+          "Puente de Brooklyn",
+          "Victorian Gardens",
+          "Downtown Irish Pub",
+          "Mansión de Arabella en Upper East Side",
+          "Casa de Vivian",
+          "Galería de Arabella",
+          "Oficinas de Reclenn",
+          "Oficinas de Poise",
+          "Hospital Presbyterian y hotel boutique del Village"
         ]
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Londres",
+        "localidad": null,
+        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
     "entornos": [
-      "Ciudad"
+      "Ciudad",
+      "Hospital"
     ],
     "idioma_original": "Inglés",
     "pais_origen": [
@@ -107913,11 +109232,13 @@
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -108218,24 +109539,67 @@
       "Paranormal",
       "Psicológico",
       "Romance",
-      "Drama"
+      "Drama",
+      "Misterio"
     ],
     "subgenres": [
       "Queer",
       "Sobrenatural",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "Familia",
+      "Crimen",
+      "Feminismo",
+      "BDSM",
+      "Coming Out",
+      "Navidad"
     ],
-    "identidades": [],
+    "identidades": [
+      "Lesbiana",
+      "Femme"
+    ],
     "characters": [
-      "Estudiante"
+      "Estudiante",
+      "Estudiante universitaria en Newnham College, Cambridge",
+      "Estudiante universitaria en Somerville College, Oxford"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmxawrx52qxk",
+        "nombre": "Odette",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Lesbiana",
+          "Femme"
+        ],
+        "edad": 19
+      },
+      {
+        "id": "pmxawrx52obg",
+        "nombre": "Cecilia",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Lesbiana",
+          "Femme"
+        ],
+        "edad": 19
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Dominante × Sumisa",
+      "Caos × Control"
+    ],
     "tropes": [
       "Childhood Friends",
       "Friends to Lovers",
       "Slow Burn",
       "Hurt/Comfort",
-      "Forbidden Love"
+      "Forbidden Love",
+      "Secret Relationship"
     ],
     "edad": [
       "New Adult (18–24)"
@@ -108266,11 +109630,18 @@
         "ciudad": "Cambridge",
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Oxford",
+        "localidad": null,
+        "lugares": []
       }
     ],
-    "epoca": "Histórica",
+    "epoca": "Victoriana",
     "periodo": "1898",
-    "tipo_mundo": "Paranormal",
+    "tipo_mundo": "Realista",
     "entornos": [
       "Ciudad"
     ],
@@ -108280,18 +109651,20 @@
     ],
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 4,
+    "spicy": 3,
     "rapidez_romance": null,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -109372,17 +110745,58 @@
     "subgenres": [
       "Queer",
       "Autodescubrimiento",
-      "Familia"
+      "Familia",
+      "Segunda Oportunidad",
+      "Coming Out",
+      "Universidad",
+      "Feminismo",
+      "Bisexual",
+      "BDSM",
+      "Crimen",
+      "Mafia",
+      "Omegaverse"
     ],
     "identidades": [
       "Femme",
-      "Sunshine"
+      "Sunshine",
+      "Lesbiana"
     ],
-    "characters": [],
+    "characters": [
+      "Empresaria",
+      "Organizadora",
+      "Planificadora profesional de bodas"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxawt80kbia",
+        "nombre": "Lily",
+        "profesiones": [
+          "Organizadora",
+          "Planificadora profesional de bodas"
+        ],
+        "identidades": [
+          "Lesbiana",
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxawt80kug7",
+        "nombre": "Bennett",
+        "profesiones": [],
+        "identidades": [
+          "Lesbiana",
+          "Femme"
+        ],
+        "edad": 26
+      }
+    ],
     "dinamicas": [
       "Femme × Femme",
       "Rich × Poor",
-      "Introvertida × Extrovertida"
+      "Introvertida × Extrovertida",
+      "Dominante × Sumisa",
+      "Caos × Control"
     ],
     "tropes": [
       "Second Chance Romance",
@@ -109390,7 +110804,11 @@
       "Friends to Lovers",
       "Roommates",
       "Forced Proximity",
-      "Opposites Attract"
+      "Opposites Attract",
+      "Strangers to Lovers",
+      "Secret Relationship",
+      "Forbidden Love",
+      "Workplace Romance"
     ],
     "edad": [
       "25–39"
@@ -109490,7 +110908,9 @@
     "periodo": "2013",
     "tipo_mundo": "Realista",
     "entornos": [
-      "Ciudad"
+      "Ciudad",
+      "Universidad",
+      "Empresa"
     ],
     "idioma_original": "Inglés",
     "pais_origen": [
@@ -109498,18 +110918,20 @@
     ],
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 5,
-    "rapidez_romance": 3,
+    "spicy": 3,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -137122,7 +138544,7 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
-    "publicar_desde": "2026-12-04",
+    "publicar_desde": "2026-12-14",
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
