@@ -1,0 +1,6955 @@
+{
+  "version": 1,
+  "descripcion": "Ciudades cartografiables de Tinta Sapphic para 'Mi mundo sapphic'. Solo ciudades reales confirmadas; barrios, distritos y lugares NO van en \"ciudades\"; provincias, estados y regiones van en \"regiones\". Independiente de world_map_data.json.",
+  "coordenadas": "lat/lon en grados decimales (WGS84, centro urbano aproximado, 3 decimales). Son el dato de referencia.",
+  "proyeccion_mapa": {
+    "nombre": "Natural Earth",
+    "viewBox": "0 0 1000 444",
+    "nota": "x,y de cada ciudad están precalculados en el espacio SVG de world_map_data.json (calibración con sus marcadores: error medio <1 px). Derivados de lat/lon; si algo no cuadra, recalcular desde lat/lon.",
+    "parametros": {
+      "cx": 499.9187,
+      "cy": 254.9876,
+      "kx": 3.22876,
+      "ky": 185.24272
+    }
+  },
+  "ciudades": [
+    {
+      "id": "th-bangkok",
+      "ciudad": "Bangkok",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": null,
+      "lat": 13.756,
+      "lon": 100.502,
+      "x": 780.0,
+      "y": 210.2,
+      "aliases": [
+        "Krung Thep",
+        "Bankok"
+      ]
+    },
+    {
+      "id": "th-chiang-mai",
+      "ciudad": "Chiang Mai",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Chiang Mai",
+      "lat": 18.788,
+      "lon": 98.985,
+      "x": 773.6,
+      "y": 193.7,
+      "aliases": []
+    },
+    {
+      "id": "th-chiang-rai",
+      "ciudad": "Chiang Rai",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Chiang Rai",
+      "lat": 19.91,
+      "lon": 99.841,
+      "x": 775.4,
+      "y": 190.0,
+      "aliases": []
+    },
+    {
+      "id": "th-hua-hin",
+      "ciudad": "Hua Hin",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Prachuap Khiri Khan",
+      "lat": 12.568,
+      "lon": 99.958,
+      "x": 778.9,
+      "y": 214.0,
+      "aliases": [
+        "Hua-Hin"
+      ]
+    },
+    {
+      "id": "th-mae-sot",
+      "ciudad": "Mae Sot",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Tak",
+      "lat": 16.717,
+      "lon": 98.571,
+      "x": 773.4,
+      "y": 200.5,
+      "aliases": []
+    },
+    {
+      "id": "th-rangsit",
+      "ciudad": "Rangsit",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Pathum Thani",
+      "lat": 13.989,
+      "lon": 100.618,
+      "x": 780.2,
+      "y": 209.4,
+      "aliases": []
+    },
+    {
+      "id": "jp-kitakyushu",
+      "ciudad": "Kitakyushu",
+      "pais": "Japón",
+      "pais_iso": "JP",
+      "region": "Fukuoka",
+      "lat": 33.883,
+      "lon": 130.875,
+      "x": 847.6,
+      "y": 144.2,
+      "aliases": [
+        "Kita-Kyushu",
+        "Kitakyūshū"
+      ]
+    },
+    {
+      "id": "th-ayutthaya",
+      "ciudad": "Ayutthaya",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Phra Nakhon Si Ayutthaya",
+      "lat": 14.353,
+      "lon": 100.568,
+      "x": 779.9,
+      "y": 208.2,
+      "aliases": [
+        "Phra Nakhon Si Ayutthaya"
+      ]
+    },
+    {
+      "id": "th-chonburi",
+      "ciudad": "Chonburi",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Chonburi",
+      "lat": 13.361,
+      "lon": 100.984,
+      "x": 781.5,
+      "y": 211.4,
+      "aliases": [
+        "Chon Buri"
+      ]
+    },
+    {
+      "id": "th-phop-phra",
+      "ciudad": "Phop Phra",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Tak",
+      "lat": 16.3,
+      "lon": 98.68,
+      "x": 773.9,
+      "y": 201.8,
+      "aliases": []
+    },
+    {
+      "id": "th-sam-ngao",
+      "ciudad": "Sam Ngao",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Tak",
+      "lat": 17.297,
+      "lon": 99.0,
+      "x": 774.4,
+      "y": 198.6,
+      "aliases": []
+    },
+    {
+      "id": "fr-lyon",
+      "ciudad": "Lyon",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Auvernia-Ródano-Alpes",
+      "lat": 45.764,
+      "lon": 4.836,
+      "x": 512.1,
+      "y": 105.6,
+      "aliases": [
+        "Lyón"
+      ]
+    },
+    {
+      "id": "fr-paris",
+      "ciudad": "París",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Isla de Francia",
+      "lat": 48.857,
+      "lon": 2.352,
+      "x": 505.8,
+      "y": 95.8,
+      "aliases": [
+        "Paris"
+      ]
+    },
+    {
+      "id": "ru-moscu",
+      "ciudad": "Moscú",
+      "pais": "Rusia",
+      "pais_iso": "RU",
+      "region": null,
+      "lat": 55.756,
+      "lon": 37.617,
+      "x": 589.2,
+      "y": 74.3,
+      "aliases": [
+        "Moscow",
+        "Moskva"
+      ]
+    },
+    {
+      "id": "tr-estambul",
+      "ciudad": "Estambul",
+      "pais": "Turquía",
+      "pais_iso": "TR",
+      "region": "Estambul",
+      "lat": 41.008,
+      "lon": 28.978,
+      "x": 574.7,
+      "y": 121.0,
+      "aliases": [
+        "Constantinopla",
+        "Istanbul",
+        "Bizancio"
+      ]
+    },
+    {
+      "id": "us-nueva-york",
+      "ciudad": "Nueva York",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva York",
+      "lat": 40.713,
+      "lon": -74.006,
+      "x": 308.6,
+      "y": 121.9,
+      "aliases": [
+        "New York",
+        "New York City",
+        "NYC"
+      ]
+    },
+    {
+      "id": "us-richmond",
+      "ciudad": "Richmond",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Virginia",
+      "lat": 37.541,
+      "lon": -77.436,
+      "x": 297.0,
+      "y": 132.3,
+      "aliases": []
+    },
+    {
+      "id": "us-miami",
+      "ciudad": "Miami",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Florida",
+      "lat": 25.762,
+      "lon": -80.192,
+      "x": 281.5,
+      "y": 170.9,
+      "aliases": []
+    },
+    {
+      "id": "us-boston",
+      "ciudad": "Boston",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Massachusetts",
+      "lat": 42.36,
+      "lon": -71.059,
+      "x": 317.6,
+      "y": 116.6,
+      "aliases": []
+    },
+    {
+      "id": "us-filadelfia",
+      "ciudad": "Filadelfia",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Pensilvania",
+      "lat": 39.953,
+      "lon": -75.165,
+      "x": 305.0,
+      "y": 124.4,
+      "aliases": [
+        "Philadelphia"
+      ]
+    },
+    {
+      "id": "us-washington-dc",
+      "ciudad": "Washington D. C.",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": null,
+      "lat": 38.907,
+      "lon": -77.037,
+      "x": 299.2,
+      "y": 127.8,
+      "aliases": [
+        "Washington",
+        "Washington D.C.",
+        "Washington DC",
+        "Washington, D. C.",
+        "Washington, D.C."
+      ]
+    },
+    {
+      "id": "us-atlanta",
+      "ciudad": "Atlanta",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Georgia",
+      "lat": 33.749,
+      "lon": -84.388,
+      "x": 275.6,
+      "y": 144.7,
+      "aliases": []
+    },
+    {
+      "id": "ca-toronto",
+      "ciudad": "Toronto",
+      "pais": "Canadá",
+      "pais_iso": "CA",
+      "region": "Ontario",
+      "lat": 43.653,
+      "lon": -79.383,
+      "x": 297.5,
+      "y": 112.4,
+      "aliases": []
+    },
+    {
+      "id": "gb-londres",
+      "ciudad": "Londres",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Gran Londres",
+      "lat": 51.507,
+      "lon": -0.128,
+      "x": 499.6,
+      "y": 87.4,
+      "aliases": [
+        "London",
+        "Londrés"
+      ]
+    },
+    {
+      "id": "is-reikiavik",
+      "ciudad": "Reikiavik",
+      "pais": "Islandia",
+      "pais_iso": "IS",
+      "region": "Capital",
+      "lat": 64.147,
+      "lon": -21.942,
+      "x": 451.0,
+      "y": 49.4,
+      "aliases": [
+        "Reykjavik",
+        "Reykjavík"
+      ]
+    },
+    {
+      "id": "is-vik-i-myrdal",
+      "ciudad": "Vík í Mýrdal",
+      "pais": "Islandia",
+      "pais_iso": "IS",
+      "region": "Sur",
+      "lat": 63.419,
+      "lon": -19.006,
+      "x": 457.3,
+      "y": 51.5,
+      "aliases": [
+        "Vik i Myrdal"
+      ]
+    },
+    {
+      "id": "ro-bucarest",
+      "ciudad": "Bucarest",
+      "pais": "Rumanía",
+      "pais_iso": "RO",
+      "region": "Bucarest",
+      "lat": 44.427,
+      "lon": 26.103,
+      "x": 566.2,
+      "y": 109.9,
+      "aliases": [
+        "Bucharest",
+        "București"
+      ]
+    },
+    {
+      "id": "ru-san-petersburgo",
+      "ciudad": "San Petersburgo",
+      "pais": "Rusia",
+      "pais_iso": "RU",
+      "region": "San Petersburgo",
+      "lat": 59.934,
+      "lon": 30.336,
+      "x": 569.8,
+      "y": 61.7,
+      "aliases": [
+        "Leningrado",
+        "Petrogrado",
+        "Saint Petersburg"
+      ]
+    },
+    {
+      "id": "us-los-angeles",
+      "ciudad": "Los Ángeles",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.052,
+      "lon": -118.244,
+      "x": 185.9,
+      "y": 143.7,
+      "aliases": [
+        "Los Angeles",
+        "LA",
+        "Ángeles",
+        "Los Ángeles, California."
+      ]
+    },
+    {
+      "id": "ar-buenos-aires",
+      "ciudad": "Buenos Aires",
+      "pais": "Argentina",
+      "pais_iso": "AR",
+      "region": "Ciudad Autónoma de Buenos Aires",
+      "lat": -34.604,
+      "lon": -58.382,
+      "x": 345.2,
+      "y": 368.1,
+      "aliases": []
+    },
+    {
+      "id": "ar-la-plata",
+      "ciudad": "La Plata",
+      "pais": "Argentina",
+      "pais_iso": "AR",
+      "region": "Buenos Aires",
+      "lat": -34.921,
+      "lon": -57.954,
+      "x": 346.5,
+      "y": 369.1,
+      "aliases": []
+    },
+    {
+      "id": "es-madrid",
+      "ciudad": "Madrid",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Comunidad de Madrid",
+      "lat": 40.417,
+      "lon": -3.704,
+      "x": 490.3,
+      "y": 122.9,
+      "aliases": []
+    },
+    {
+      "id": "me-podgorica",
+      "ciudad": "Podgorica",
+      "pais": "Montenegro",
+      "pais_iso": "ME",
+      "region": null,
+      "lat": 42.441,
+      "lon": 19.263,
+      "x": 549.3,
+      "y": 116.3,
+      "aliases": []
+    },
+    {
+      "id": "ba-sarajevo",
+      "ciudad": "Sarajevo",
+      "pais": "Bosnia y Herzegovina",
+      "pais_iso": "BA",
+      "region": "Cantón de Sarajevo",
+      "lat": 43.856,
+      "lon": 18.413,
+      "x": 546.8,
+      "y": 111.8,
+      "aliases": []
+    },
+    {
+      "id": "ba-srebrenica",
+      "ciudad": "Srebrenica",
+      "pais": "Bosnia y Herzegovina",
+      "pais_iso": "BA",
+      "region": "República Srpska",
+      "lat": 44.105,
+      "lon": 19.298,
+      "x": 549.0,
+      "y": 111.0,
+      "aliases": []
+    },
+    {
+      "id": "th-pattaya",
+      "ciudad": "Pattaya",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Chonburi",
+      "lat": 12.927,
+      "lon": 100.877,
+      "x": 781.3,
+      "y": 212.9,
+      "aliases": []
+    },
+    {
+      "id": "th-chanthaburi",
+      "ciudad": "Chanthaburi",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Chanthaburi",
+      "lat": 12.61,
+      "lon": 102.104,
+      "x": 784.8,
+      "y": 213.9,
+      "aliases": []
+    },
+    {
+      "id": "us-seattle",
+      "ciudad": "Seattle",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Washington",
+      "lat": 47.606,
+      "lon": -122.332,
+      "x": 194.4,
+      "y": 99.7,
+      "aliases": []
+    },
+    {
+      "id": "us-cincinnati",
+      "ciudad": "Cincinnati",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Ohio",
+      "lat": 39.103,
+      "lon": -84.512,
+      "x": 279.9,
+      "y": 127.2,
+      "aliases": []
+    },
+    {
+      "id": "gb-canterbury",
+      "ciudad": "Canterbury",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Kent",
+      "lat": 51.28,
+      "lon": 1.08,
+      "x": 502.6,
+      "y": 88.1,
+      "aliases": []
+    },
+    {
+      "id": "it-amalfi",
+      "ciudad": "Amalfi",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Campania",
+      "lat": 40.634,
+      "lon": 14.603,
+      "x": 537.7,
+      "y": 122.2,
+      "aliases": []
+    },
+    {
+      "id": "au-melbourne",
+      "ciudad": "Melbourne",
+      "pais": "Australia",
+      "pais_iso": "AU",
+      "region": "Victoria",
+      "lat": -37.814,
+      "lon": 144.963,
+      "x": 879.3,
+      "y": 378.6,
+      "aliases": []
+    },
+    {
+      "id": "de-berlin",
+      "ciudad": "Berlín",
+      "pais": "Alemania",
+      "pais_iso": "DE",
+      "region": null,
+      "lat": 52.52,
+      "lon": 13.405,
+      "x": 532.4,
+      "y": 84.3,
+      "aliases": [
+        "Berlin"
+      ]
+    },
+    {
+      "id": "at-viena",
+      "ciudad": "Viena",
+      "pais": "Austria",
+      "pais_iso": "AT",
+      "region": null,
+      "lat": 48.208,
+      "lon": 16.374,
+      "x": 540.7,
+      "y": 97.8,
+      "aliases": [
+        "Vienna",
+        "Wien"
+      ]
+    },
+    {
+      "id": "fr-niza",
+      "ciudad": "Niza",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Provenza-Alpes-Costa Azul",
+      "lat": 43.71,
+      "lon": 7.262,
+      "x": 518.4,
+      "y": 112.2,
+      "aliases": [
+        "Nice"
+      ]
+    },
+    {
+      "id": "it-milan",
+      "ciudad": "Milán",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Lombardía",
+      "lat": 45.464,
+      "lon": 9.19,
+      "x": 523.1,
+      "y": 106.6,
+      "aliases": [
+        "Milan",
+        "Milano"
+      ]
+    },
+    {
+      "id": "it-roma",
+      "ciudad": "Roma",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Lacio",
+      "lat": 41.903,
+      "lon": 12.496,
+      "x": 532.0,
+      "y": 118.1,
+      "aliases": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "it-venecia",
+      "ciudad": "Venecia",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Véneto",
+      "lat": 45.438,
+      "lon": 12.336,
+      "x": 531.1,
+      "y": 106.7,
+      "aliases": [
+        "Venice",
+        "Venezia"
+      ]
+    },
+    {
+      "id": "jp-osaka",
+      "ciudad": "Osaka",
+      "pais": "Japón",
+      "pais_iso": "JP",
+      "region": "Osaka",
+      "lat": 34.694,
+      "lon": 135.502,
+      "x": 858.9,
+      "y": 141.6,
+      "aliases": [
+        "Ōsaka"
+      ]
+    },
+    {
+      "id": "fr-montpellier",
+      "ciudad": "Montpellier",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Occitania",
+      "lat": 43.611,
+      "lon": 3.877,
+      "x": 509.8,
+      "y": 112.6,
+      "aliases": []
+    },
+    {
+      "id": "th-phuket",
+      "ciudad": "Phuket",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Phuket",
+      "lat": 7.88,
+      "lon": 98.392,
+      "x": 775.7,
+      "y": 229.3,
+      "aliases": []
+    },
+    {
+      "id": "th-ratchaburi",
+      "ciudad": "Ratchaburi",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Ratchaburi",
+      "lat": 13.528,
+      "lon": 99.813,
+      "x": 778.1,
+      "y": 210.9,
+      "aliases": []
+    },
+    {
+      "id": "tw-taipei",
+      "ciudad": "Taipéi",
+      "pais": "Taiwán",
+      "pais_iso": "TW",
+      "region": null,
+      "lat": 25.033,
+      "lon": 121.565,
+      "x": 831.6,
+      "y": 173.3,
+      "aliases": [
+        "Taipei",
+        "Taibéi"
+      ]
+    },
+    {
+      "id": "ma-tanger",
+      "ciudad": "Tánger",
+      "pais": "Marruecos",
+      "pais_iso": "MA",
+      "region": "Tánger-Tetuán-Alhucemas",
+      "lat": 35.759,
+      "lon": -5.834,
+      "x": 484.5,
+      "y": 138.1,
+      "aliases": [
+        "Tanger",
+        "Tangier"
+      ]
+    },
+    {
+      "id": "nl-amsterdam",
+      "ciudad": "Ámsterdam",
+      "pais": "Países Bajos",
+      "pais_iso": "NL",
+      "region": "Holanda Septentrional",
+      "lat": 52.37,
+      "lon": 4.895,
+      "x": 511.8,
+      "y": 84.7,
+      "aliases": [
+        "Amsterdam"
+      ]
+    },
+    {
+      "id": "ng-aba",
+      "ciudad": "Aba",
+      "pais": "Nigeria",
+      "pais_iso": "NG",
+      "region": "Abia",
+      "lat": 5.107,
+      "lon": 7.367,
+      "x": 520.6,
+      "y": 238.4,
+      "aliases": []
+    },
+    {
+      "id": "ng-abeokuta",
+      "ciudad": "Abeokuta",
+      "pais": "Nigeria",
+      "pais_iso": "NG",
+      "region": "Ogun",
+      "lat": 7.161,
+      "lon": 3.348,
+      "x": 509.3,
+      "y": 231.7,
+      "aliases": []
+    },
+    {
+      "id": "ng-nnewi",
+      "ciudad": "Nnewi",
+      "pais": "Nigeria",
+      "pais_iso": "NG",
+      "region": "Anambra",
+      "lat": 6.017,
+      "lon": 6.917,
+      "x": 519.3,
+      "y": 235.4,
+      "aliases": []
+    },
+    {
+      "id": "ng-ojoto",
+      "ciudad": "Ojoto",
+      "pais": "Nigeria",
+      "pais_iso": "NG",
+      "region": "Anambra",
+      "lat": 6.05,
+      "lon": 6.87,
+      "x": 519.2,
+      "y": 235.3,
+      "aliases": []
+    },
+    {
+      "id": "ng-oraifite",
+      "ciudad": "Oraifite",
+      "pais": "Nigeria",
+      "pais_iso": "NG",
+      "region": "Anambra",
+      "lat": 6.0,
+      "lon": 6.85,
+      "x": 519.1,
+      "y": 235.4,
+      "aliases": []
+    },
+    {
+      "id": "th-nakhon-pathom",
+      "ciudad": "Nakhon Pathom",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Nakhon Pathom",
+      "lat": 13.819,
+      "lon": 100.044,
+      "x": 778.7,
+      "y": 209.9,
+      "aliases": []
+    },
+    {
+      "id": "th-surat-thani",
+      "ciudad": "Surat Thani",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Surat Thani",
+      "lat": 9.138,
+      "lon": 99.321,
+      "x": 778.1,
+      "y": 225.2,
+      "aliases": []
+    },
+    {
+      "id": "th-saraburi",
+      "ciudad": "Saraburi",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Saraburi",
+      "lat": 14.529,
+      "lon": 100.911,
+      "x": 780.8,
+      "y": 207.6,
+      "aliases": []
+    },
+    {
+      "id": "th-mukdahan",
+      "ciudad": "Mukdahan",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Mukdahan",
+      "lat": 16.543,
+      "lon": 104.723,
+      "x": 790.6,
+      "y": 201.1,
+      "aliases": []
+    },
+    {
+      "id": "jp-tokio",
+      "ciudad": "Tokio",
+      "pais": "Japón",
+      "pais_iso": "JP",
+      "region": "Tokio",
+      "lat": 35.682,
+      "lon": 139.692,
+      "x": 868.6,
+      "y": 138.3,
+      "aliases": [
+        "Tokyo",
+        "Tōkyō"
+      ]
+    },
+    {
+      "id": "gb-middlesbrough",
+      "ciudad": "Middlesbrough",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": null,
+      "lat": 54.576,
+      "lon": -1.235,
+      "x": 497.0,
+      "y": 77.9,
+      "aliases": []
+    },
+    {
+      "id": "gb-glasgow",
+      "ciudad": "Glasgow",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Glasgow",
+      "lat": 55.864,
+      "lon": -4.252,
+      "x": 489.8,
+      "y": 74.0,
+      "aliases": []
+    },
+    {
+      "id": "gb-edimburgo",
+      "ciudad": "Edimburgo",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Edimburgo",
+      "lat": 55.953,
+      "lon": -3.188,
+      "x": 492.4,
+      "y": 73.7,
+      "aliases": [
+        "Edinburgh"
+      ]
+    },
+    {
+      "id": "cn-shanghai",
+      "ciudad": "Shanghái",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Shanghái",
+      "lat": 31.23,
+      "lon": 121.474,
+      "x": 825.6,
+      "y": 152.9,
+      "aliases": [
+        "Shanghai"
+      ]
+    },
+    {
+      "id": "cn-pekin",
+      "ciudad": "Pekín",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Pekín",
+      "lat": 39.904,
+      "lon": 116.407,
+      "x": 801.9,
+      "y": 124.6,
+      "aliases": [
+        "Beijing",
+        "Pequín",
+        "Beiping",
+        "Peiping"
+      ]
+    },
+    {
+      "id": "cn-qingdao",
+      "ciudad": "Qingdao",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Shandong",
+      "lat": 36.067,
+      "lon": 120.383,
+      "x": 817.2,
+      "y": 137.1,
+      "aliases": [
+        "Tsingtao"
+      ]
+    },
+    {
+      "id": "cn-xi-an",
+      "ciudad": "Xi'an",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Shaanxi",
+      "lat": 34.342,
+      "lon": 108.94,
+      "x": 788.9,
+      "y": 142.7,
+      "aliases": [
+        "Xian",
+        "Xi’an"
+      ]
+    },
+    {
+      "id": "cn-hengdian",
+      "ciudad": "Hengdian",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Zhejiang",
+      "lat": 29.147,
+      "lon": 120.311,
+      "x": 824.5,
+      "y": 159.8,
+      "aliases": []
+    },
+    {
+      "id": "cn-dongyang",
+      "ciudad": "Dongyang",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Zhejiang",
+      "lat": 29.289,
+      "lon": 120.241,
+      "x": 824.2,
+      "y": 159.3,
+      "aliases": []
+    },
+    {
+      "id": "cn-jinhua",
+      "ciudad": "Jinhua",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Zhejiang",
+      "lat": 29.079,
+      "lon": 119.647,
+      "x": 822.8,
+      "y": 160.0,
+      "aliases": []
+    },
+    {
+      "id": "ru-ulan-ude",
+      "ciudad": "Ulan-Ude",
+      "pais": "Rusia",
+      "pais_iso": "RU",
+      "region": "Buriatia",
+      "lat": 51.834,
+      "lon": 107.584,
+      "x": 762.0,
+      "y": 86.4,
+      "aliases": [
+        "Ulán-Udé",
+        "Ulan Ude"
+      ]
+    },
+    {
+      "id": "ru-tomsk",
+      "ciudad": "Tomsk",
+      "pais": "Rusia",
+      "pais_iso": "RU",
+      "region": "Tomsk",
+      "lat": 56.485,
+      "lon": 84.948,
+      "x": 700.6,
+      "y": 72.1,
+      "aliases": []
+    },
+    {
+      "id": "kr-incheon",
+      "ciudad": "Incheon",
+      "pais": "Corea del Sur",
+      "pais_iso": "KR",
+      "region": "Incheon",
+      "lat": 37.456,
+      "lon": 126.705,
+      "x": 832.0,
+      "y": 132.5,
+      "aliases": [
+        "Inchon",
+        "Incheón"
+      ]
+    },
+    {
+      "id": "ph-manila",
+      "ciudad": "Manila",
+      "pais": "Filipinas",
+      "pais_iso": "PH",
+      "region": "Metro Manila",
+      "lat": 14.599,
+      "lon": 120.984,
+      "x": 836.7,
+      "y": 207.4,
+      "aliases": [
+        "Manila"
+      ]
+    },
+    {
+      "id": "ph-cebu",
+      "ciudad": "Cebú",
+      "pais": "Filipinas",
+      "pais_iso": "PH",
+      "region": "Cebú",
+      "lat": 10.316,
+      "lon": 123.885,
+      "x": 846.5,
+      "y": 221.4,
+      "aliases": [
+        "Cebu",
+        "Cebu City"
+      ]
+    },
+    {
+      "id": "ph-coron",
+      "ciudad": "Coron",
+      "pais": "Filipinas",
+      "pais_iso": "PH",
+      "region": "Palawan",
+      "lat": 12.002,
+      "lon": 120.205,
+      "x": 835.6,
+      "y": 215.9,
+      "aliases": []
+    },
+    {
+      "id": "ph-sagada",
+      "ciudad": "Sagada",
+      "pais": "Filipinas",
+      "pais_iso": "PH",
+      "region": "Provincia de la Montaña",
+      "lat": 17.084,
+      "lon": 120.903,
+      "x": 835.2,
+      "y": 199.3,
+      "aliases": []
+    },
+    {
+      "id": "us-san-francisco",
+      "ciudad": "San Francisco",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 37.775,
+      "lon": -122.419,
+      "x": 179.4,
+      "y": 131.5,
+      "aliases": []
+    },
+    {
+      "id": "no-oslo",
+      "ciudad": "Oslo",
+      "pais": "Noruega",
+      "pais_iso": "NO",
+      "region": null,
+      "lat": 59.914,
+      "lon": 10.752,
+      "x": 524.7,
+      "y": 61.7,
+      "aliases": []
+    },
+    {
+      "id": "no-troms",
+      "ciudad": "Tromsø",
+      "pais": "Noruega",
+      "pais_iso": "NO",
+      "region": "Troms",
+      "lat": 69.649,
+      "lon": 18.956,
+      "x": 540.2,
+      "y": 33.9,
+      "aliases": [
+        "Tromso"
+      ]
+    },
+    {
+      "id": "au-sidney",
+      "ciudad": "Sídney",
+      "pais": "Australia",
+      "pais_iso": "AU",
+      "region": "Nueva Gales del Sur",
+      "lat": -33.869,
+      "lon": 151.209,
+      "x": 901.7,
+      "y": 365.7,
+      "aliases": [
+        "Sydney",
+        "Sidney"
+      ]
+    },
+    {
+      "id": "sg-singapur",
+      "ciudad": "Singapur",
+      "pais": "Singapur",
+      "pais_iso": "SG",
+      "region": null,
+      "lat": 1.29,
+      "lon": 103.85,
+      "x": 791.8,
+      "y": 250.8,
+      "aliases": [
+        "Singapore"
+      ]
+    },
+    {
+      "id": "pk-karachi",
+      "ciudad": "Karachi",
+      "pais": "Pakistán",
+      "pais_iso": "PK",
+      "region": "Sind",
+      "lat": 24.861,
+      "lon": 67.01,
+      "x": 682.8,
+      "y": 173.8,
+      "aliases": []
+    },
+    {
+      "id": "ca-ottawa",
+      "ciudad": "Ottawa",
+      "pais": "Canadá",
+      "pais_iso": "CA",
+      "region": "Ontario",
+      "lat": 45.421,
+      "lon": -75.697,
+      "x": 308.6,
+      "y": 106.7,
+      "aliases": []
+    },
+    {
+      "id": "es-gijon",
+      "ciudad": "Gijón",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Principado de Asturias",
+      "lat": 43.545,
+      "lon": -5.662,
+      "x": 485.5,
+      "y": 112.8,
+      "aliases": [
+        "Xixón"
+      ]
+    },
+    {
+      "id": "es-oviedo",
+      "ciudad": "Oviedo",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Principado de Asturias",
+      "lat": 43.361,
+      "lon": -5.849,
+      "x": 485.0,
+      "y": 113.4,
+      "aliases": [
+        "Uviéu"
+      ]
+    },
+    {
+      "id": "es-llanes",
+      "ciudad": "Llanes",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Principado de Asturias",
+      "lat": 43.42,
+      "lon": -4.755,
+      "x": 487.8,
+      "y": 113.2,
+      "aliases": []
+    },
+    {
+      "id": "es-tazones",
+      "ciudad": "Tazones",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Principado de Asturias",
+      "lat": 43.54,
+      "lon": -5.4,
+      "x": 486.1,
+      "y": 112.8,
+      "aliases": []
+    },
+    {
+      "id": "es-santiago-de-compostela",
+      "ciudad": "Santiago de Compostela",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Galicia",
+      "lat": 42.878,
+      "lon": -8.544,
+      "x": 478.1,
+      "y": 114.9,
+      "aliases": [
+        "Santiago"
+      ]
+    },
+    {
+      "id": "es-barcelona",
+      "ciudad": "Barcelona",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cataluña",
+      "lat": 41.385,
+      "lon": 2.173,
+      "x": 505.5,
+      "y": 119.8,
+      "aliases": []
+    },
+    {
+      "id": "es-otxandio",
+      "ciudad": "Otxandio",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "País Vasco",
+      "lat": 43.017,
+      "lon": -2.65,
+      "x": 493.1,
+      "y": 114.5,
+      "aliases": [
+        "Ochandiano"
+      ]
+    },
+    {
+      "id": "us-davenport",
+      "ciudad": "Davenport",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Iowa",
+      "lat": 41.524,
+      "lon": -90.578,
+      "x": 266.6,
+      "y": 119.3,
+      "aliases": [],
+      "nota": "El libro la sitúa en Minnesota, pero la única Davenport relevante está en Iowa; se cartografía ahí"
+    },
+    {
+      "id": "us-stillwater",
+      "ciudad": "Stillwater",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Iowa",
+      "lat": 42.08,
+      "lon": -93.5,
+      "x": 259.7,
+      "y": 117.5,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Iowa): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "es-moural",
+      "ciudad": "Moural",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Galicia",
+      "lat": 42.8,
+      "lon": -7.9,
+      "x": 479.7,
+      "y": 115.2,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Galicia): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "at-riegersburg",
+      "ciudad": "Riegersburg",
+      "pais": "Austria",
+      "pais_iso": "AT",
+      "region": "Estiria",
+      "lat": 47.0,
+      "lon": 15.93,
+      "x": 539.8,
+      "y": 101.7,
+      "aliases": [],
+      "nota": "Se ha elegido Riegersburg (Estiria, con su castillo) entre varios homónimos; cambiar si el libro se refiere a la de Baja Austria"
+    },
+    {
+      "id": "cn-jiangcheng",
+      "ciudad": "Jiangcheng",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Guangdong",
+      "lat": 21.86,
+      "lon": 111.97,
+      "x": 807.6,
+      "y": 183.7,
+      "aliases": [],
+      "nota": "Homónimo elegido: distrito Jiangcheng de Yangjiang (Guangdong); también existe Jiangcheng en Yunnan"
+    },
+    {
+      "id": "cn-haicheng",
+      "ciudad": "Haicheng",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Liaoning",
+      "lat": 40.88,
+      "lon": 122.75,
+      "x": 817.0,
+      "y": 121.4,
+      "aliases": [],
+      "nota": "Homónimo elegido: Haicheng (Anshan, Liaoning)"
+    },
+    {
+      "id": "cn-jincheng",
+      "ciudad": "Jincheng",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Shanxi",
+      "lat": 35.49,
+      "lon": 112.85,
+      "x": 798.0,
+      "y": 139.0,
+      "aliases": [],
+      "nota": "Homónimo elegido: Jincheng (Shanxi)"
+    },
+    {
+      "id": "cn-lingzhou",
+      "ciudad": "Lingzhou",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Ningxia",
+      "lat": 38.1,
+      "lon": 106.34,
+      "x": 777.9,
+      "y": 130.4,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada: nombre histórico de la zona de Lingwu (Ningxia)"
+    },
+    {
+      "id": "cn-beicheng",
+      "ciudad": "Beicheng",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": null,
+      "lat": 35.0,
+      "lon": 103.0,
+      "x": 772.5,
+      "y": 140.6,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de China): varios homónimos, no se ha determinado cuál"
+    },
+    {
+      "id": "au-willow-creek",
+      "ciudad": "Willow Creek",
+      "pais": "Australia",
+      "pais_iso": "AU",
+      "region": null,
+      "lat": -25.0,
+      "lon": 134.0,
+      "x": 865.5,
+      "y": 336.6,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Australia): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "ph-la-union",
+      "ciudad": "La Unión",
+      "pais": "Filipinas",
+      "pais_iso": "PH",
+      "region": "La Unión",
+      "lat": 16.616,
+      "lon": 120.317,
+      "x": 833.8,
+      "y": 200.8,
+      "aliases": [
+        "La Union"
+      ],
+      "aprox": true,
+      "nota": "Se sitúa en San Fernando, capital de la provincia de La Unión"
+    },
+    {
+      "id": "th-ban-pho",
+      "ciudad": "Ban Pho",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Chachoengsao",
+      "lat": 13.63,
+      "lon": 101.12,
+      "x": 781.7,
+      "y": 210.6,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada: distrito de Ban Pho (Chachoengsao)"
+    },
+    {
+      "id": "dk-copenhague",
+      "ciudad": "Copenhague",
+      "pais": "Dinamarca",
+      "pais_iso": "DK",
+      "region": "Región Capital",
+      "lat": 55.676,
+      "lon": 12.568,
+      "x": 529.8,
+      "y": 74.5,
+      "aliases": [
+        "Copenhagen",
+        "København"
+      ]
+    },
+    {
+      "id": "es-elche",
+      "ciudad": "Elche",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Alicante",
+      "lat": 38.267,
+      "lon": -0.698,
+      "x": 498.1,
+      "y": 129.9,
+      "aliases": [
+        "Elx"
+      ]
+    },
+    {
+      "id": "es-girona",
+      "ciudad": "Girona",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cataluña",
+      "lat": 41.979,
+      "lon": 2.821,
+      "x": 507.2,
+      "y": 117.8,
+      "aliases": [
+        "Gerona"
+      ]
+    },
+    {
+      "id": "es-palma-de-mallorca",
+      "ciudad": "Palma de Mallorca",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Islas Baleares",
+      "lat": 39.57,
+      "lon": 2.65,
+      "x": 506.8,
+      "y": 125.7,
+      "aliases": [
+        "Palma"
+      ]
+    },
+    {
+      "id": "us-austin",
+      "ciudad": "Austin",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Texas",
+      "lat": 30.267,
+      "lon": -97.743,
+      "x": 237.1,
+      "y": 156.1,
+      "aliases": []
+    },
+    {
+      "id": "us-chicago",
+      "ciudad": "Chicago",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Illinois",
+      "lat": 41.878,
+      "lon": -87.63,
+      "x": 274.6,
+      "y": 118.2,
+      "aliases": []
+    },
+    {
+      "id": "us-san-diego",
+      "ciudad": "San Diego",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 32.716,
+      "lon": -117.161,
+      "x": 187.4,
+      "y": 148.1,
+      "aliases": []
+    },
+    {
+      "id": "fr-marsella",
+      "ciudad": "Marsella",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Provenza-Alpes-Costa Azul",
+      "lat": 43.296,
+      "lon": 5.37,
+      "x": 513.6,
+      "y": 113.6,
+      "aliases": [
+        "Marseille"
+      ]
+    },
+    {
+      "id": "hu-budapest",
+      "ciudad": "Budapest",
+      "pais": "Hungría",
+      "pais_iso": "HU",
+      "region": null,
+      "lat": 47.498,
+      "lon": 19.04,
+      "x": 547.5,
+      "y": 100.1,
+      "aliases": []
+    },
+    {
+      "id": "gb-chester",
+      "ciudad": "Chester",
+      "pais": "Inglaterra",
+      "pais_iso": "GB",
+      "region": "Cheshire",
+      "lat": 53.19,
+      "lon": -2.89,
+      "x": 492.9,
+      "y": 82.2,
+      "aliases": []
+    },
+    {
+      "id": "gb-manchester",
+      "ciudad": "Mánchester",
+      "pais": "Inglaterra",
+      "pais_iso": "GB",
+      "region": "Gran Mánchester",
+      "lat": 53.481,
+      "lon": -2.243,
+      "x": 494.5,
+      "y": 81.3,
+      "aliases": [
+        "Manchester"
+      ]
+    },
+    {
+      "id": "ie-dublin",
+      "ciudad": "Dublín",
+      "pais": "Irlanda",
+      "pais_iso": "IE",
+      "region": "Leinster",
+      "lat": 53.35,
+      "lon": -6.26,
+      "x": 484.8,
+      "y": 81.7,
+      "aliases": [
+        "Dublin"
+      ]
+    },
+    {
+      "id": "it-cagliari",
+      "ciudad": "Cagliari",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Cerdeña",
+      "lat": 39.223,
+      "lon": 9.122,
+      "x": 523.7,
+      "y": 126.8,
+      "aliases": []
+    },
+    {
+      "id": "it-civitavecchia",
+      "ciudad": "Civitavecchia",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Lacio",
+      "lat": 42.093,
+      "lon": 11.797,
+      "x": 530.2,
+      "y": 117.5,
+      "aliases": []
+    },
+    {
+      "id": "it-florencia",
+      "ciudad": "Florencia",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Toscana",
+      "lat": 43.77,
+      "lon": 11.256,
+      "x": 528.6,
+      "y": 112.0,
+      "aliases": [
+        "Firenze",
+        "Florence"
+      ]
+    },
+    {
+      "id": "it-genova",
+      "ciudad": "Génova",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Liguria",
+      "lat": 44.407,
+      "lon": 8.934,
+      "x": 522.6,
+      "y": 110.0,
+      "aliases": [
+        "Genova",
+        "Genoa"
+      ]
+    },
+    {
+      "id": "it-napoles",
+      "ciudad": "Nápoles",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Campania",
+      "lat": 40.852,
+      "lon": 14.268,
+      "x": 536.8,
+      "y": 121.5,
+      "aliases": [
+        "Napoli",
+        "Naples"
+      ]
+    },
+    {
+      "id": "it-palermo",
+      "ciudad": "Palermo",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Sicilia",
+      "lat": 38.116,
+      "lon": 13.361,
+      "x": 534.8,
+      "y": 130.4,
+      "aliases": []
+    },
+    {
+      "id": "jp-kioto",
+      "ciudad": "Kioto",
+      "pais": "Japón",
+      "pais_iso": "JP",
+      "region": "Kioto",
+      "lat": 35.012,
+      "lon": 135.768,
+      "x": 859.2,
+      "y": 140.5,
+      "aliases": [
+        "Kyoto",
+        "Kyōto"
+      ]
+    },
+    {
+      "id": "mv-ukulhas",
+      "ciudad": "Ukulhas",
+      "pais": "Maldivas",
+      "pais_iso": "MV",
+      "region": "Atolón Alif Alif",
+      "lat": 4.2,
+      "lon": 72.87,
+      "x": 704.6,
+      "y": 241.3,
+      "aliases": []
+    },
+    {
+      "id": "cz-praga",
+      "ciudad": "Praga",
+      "pais": "República Checa",
+      "pais_iso": "CZ",
+      "region": "Praga",
+      "lat": 50.075,
+      "lon": 14.438,
+      "x": 535.5,
+      "y": 91.9,
+      "aliases": [
+        "Praha",
+        "Prague"
+      ]
+    },
+    {
+      "id": "va-ciudad-del-vaticano",
+      "ciudad": "Ciudad del Vaticano",
+      "pais": "Vaticano",
+      "pais_iso": "VA",
+      "region": null,
+      "lat": 41.903,
+      "lon": 12.453,
+      "x": 531.9,
+      "y": 118.1,
+      "aliases": [
+        "Vaticano",
+        "Vatican City"
+      ]
+    },
+    {
+      "id": "us-allentown",
+      "ciudad": "Allentown",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Pensilvania",
+      "lat": 40.608,
+      "lon": -75.49,
+      "x": 304.7,
+      "y": 122.3,
+      "aliases": []
+    },
+    {
+      "id": "us-charleston",
+      "ciudad": "Charleston",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Carolina del Sur",
+      "lat": 32.776,
+      "lon": -79.931,
+      "x": 286.7,
+      "y": 147.9,
+      "aliases": [],
+      "nota": "Homónimo elegido: Charleston (Carolina del Sur); también existe en Virginia Occidental"
+    },
+    {
+      "id": "us-frisco",
+      "ciudad": "Frisco",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Texas",
+      "lat": 33.151,
+      "lon": -96.824,
+      "x": 242.0,
+      "y": 146.6,
+      "aliases": [],
+      "nota": "Homónimo elegido: Frisco (Texas)"
+    },
+    {
+      "id": "us-houston",
+      "ciudad": "Houston",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Texas",
+      "lat": 29.76,
+      "lon": -95.37,
+      "x": 243.1,
+      "y": 157.8,
+      "aliases": []
+    },
+    {
+      "id": "us-king-of-prussia",
+      "ciudad": "King of Prussia",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Pensilvania",
+      "lat": 40.101,
+      "lon": -75.384,
+      "x": 304.5,
+      "y": 123.9,
+      "aliases": []
+    },
+    {
+      "id": "us-kingsford",
+      "ciudad": "Kingsford",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva York",
+      "lat": 42.9,
+      "lon": -75.5,
+      "x": 306.7,
+      "y": 114.8,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Nueva York): no se ha localizado el punto exacto; la Kingsford conocida está en Míchigan"
+    },
+    {
+      "id": "us-lake-oswego",
+      "ciudad": "Lake Oswego",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oregón",
+      "lat": 45.42,
+      "lon": -122.67,
+      "x": 189.9,
+      "y": 106.7,
+      "aliases": []
+    },
+    {
+      "id": "us-las-vegas",
+      "ciudad": "Las Vegas",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nevada",
+      "lat": 36.17,
+      "lon": -115.14,
+      "x": 196.6,
+      "y": 136.7,
+      "aliases": [
+        "Vegas"
+      ]
+    },
+    {
+      "id": "us-lumina-valley",
+      "ciudad": "Lumina Valley",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Colorado",
+      "lat": 39.0,
+      "lon": -105.55,
+      "x": 225.0,
+      "y": 127.5,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Colorado): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-minneapolis",
+      "ciudad": "Minneapolis",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Minnesota",
+      "lat": 44.98,
+      "lon": -93.265,
+      "x": 263.7,
+      "y": 108.1,
+      "aliases": []
+    },
+    {
+      "id": "us-newton",
+      "ciudad": "Newton",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Massachusetts",
+      "lat": 42.337,
+      "lon": -71.209,
+      "x": 317.2,
+      "y": 116.7,
+      "aliases": []
+    },
+    {
+      "id": "us-nueva-orleans",
+      "ciudad": "Nueva Orleans",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Luisiana",
+      "lat": 29.951,
+      "lon": -90.072,
+      "x": 257.5,
+      "y": 157.1,
+      "aliases": [
+        "New Orleans"
+      ]
+    },
+    {
+      "id": "us-oakland",
+      "ciudad": "Oakland",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 37.804,
+      "lon": -122.271,
+      "x": 179.9,
+      "y": 131.4,
+      "aliases": []
+    },
+    {
+      "id": "us-portland",
+      "ciudad": "Portland",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oregón",
+      "lat": 45.515,
+      "lon": -122.679,
+      "x": 190.1,
+      "y": 106.4,
+      "aliases": [],
+      "nota": "Homónimo elegido: Portland (Oregón); también existe en Maine"
+    },
+    {
+      "id": "us-provincetown",
+      "ciudad": "Provincetown",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Massachusetts",
+      "lat": 42.052,
+      "lon": -70.186,
+      "x": 319.6,
+      "y": 117.6,
+      "aliases": []
+    },
+    {
+      "id": "us-savannah",
+      "ciudad": "Savannah",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Georgia",
+      "lat": 32.081,
+      "lon": -81.091,
+      "x": 283.1,
+      "y": 150.1,
+      "aliases": []
+    },
+    {
+      "id": "us-watertown",
+      "ciudad": "Watertown",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Dakota del Sur",
+      "lat": 44.899,
+      "lon": -97.115,
+      "x": 253.9,
+      "y": 108.4,
+      "aliases": []
+    },
+    {
+      "id": "us-west-chester",
+      "ciudad": "West Chester",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Pensilvania",
+      "lat": 39.96,
+      "lon": -75.606,
+      "x": 303.8,
+      "y": 124.4,
+      "aliases": []
+    },
+    {
+      "id": "ca-montreal",
+      "ciudad": "Montreal",
+      "pais": "Canadá",
+      "pais_iso": "CA",
+      "region": "Quebec",
+      "lat": 45.502,
+      "lon": -73.567,
+      "x": 314.1,
+      "y": 106.5,
+      "aliases": [
+        "Montréal"
+      ]
+    },
+    {
+      "id": "kr-seul",
+      "ciudad": "Seúl",
+      "pais": "Corea del Sur",
+      "pais_iso": "KR",
+      "region": null,
+      "lat": 37.567,
+      "lon": 126.978,
+      "x": 832.6,
+      "y": 132.2,
+      "aliases": [
+        "Seoul"
+      ]
+    },
+    {
+      "id": "br-rio-de-janeiro",
+      "ciudad": "Río de Janeiro",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "region": "Río de Janeiro",
+      "lat": -22.907,
+      "lon": -43.173,
+      "x": 381.5,
+      "y": 329.7,
+      "aliases": [
+        "Rio de Janeiro"
+      ]
+    },
+    {
+      "id": "fr-saint-tropez",
+      "ciudad": "Saint-Tropez",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Provenza-Alpes-Costa Azul",
+      "lat": 43.272,
+      "lon": 6.64,
+      "x": 516.9,
+      "y": 113.6,
+      "aliases": [
+        "Saint Tropez"
+      ]
+    },
+    {
+      "id": "mc-montecarlo",
+      "ciudad": "Montecarlo",
+      "pais": "Mónaco",
+      "pais_iso": "MC",
+      "region": null,
+      "lat": 43.738,
+      "lon": 7.424,
+      "x": 518.8,
+      "y": 112.1,
+      "aliases": [
+        "Monte Carlo",
+        "Monte-Carlo"
+      ]
+    },
+    {
+      "id": "ch-st-moritz",
+      "ciudad": "St. Moritz",
+      "pais": "Suiza",
+      "pais_iso": "CH",
+      "region": "Grisones",
+      "lat": 46.49,
+      "lon": 9.836,
+      "x": 524.6,
+      "y": 103.3,
+      "aliases": [
+        "Sankt Moritz",
+        "Saint-Moritz",
+        "St Moritz"
+      ]
+    },
+    {
+      "id": "gr-coves",
+      "ciudad": "Coves",
+      "pais": "Grecia",
+      "pais_iso": "GR",
+      "region": null,
+      "lat": 39.07,
+      "lon": 21.82,
+      "x": 556.7,
+      "y": 127.3,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Grecia): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-aspen",
+      "ciudad": "Aspen",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Colorado",
+      "lat": 39.191,
+      "lon": -106.818,
+      "x": 221.9,
+      "y": 126.9,
+      "aliases": []
+    },
+    {
+      "id": "us-burlington",
+      "ciudad": "Burlington",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Vermont",
+      "lat": 44.476,
+      "lon": -73.212,
+      "x": 314.0,
+      "y": 109.8,
+      "aliases": [],
+      "nota": "Homónimo elegido: Burlington (Vermont); hay varias en EE. UU."
+    },
+    {
+      "id": "us-cleveland",
+      "ciudad": "Cleveland",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Ohio",
+      "lat": 41.499,
+      "lon": -81.694,
+      "x": 289.5,
+      "y": 119.4,
+      "aliases": []
+    },
+    {
+      "id": "us-columbus",
+      "ciudad": "Columbus",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Ohio",
+      "lat": 39.961,
+      "lon": -82.999,
+      "x": 284.6,
+      "y": 124.4,
+      "aliases": []
+    },
+    {
+      "id": "us-nashville",
+      "ciudad": "Nashville",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Tennessee",
+      "lat": 36.163,
+      "lon": -86.782,
+      "x": 271.3,
+      "y": 136.8,
+      "aliases": []
+    },
+    {
+      "id": "us-pittsburgh",
+      "ciudad": "Pittsburgh",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Pensilvania",
+      "lat": 40.441,
+      "lon": -79.996,
+      "x": 292.9,
+      "y": 122.8,
+      "aliases": []
+    },
+    {
+      "id": "us-sacramento",
+      "ciudad": "Sacramento",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 38.582,
+      "lon": -121.494,
+      "x": 182.9,
+      "y": 128.9,
+      "aliases": []
+    },
+    {
+      "id": "gb-exeter",
+      "ciudad": "Exeter",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Devon",
+      "lat": 50.726,
+      "lon": -3.527,
+      "x": 491.3,
+      "y": 89.9,
+      "aliases": []
+    },
+    {
+      "id": "gb-york",
+      "ciudad": "York",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Yorkshire del Norte",
+      "lat": 53.96,
+      "lon": -1.081,
+      "x": 497.3,
+      "y": 79.8,
+      "aliases": []
+    },
+    {
+      "id": "de-hamburgo",
+      "ciudad": "Hamburgo",
+      "pais": "Alemania",
+      "pais_iso": "DE",
+      "region": "Hamburgo",
+      "lat": 53.551,
+      "lon": 9.994,
+      "x": 524.0,
+      "y": 81.1,
+      "aliases": [
+        "Hamburg"
+      ]
+    },
+    {
+      "id": "es-cordoba",
+      "ciudad": "Córdoba",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 37.888,
+      "lon": -4.779,
+      "x": 487.4,
+      "y": 131.1,
+      "aliases": [
+        "Cordoba"
+      ]
+    },
+    {
+      "id": "es-malaga",
+      "ciudad": "Málaga",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 36.72,
+      "lon": -4.42,
+      "x": 488.3,
+      "y": 135.0,
+      "aliases": [
+        "Malaga"
+      ]
+    },
+    {
+      "id": "es-ronda",
+      "ciudad": "Ronda",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 36.742,
+      "lon": -5.167,
+      "x": 486.3,
+      "y": 134.9,
+      "aliases": []
+    },
+    {
+      "id": "es-sevilla",
+      "ciudad": "Sevilla",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 37.389,
+      "lon": -5.984,
+      "x": 484.2,
+      "y": 132.8,
+      "aliases": [
+        "Seville"
+      ]
+    },
+    {
+      "id": "gr-atenas",
+      "ciudad": "Atenas",
+      "pais": "Grecia",
+      "pais_iso": "GR",
+      "region": "Ática",
+      "lat": 37.984,
+      "lon": 23.728,
+      "x": 562.0,
+      "y": 130.8,
+      "aliases": [
+        "Athens",
+        "Athína"
+      ]
+    },
+    {
+      "id": "gr-mykonos",
+      "ciudad": "Mykonos",
+      "pais": "Grecia",
+      "pais_iso": "GR",
+      "region": "Egeo Meridional",
+      "lat": 37.446,
+      "lon": 25.329,
+      "x": 566.3,
+      "y": 132.6,
+      "aliases": [
+        "Míconos"
+      ]
+    },
+    {
+      "id": "gr-naxos",
+      "ciudad": "Naxos",
+      "pais": "Grecia",
+      "pais_iso": "GR",
+      "region": "Egeo Meridional",
+      "lat": 37.103,
+      "lon": 25.376,
+      "x": 566.5,
+      "y": 133.7,
+      "aliases": []
+    },
+    {
+      "id": "us-bend",
+      "ciudad": "Bend",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oregón",
+      "lat": 44.058,
+      "lon": -121.315,
+      "x": 191.2,
+      "y": 111.1,
+      "aliases": []
+    },
+    {
+      "id": "us-redmond",
+      "ciudad": "Redmond",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oregón",
+      "lat": 44.272,
+      "lon": -121.174,
+      "x": 191.9,
+      "y": 110.4,
+      "aliases": [],
+      "nota": "Homónimo elegido: Redmond (Oregón), junto a Bend en el libro; también existe en Washington"
+    },
+    {
+      "id": "us-dallas",
+      "ciudad": "Dallas",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Texas",
+      "lat": 32.777,
+      "lon": -96.797,
+      "x": 241.8,
+      "y": 147.9,
+      "aliases": []
+    },
+    {
+      "id": "us-denver",
+      "ciudad": "Denver",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Colorado",
+      "lat": 39.739,
+      "lon": -104.99,
+      "x": 227.3,
+      "y": 125.1,
+      "aliases": []
+    },
+    {
+      "id": "us-dodge-city",
+      "ciudad": "Dodge City",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Kansas",
+      "lat": 37.752,
+      "lon": -100.017,
+      "x": 238.1,
+      "y": 131.6,
+      "aliases": []
+    },
+    {
+      "id": "us-indianapolis",
+      "ciudad": "Indianapolis",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Indiana",
+      "lat": 39.768,
+      "lon": -86.158,
+      "x": 276.3,
+      "y": 125.0,
+      "aliases": []
+    },
+    {
+      "id": "us-irvine",
+      "ciudad": "Irvine",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 33.684,
+      "lon": -117.826,
+      "x": 186.7,
+      "y": 144.9,
+      "aliases": []
+    },
+    {
+      "id": "us-kansas-city",
+      "ciudad": "Kansas City",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Misuri",
+      "lat": 39.1,
+      "lon": -94.579,
+      "x": 253.7,
+      "y": 127.2,
+      "aliases": [],
+      "nota": "Homónimo elegido: Kansas City (Misuri); también existe en Kansas"
+    },
+    {
+      "id": "us-kayenta",
+      "ciudad": "Kayenta",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Arizona",
+      "lat": 36.727,
+      "lon": -110.255,
+      "x": 210.1,
+      "y": 134.9,
+      "aliases": []
+    },
+    {
+      "id": "us-napa",
+      "ciudad": "Napa",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 38.297,
+      "lon": -122.286,
+      "x": 180.5,
+      "y": 129.8,
+      "aliases": []
+    },
+    {
+      "id": "us-newport",
+      "ciudad": "Newport",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Rhode Island",
+      "lat": 41.49,
+      "lon": -71.313,
+      "x": 316.2,
+      "y": 119.4,
+      "aliases": []
+    },
+    {
+      "id": "us-pagosa-springs",
+      "ciudad": "Pagosa Springs",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Colorado",
+      "lat": 37.269,
+      "lon": -107.01,
+      "x": 219.2,
+      "y": 133.2,
+      "aliases": []
+    },
+    {
+      "id": "us-san-antonio",
+      "ciudad": "San Antonio",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Texas",
+      "lat": 29.424,
+      "lon": -98.494,
+      "x": 234.4,
+      "y": 158.9,
+      "aliases": []
+    },
+    {
+      "id": "us-santa-cruz",
+      "ciudad": "Santa Cruz",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 36.974,
+      "lon": -122.03,
+      "x": 179.4,
+      "y": 134.1,
+      "aliases": [],
+      "nota": "Homónimo elegido: Santa Cruz (California)"
+    },
+    {
+      "id": "us-santa-fe",
+      "ciudad": "Santa Fe",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nuevo México",
+      "lat": 35.687,
+      "lon": -105.938,
+      "x": 220.3,
+      "y": 138.3,
+      "aliases": []
+    },
+    {
+      "id": "us-sausalito",
+      "ciudad": "Sausalito",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 37.859,
+      "lon": -122.485,
+      "x": 179.4,
+      "y": 131.2,
+      "aliases": []
+    },
+    {
+      "id": "us-st-louis",
+      "ciudad": "St. Louis",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Misuri",
+      "lat": 38.627,
+      "lon": -90.199,
+      "x": 264.6,
+      "y": 128.7,
+      "aliases": [
+        "Saint Louis",
+        "San Luis"
+      ]
+    },
+    {
+      "id": "us-belmont",
+      "ciudad": "Belmont",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Massachusetts",
+      "lat": 42.396,
+      "lon": -71.178,
+      "x": 317.3,
+      "y": 116.5,
+      "aliases": [],
+      "nota": "Homónimo elegido: Belmont (Massachusetts), junto a Boston en el libro"
+    },
+    {
+      "id": "ru-cheliabinsk",
+      "ciudad": "Cheliábinsk",
+      "pais": "Rusia",
+      "pais_iso": "RU",
+      "region": "Cheliábinsk",
+      "lat": 55.16,
+      "lon": 61.4,
+      "x": 646.3,
+      "y": 76.1,
+      "aliases": [
+        "Chelyabinsk"
+      ]
+    },
+    {
+      "id": "ch-zurich",
+      "ciudad": "Zúrich",
+      "pais": "Suiza",
+      "pais_iso": "CH",
+      "region": "Zúrich",
+      "lat": 47.377,
+      "lon": 8.541,
+      "x": 521.3,
+      "y": 100.5,
+      "aliases": [
+        "Zurich"
+      ]
+    },
+    {
+      "id": "us-elmwood",
+      "ciudad": "Elmwood",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Massachusetts",
+      "lat": 42.3,
+      "lon": -72.1,
+      "x": 314.9,
+      "y": 116.8,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Massachusetts): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-pineford",
+      "ciudad": "Pineford",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Tennessee",
+      "lat": 35.8,
+      "lon": -86.4,
+      "x": 272.0,
+      "y": 138.0,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Tennessee): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-prosperity",
+      "ciudad": "Prosperity",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Texas",
+      "lat": 31.5,
+      "lon": -99.3,
+      "x": 233.9,
+      "y": 152.0,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Texas): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-winter-river",
+      "ciudad": "Winter River",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Colorado",
+      "lat": 39.0,
+      "lon": -105.55,
+      "x": 225.0,
+      "y": 127.5,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Colorado): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-phoenix-ridge",
+      "ciudad": "Phoenix Ridge",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": null,
+      "lat": 39.8,
+      "lon": -98.6,
+      "x": 244.0,
+      "y": 124.9,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de EE. UU.): sin región en el libro, no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-redpine",
+      "ciudad": "Redpine",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": null,
+      "lat": 39.8,
+      "lon": -98.6,
+      "x": 244.0,
+      "y": 124.9,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de EE. UU.): sin región en el libro, no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-thunder-peak",
+      "ciudad": "Thunder Peak",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": null,
+      "lat": 39.8,
+      "lon": -98.6,
+      "x": 244.0,
+      "y": 124.9,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de EE. UU.): sin región en el libro, no se ha localizado el punto exacto"
+    },
+    {
+      "id": "ca-beaumont",
+      "ciudad": "Beaumont",
+      "pais": "Canadá",
+      "pais_iso": "CA",
+      "region": "Ontario",
+      "lat": 49.0,
+      "lon": -83.0,
+      "x": 294.3,
+      "y": 95.3,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Ontario): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "ca-londres",
+      "ciudad": "Londres",
+      "pais": "Canadá",
+      "pais_iso": "CA",
+      "region": "Ontario",
+      "lat": 42.985,
+      "lon": -81.246,
+      "x": 292.1,
+      "y": 114.6,
+      "aliases": [
+        "London"
+      ],
+      "nota": "Londres de Ontario"
+    },
+    {
+      "id": "ca-vancouver",
+      "ciudad": "Vancouver",
+      "pais": "Canadá",
+      "pais_iso": "CA",
+      "region": "Columbia Británica",
+      "lat": 49.283,
+      "lon": -123.121,
+      "x": 195.4,
+      "y": 94.4,
+      "aliases": []
+    },
+    {
+      "id": "us-detroit",
+      "ciudad": "Detroit",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Michigan",
+      "lat": 42.331,
+      "lon": -83.046,
+      "x": 286.8,
+      "y": 116.7,
+      "aliases": []
+    },
+    {
+      "id": "us-ensfield",
+      "ciudad": "Ensfield",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Washington",
+      "lat": 47.4,
+      "lon": -120.5,
+      "x": 198.6,
+      "y": 100.4,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro del estado de Washington): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-stramford",
+      "ciudad": "Stramford",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oklahoma",
+      "lat": 35.5,
+      "lon": -97.5,
+      "x": 242.4,
+      "y": 138.9,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Oklahoma): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "us-whistle-stop",
+      "ciudad": "Whistle Stop",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Alabama",
+      "lat": 32.8,
+      "lon": -86.8,
+      "x": 268.4,
+      "y": 147.8,
+      "aliases": [],
+      "aprox": true,
+      "nota": "Ubicación aproximada (centro de Alabama): no se ha localizado el punto exacto"
+    },
+    {
+      "id": "nl-la-haya",
+      "ciudad": "La Haya",
+      "pais": "Países Bajos",
+      "pais_iso": "NL",
+      "region": "Holanda Meridional",
+      "lat": 52.078,
+      "lon": 4.313,
+      "x": 510.4,
+      "y": 85.6,
+      "aliases": [
+        "Den Haag",
+        "The Hague"
+      ]
+    },
+    {
+      "id": "ru-sochi",
+      "ciudad": "Sochi",
+      "pais": "Rusia",
+      "pais_iso": "RU",
+      "region": "Krasnodar",
+      "lat": 43.585,
+      "lon": 39.72,
+      "x": 601.2,
+      "y": 112.6,
+      "aliases": [
+        "Sotchi"
+      ]
+    },
+    {
+      "id": "ar-pilar",
+      "ciudad": "Pilar",
+      "pais": "Argentina",
+      "pais_iso": "AR",
+      "region": "Buenos Aires",
+      "lat": -34.458,
+      "lon": -58.914,
+      "x": 343.7,
+      "y": 367.6,
+      "aliases": []
+    },
+    {
+      "id": "au-byron-bay",
+      "ciudad": "Byron Bay",
+      "pais": "Australia",
+      "pais_iso": "AU",
+      "region": "Nueva Gales del Sur",
+      "lat": -28.643,
+      "lon": 153.612,
+      "x": 915.0,
+      "y": 348.6,
+      "aliases": []
+    },
+    {
+      "id": "es-almeria",
+      "ciudad": "Almería",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 36.834,
+      "lon": -2.464,
+      "x": 493.4,
+      "y": 134.6,
+      "aliases": [
+        "Almeria"
+      ]
+    },
+    {
+      "id": "es-aviles",
+      "ciudad": "Avilés",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Principado de Asturias",
+      "lat": 43.556,
+      "lon": -5.924,
+      "x": 484.8,
+      "y": 112.7,
+      "aliases": [
+        "Aviles"
+      ]
+    },
+    {
+      "id": "es-bilbao",
+      "ciudad": "Bilbao",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "País Vasco",
+      "lat": 43.263,
+      "lon": -2.935,
+      "x": 492.4,
+      "y": 113.7,
+      "aliases": [
+        "Bilbo"
+      ]
+    },
+    {
+      "id": "es-catarroja",
+      "ciudad": "Catarroja",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Comunidad Valenciana",
+      "lat": 39.402,
+      "lon": -0.401,
+      "x": 498.9,
+      "y": 126.2,
+      "aliases": []
+    },
+    {
+      "id": "es-cudillero",
+      "ciudad": "Cudillero",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Principado de Asturias",
+      "lat": 43.563,
+      "lon": -6.145,
+      "x": 484.2,
+      "y": 112.7,
+      "aliases": []
+    },
+    {
+      "id": "es-cadiz",
+      "ciudad": "Cádiz",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 36.527,
+      "lon": -6.289,
+      "x": 483.4,
+      "y": 135.6,
+      "aliases": [
+        "Cadiz"
+      ]
+    },
+    {
+      "id": "es-el-ejido",
+      "ciudad": "El Ejido",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 36.776,
+      "lon": -2.815,
+      "x": 492.5,
+      "y": 134.8,
+      "aliases": []
+    },
+    {
+      "id": "es-gandia",
+      "ciudad": "Gandía",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Comunidad Valenciana",
+      "lat": 38.968,
+      "lon": -0.181,
+      "x": 499.4,
+      "y": 127.6,
+      "aliases": [
+        "Gandia"
+      ]
+    },
+    {
+      "id": "es-granada",
+      "ciudad": "Granada",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 37.177,
+      "lon": -3.599,
+      "x": 490.5,
+      "y": 133.5,
+      "aliases": []
+    },
+    {
+      "id": "es-mostoles",
+      "ciudad": "Móstoles",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Comunidad de Madrid",
+      "lat": 40.323,
+      "lon": -3.865,
+      "x": 489.9,
+      "y": 123.2,
+      "aliases": [
+        "Mostoles"
+      ]
+    },
+    {
+      "id": "es-santander",
+      "ciudad": "Santander",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cantabria",
+      "lat": 43.462,
+      "lon": -3.81,
+      "x": 490.2,
+      "y": 113.0,
+      "aliases": []
+    },
+    {
+      "id": "es-tarifa",
+      "ciudad": "Tarifa",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 36.014,
+      "lon": -5.604,
+      "x": 485.1,
+      "y": 137.3,
+      "aliases": []
+    },
+    {
+      "id": "es-valencia",
+      "ciudad": "Valencia",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Comunidad Valenciana",
+      "lat": 39.47,
+      "lon": -0.376,
+      "x": 498.9,
+      "y": 126.0,
+      "aliases": [
+        "València"
+      ]
+    },
+    {
+      "id": "us-albuquerque",
+      "ciudad": "Albuquerque",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nuevo México",
+      "lat": 35.084,
+      "lon": -106.651,
+      "x": 217.8,
+      "y": 140.3,
+      "aliases": []
+    },
+    {
+      "id": "us-asheville",
+      "ciudad": "Asheville",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Carolina del Norte",
+      "lat": 35.595,
+      "lon": -82.551,
+      "x": 282.0,
+      "y": 138.6,
+      "aliases": []
+    },
+    {
+      "id": "us-charlotte",
+      "ciudad": "Charlotte",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Carolina del Norte",
+      "lat": 35.227,
+      "lon": -80.843,
+      "x": 286.2,
+      "y": 139.8,
+      "aliases": []
+    },
+    {
+      "id": "us-clarkston",
+      "ciudad": "Clarkston",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Washington",
+      "lat": 46.416,
+      "lon": -117.045,
+      "x": 205.7,
+      "y": 103.5,
+      "aliases": []
+    },
+    {
+      "id": "us-cortez",
+      "ciudad": "Cortez",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Colorado",
+      "lat": 37.349,
+      "lon": -108.586,
+      "x": 215.2,
+      "y": 132.9,
+      "aliases": []
+    },
+    {
+      "id": "us-honolulu",
+      "ciudad": "Honolulu",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Hawái",
+      "lat": 21.307,
+      "lon": -157.858,
+      "x": 65.6,
+      "y": 185.5,
+      "aliases": []
+    },
+    {
+      "id": "us-malibu",
+      "ciudad": "Malibú",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.026,
+      "lon": -118.781,
+      "x": 184.5,
+      "y": 143.8,
+      "aliases": [
+        "Malibu"
+      ]
+    },
+    {
+      "id": "us-ocean-springs",
+      "ciudad": "Ocean Springs",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Mississippi",
+      "lat": 30.411,
+      "lon": -88.828,
+      "x": 261.2,
+      "y": 155.6,
+      "aliases": []
+    },
+    {
+      "id": "us-orlando",
+      "ciudad": "Orlando",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Florida",
+      "lat": 28.538,
+      "lon": -81.379,
+      "x": 280.0,
+      "y": 161.8,
+      "aliases": []
+    },
+    {
+      "id": "us-salem",
+      "ciudad": "Salem",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Massachusetts",
+      "lat": 42.519,
+      "lon": -70.896,
+      "x": 318.2,
+      "y": 116.1,
+      "aliases": []
+    },
+    {
+      "id": "us-santa-monica",
+      "ciudad": "Santa Mónica",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.019,
+      "lon": -118.491,
+      "x": 185.3,
+      "y": 143.8,
+      "aliases": [
+        "Santa Monica"
+      ]
+    },
+    {
+      "id": "us-shreveport",
+      "ciudad": "Shreveport",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Luisiana",
+      "lat": 32.525,
+      "lon": -93.75,
+      "x": 249.7,
+      "y": 148.7,
+      "aliases": []
+    },
+    {
+      "id": "us-snoqualmie",
+      "ciudad": "Snoqualmie",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Washington",
+      "lat": 47.529,
+      "lon": -121.826,
+      "x": 195.5,
+      "y": 100.0,
+      "aliases": []
+    },
+    {
+      "id": "gb-bath",
+      "ciudad": "Bath",
+      "pais": "Inglaterra",
+      "pais_iso": "GB",
+      "region": "Somerset",
+      "lat": 51.381,
+      "lon": -2.359,
+      "x": 494.2,
+      "y": 87.8,
+      "aliases": []
+    },
+    {
+      "id": "gb-oxford",
+      "ciudad": "Oxford",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Oxfordshire",
+      "lat": 51.752,
+      "lon": -1.258,
+      "x": 496.9,
+      "y": 86.7,
+      "aliases": []
+    },
+    {
+      "id": "gb-gibraltar",
+      "ciudad": "Gibraltar",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": null,
+      "lat": 36.141,
+      "lon": -5.354,
+      "x": 485.8,
+      "y": 136.8,
+      "aliases": []
+    },
+    {
+      "id": "us-hialeah",
+      "ciudad": "Hialeah",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Florida",
+      "lat": 25.858,
+      "lon": -80.278,
+      "x": 281.4,
+      "y": 170.6,
+      "aliases": []
+    },
+    {
+      "id": "us-miami-beach",
+      "ciudad": "Miami Beach",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Florida",
+      "lat": 25.79,
+      "lon": -80.13,
+      "x": 281.7,
+      "y": 170.8,
+      "aliases": []
+    },
+    {
+      "id": "us-coral-gables",
+      "ciudad": "Coral Gables",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Florida",
+      "lat": 25.721,
+      "lon": -80.268,
+      "x": 281.3,
+      "y": 171.0,
+      "aliases": []
+    },
+    {
+      "id": "us-key-biscayne",
+      "ciudad": "Key Biscayne",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Florida",
+      "lat": 25.693,
+      "lon": -80.162,
+      "x": 281.6,
+      "y": 171.1,
+      "aliases": []
+    },
+    {
+      "id": "us-tampa",
+      "ciudad": "Tampa",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Florida",
+      "lat": 27.951,
+      "lon": -82.458,
+      "x": 276.7,
+      "y": 163.7,
+      "aliases": []
+    },
+    {
+      "id": "us-pasadena",
+      "ciudad": "Pasadena",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.148,
+      "lon": -118.145,
+      "x": 186.3,
+      "y": 143.4,
+      "aliases": [],
+      "nota": "Homónimo elegido: Pasadena (California), por el contexto de Los Ángeles en el libro"
+    },
+    {
+      "id": "us-burbank",
+      "ciudad": "Burbank",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.181,
+      "lon": -118.309,
+      "x": 185.9,
+      "y": 143.3,
+      "aliases": []
+    },
+    {
+      "id": "us-simi-valley",
+      "ciudad": "Simi Valley",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.269,
+      "lon": -118.781,
+      "x": 184.8,
+      "y": 143.0,
+      "aliases": []
+    },
+    {
+      "id": "us-altadena",
+      "ciudad": "Altadena",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.19,
+      "lon": -118.131,
+      "x": 186.4,
+      "y": 143.2,
+      "aliases": []
+    },
+    {
+      "id": "us-daly-city",
+      "ciudad": "Daly City",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 37.688,
+      "lon": -122.47,
+      "x": 179.2,
+      "y": 131.8,
+      "aliases": []
+    },
+    {
+      "id": "us-berkeley",
+      "ciudad": "Berkeley",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 37.872,
+      "lon": -122.273,
+      "x": 180.0,
+      "y": 131.2,
+      "aliases": []
+    },
+    {
+      "id": "us-baltimore",
+      "ciudad": "Baltimore",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Maryland",
+      "lat": 39.29,
+      "lon": -76.612,
+      "x": 300.6,
+      "y": 126.6,
+      "aliases": []
+    },
+    {
+      "id": "us-saranac-lake",
+      "ciudad": "Saranac Lake",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva York",
+      "lat": 44.329,
+      "lon": -74.131,
+      "x": 311.6,
+      "y": 110.2,
+      "aliases": []
+    },
+    {
+      "id": "us-tacoma",
+      "ciudad": "Tacoma",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Washington",
+      "lat": 47.253,
+      "lon": -122.444,
+      "x": 193.5,
+      "y": 100.9,
+      "aliases": []
+    },
+    {
+      "id": "us-olympia",
+      "ciudad": "Olympia",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Washington",
+      "lat": 47.038,
+      "lon": -122.9,
+      "x": 192.0,
+      "y": 101.6,
+      "aliases": []
+    },
+    {
+      "id": "us-lynden",
+      "ciudad": "Lynden",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Washington",
+      "lat": 48.947,
+      "lon": -122.452,
+      "x": 196.4,
+      "y": 95.5,
+      "aliases": []
+    },
+    {
+      "id": "us-eugene",
+      "ciudad": "Eugene",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oregón",
+      "lat": 44.052,
+      "lon": -123.087,
+      "x": 186.7,
+      "y": 111.1,
+      "aliases": []
+    },
+    {
+      "id": "us-ashland",
+      "ciudad": "Ashland",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oregón",
+      "lat": 42.195,
+      "lon": -122.709,
+      "x": 184.9,
+      "y": 117.1,
+      "aliases": [],
+      "nota": "Homónimo elegido: Ashland (Oregón), por el contexto de Seattle/Eugene en el libro"
+    },
+    {
+      "id": "us-hood-river",
+      "ciudad": "Hood River",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oregón",
+      "lat": 45.708,
+      "lon": -121.521,
+      "x": 193.3,
+      "y": 105.8,
+      "aliases": []
+    },
+    {
+      "id": "us-pendleton",
+      "ciudad": "Pendleton",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oregón",
+      "lat": 45.672,
+      "lon": -118.789,
+      "x": 200.1,
+      "y": 105.9,
+      "aliases": [],
+      "nota": "Homónimo elegido: Pendleton (Oregón), por Portland (Oregón) en el libro"
+    },
+    {
+      "id": "us-vail",
+      "ciudad": "Vail",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Colorado",
+      "lat": 39.64,
+      "lon": -106.374,
+      "x": 223.6,
+      "y": 125.4,
+      "aliases": []
+    },
+    {
+      "id": "us-phoenix",
+      "ciudad": "Phoenix",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Arizona",
+      "lat": 33.448,
+      "lon": -112.074,
+      "x": 201.7,
+      "y": 145.7,
+      "aliases": []
+    },
+    {
+      "id": "us-cheyenne",
+      "ciudad": "Cheyenne",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Wyoming",
+      "lat": 41.14,
+      "lon": -104.82,
+      "x": 229.5,
+      "y": 120.6,
+      "aliases": []
+    },
+    {
+      "id": "us-green-bay",
+      "ciudad": "Green Bay",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Wisconsin",
+      "lat": 44.519,
+      "lon": -88.02,
+      "x": 276.5,
+      "y": 109.6,
+      "aliases": []
+    },
+    {
+      "id": "us-asbury-park",
+      "ciudad": "Asbury Park",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva Jersey",
+      "lat": 40.22,
+      "lon": -74.012,
+      "x": 308.2,
+      "y": 123.5,
+      "aliases": []
+    },
+    {
+      "id": "us-shelton",
+      "ciudad": "Shelton",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Connecticut",
+      "lat": 41.316,
+      "lon": -73.093,
+      "x": 311.5,
+      "y": 120.0,
+      "aliases": []
+    },
+    {
+      "id": "gb-cambridge",
+      "ciudad": "Cambridge",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Cambridgeshire",
+      "lat": 52.205,
+      "lon": 0.119,
+      "x": 500.2,
+      "y": 85.2,
+      "aliases": [],
+      "nota": "Homónimo elegido: Cambridge (Inglaterra), por el contexto de Suffolk/Londres en el libro"
+    },
+    {
+      "id": "ie-cork",
+      "ciudad": "Cork",
+      "pais": "Irlanda",
+      "pais_iso": "IE",
+      "region": "Munster",
+      "lat": 51.898,
+      "lon": -8.475,
+      "x": 479.3,
+      "y": 86.2,
+      "aliases": []
+    },
+    {
+      "id": "fr-cannes",
+      "ciudad": "Cannes",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Provenza-Alpes-Costa Azul",
+      "lat": 43.553,
+      "lon": 7.017,
+      "x": 517.8,
+      "y": 112.7,
+      "aliases": []
+    },
+    {
+      "id": "fr-argeles-sur-mer",
+      "ciudad": "Argelès-sur-Mer",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Occitania",
+      "lat": 42.546,
+      "lon": 3.024,
+      "x": 507.7,
+      "y": 116.0,
+      "aliases": [
+        "Argeles-sur-Mer"
+      ]
+    },
+    {
+      "id": "es-palamos",
+      "ciudad": "Palamós",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cataluña",
+      "lat": 41.848,
+      "lon": 3.129,
+      "x": 508.0,
+      "y": 118.3,
+      "aliases": []
+    },
+    {
+      "id": "es-sant-cugat-del-valles",
+      "ciudad": "Sant Cugat del Vallès",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cataluña",
+      "lat": 41.472,
+      "lon": 2.086,
+      "x": 505.3,
+      "y": 119.5,
+      "aliases": [
+        "Sant Cugat"
+      ]
+    },
+    {
+      "id": "es-salamanca",
+      "ciudad": "Salamanca",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Castilla y León",
+      "lat": 40.97,
+      "lon": -5.664,
+      "x": 485.3,
+      "y": 121.1,
+      "aliases": []
+    },
+    {
+      "id": "es-segovia",
+      "ciudad": "Segovia",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Castilla y León",
+      "lat": 40.943,
+      "lon": -4.109,
+      "x": 489.3,
+      "y": 121.2,
+      "aliases": []
+    },
+    {
+      "id": "es-zaragoza",
+      "ciudad": "Zaragoza",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Aragón",
+      "lat": 41.649,
+      "lon": -0.887,
+      "x": 497.6,
+      "y": 118.9,
+      "aliases": []
+    },
+    {
+      "id": "es-antequera",
+      "ciudad": "Antequera",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 37.019,
+      "lon": -4.561,
+      "x": 487.9,
+      "y": 134.0,
+      "aliases": []
+    },
+    {
+      "id": "es-moguer",
+      "ciudad": "Moguer",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 37.275,
+      "lon": -6.838,
+      "x": 482.0,
+      "y": 133.1,
+      "aliases": []
+    },
+    {
+      "id": "es-altea",
+      "ciudad": "Altea",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Alicante",
+      "lat": 38.598,
+      "lon": -0.051,
+      "x": 499.8,
+      "y": 128.8,
+      "aliases": []
+    },
+    {
+      "id": "es-guadalest",
+      "ciudad": "Guadalest",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Alicante",
+      "lat": 38.678,
+      "lon": -0.199,
+      "x": 499.4,
+      "y": 128.6,
+      "aliases": []
+    },
+    {
+      "id": "es-tuejar",
+      "ciudad": "Tuéjar",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Comunidad Valenciana",
+      "lat": 39.79,
+      "lon": -1.0,
+      "x": 497.3,
+      "y": 124.9,
+      "aliases": []
+    },
+    {
+      "id": "es-titaguas",
+      "ciudad": "Titaguas",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Comunidad Valenciana",
+      "lat": 39.877,
+      "lon": -1.017,
+      "x": 497.3,
+      "y": 124.7,
+      "aliases": []
+    },
+    {
+      "id": "es-potes",
+      "ciudad": "Potes",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cantabria",
+      "lat": 43.153,
+      "lon": -4.623,
+      "x": 488.1,
+      "y": 114.0,
+      "aliases": []
+    },
+    {
+      "id": "it-pisa",
+      "ciudad": "Pisa",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Toscana",
+      "lat": 43.716,
+      "lon": 10.401,
+      "x": 526.4,
+      "y": 112.2,
+      "aliases": []
+    },
+    {
+      "id": "it-siena",
+      "ciudad": "Siena",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Toscana",
+      "lat": 43.318,
+      "lon": 11.331,
+      "x": 528.9,
+      "y": 113.5,
+      "aliases": []
+    },
+    {
+      "id": "it-san-gimignano",
+      "ciudad": "San Gimignano",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Toscana",
+      "lat": 43.468,
+      "lon": 11.043,
+      "x": 528.1,
+      "y": 113.0,
+      "aliases": []
+    },
+    {
+      "id": "mx-merida",
+      "ciudad": "Mérida",
+      "pais": "México",
+      "pais_iso": "MX",
+      "region": "Yucatán",
+      "lat": 20.967,
+      "lon": -89.592,
+      "x": 253.2,
+      "y": 186.6,
+      "aliases": [],
+      "nota": "Homónimo: Mérida (Yucatán) por el país indicado en el libro; existe otra en Venezuela (ve-merida)"
+    },
+    {
+      "id": "mx-oaxaca",
+      "ciudad": "Oaxaca",
+      "pais": "México",
+      "pais_iso": "MX",
+      "region": "Oaxaca",
+      "lat": 17.073,
+      "lon": -96.727,
+      "x": 231.7,
+      "y": 199.3,
+      "aliases": []
+    },
+    {
+      "id": "mx-cozumel",
+      "ciudad": "Cozumel",
+      "pais": "México",
+      "pais_iso": "MX",
+      "region": "Quintana Roo",
+      "lat": 20.423,
+      "lon": -86.922,
+      "x": 260.3,
+      "y": 188.4,
+      "aliases": []
+    },
+    {
+      "id": "ve-merida",
+      "ciudad": "Mérida",
+      "pais": "Venezuela",
+      "pais_iso": "VE",
+      "region": "Mérida",
+      "lat": 8.589,
+      "lon": -71.145,
+      "x": 300.6,
+      "y": 227.0,
+      "aliases": [],
+      "nota": "Homónimo: Mérida (Venezuela) por el país indicado en el libro; existe otra en México (mx-merida)"
+    },
+    {
+      "id": "ve-valencia",
+      "ciudad": "Valencia",
+      "pais": "Venezuela",
+      "pais_iso": "VE",
+      "region": "Carabobo",
+      "lat": 10.162,
+      "lon": -68.007,
+      "x": 309.6,
+      "y": 221.9,
+      "aliases": [],
+      "nota": "Homónimo: Valencia (Venezuela) por el país indicado en el libro; no confundir con la de España"
+    },
+    {
+      "id": "pr-san-juan",
+      "ciudad": "San Juan",
+      "pais": "Puerto Rico",
+      "pais_iso": "PR",
+      "region": null,
+      "lat": 18.466,
+      "lon": -66.106,
+      "x": 317.0,
+      "y": 194.8,
+      "aliases": []
+    },
+    {
+      "id": "ae-dubai",
+      "ciudad": "Dubái",
+      "pais": "Emiratos Árabes Unidos",
+      "pais_iso": "AE",
+      "region": "Dubái",
+      "lat": 25.205,
+      "lon": 55.271,
+      "x": 650.7,
+      "y": 172.7,
+      "aliases": [
+        "Dubai"
+      ]
+    },
+    {
+      "id": "my-george-town",
+      "ciudad": "George Town",
+      "pais": "Malasia",
+      "pais_iso": "MY",
+      "region": "Penang",
+      "lat": 5.414,
+      "lon": 100.329,
+      "x": 781.6,
+      "y": 237.4,
+      "aliases": []
+    },
+    {
+      "id": "au-frankston",
+      "ciudad": "Frankston",
+      "pais": "Australia",
+      "pais_iso": "AU",
+      "region": "Victoria",
+      "lat": -38.144,
+      "lon": 145.125,
+      "x": 879.3,
+      "y": 379.7,
+      "aliases": []
+    },
+    {
+      "id": "fi-helsinki",
+      "ciudad": "Helsinki",
+      "pais": "Finlandia",
+      "pais_iso": "FI",
+      "region": "Uusimaa",
+      "lat": 60.17,
+      "lon": 24.938,
+      "x": 557.3,
+      "y": 61.0,
+      "aliases": [],
+      "nota": "El libro escribe el país como «Filandia»; se resuelve a Finlandia"
+    },
+    {
+      "id": "de-bremen",
+      "ciudad": "Bremen",
+      "pais": "Alemania",
+      "pais_iso": "DE",
+      "region": "Bremen",
+      "lat": 53.079,
+      "lon": 8.802,
+      "x": 521.2,
+      "y": 82.5,
+      "aliases": []
+    },
+    {
+      "id": "au-brisbane",
+      "ciudad": "Brisbane",
+      "pais": "Australia",
+      "pais_iso": "AU",
+      "region": "Queensland",
+      "lat": -27.47,
+      "lon": 153.026,
+      "x": 914.8,
+      "y": 344.7,
+      "aliases": []
+    },
+    {
+      "id": "br-sao-paulo",
+      "ciudad": "São Paulo",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "region": "São Paulo",
+      "lat": -23.551,
+      "lon": -46.633,
+      "x": 372.2,
+      "y": 331.9,
+      "aliases": [
+        "Sao Paulo"
+      ]
+    },
+    {
+      "id": "ca-calgary",
+      "ciudad": "Calgary",
+      "pais": "Canadá",
+      "pais_iso": "CA",
+      "region": "Alberta",
+      "lat": 51.045,
+      "lon": -114.072,
+      "x": 220.7,
+      "y": 88.9,
+      "aliases": []
+    },
+    {
+      "id": "ca-fort-langley",
+      "ciudad": "Fort Langley",
+      "pais": "Canadá",
+      "pais_iso": "CA",
+      "region": "Columbia Británica",
+      "lat": 49.168,
+      "lon": -122.578,
+      "x": 196.5,
+      "y": 94.8,
+      "aliases": []
+    },
+    {
+      "id": "cl-santiago-de-chile",
+      "ciudad": "Santiago de Chile",
+      "pais": "Chile",
+      "pais_iso": "CL",
+      "region": "Región Metropolitana de Santiago",
+      "lat": -33.449,
+      "lon": -70.669,
+      "x": 311.9,
+      "y": 364.3,
+      "aliases": [
+        "Santiago"
+      ]
+    },
+    {
+      "id": "cl-ancud",
+      "ciudad": "Ancud",
+      "pais": "Chile",
+      "pais_iso": "CL",
+      "region": "Los Lagos",
+      "lat": -41.869,
+      "lon": -73.828,
+      "x": 310.1,
+      "y": 391.8,
+      "aliases": []
+    },
+    {
+      "id": "cl-quellon",
+      "ciudad": "Quellón",
+      "pais": "Chile",
+      "pais_iso": "CL",
+      "region": "Los Lagos",
+      "lat": -43.117,
+      "lon": -73.617,
+      "x": 311.7,
+      "y": 395.8,
+      "aliases": [
+        "Quellon"
+      ]
+    },
+    {
+      "id": "cn-jinan",
+      "ciudad": "Jinan",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Shandong",
+      "lat": 36.651,
+      "lon": 117.12,
+      "x": 807.9,
+      "y": 135.2,
+      "aliases": [
+        "Tsinan"
+      ]
+    },
+    {
+      "id": "cn-shenzhen",
+      "ciudad": "Shenzhen",
+      "pais": "China",
+      "pais_iso": "CN",
+      "region": "Guangdong",
+      "lat": 22.543,
+      "lon": 114.058,
+      "x": 812.9,
+      "y": 181.4,
+      "aliases": []
+    },
+    {
+      "id": "eg-el-cairo",
+      "ciudad": "El Cairo",
+      "pais": "Egipto",
+      "pais_iso": "EG",
+      "region": null,
+      "lat": 30.044,
+      "lon": 31.236,
+      "x": 584.0,
+      "y": 156.8,
+      "aliases": [
+        "Cairo"
+      ]
+    },
+    {
+      "id": "es-villa-de-mazo",
+      "ciudad": "Villa de Mazo",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Islas Canarias",
+      "lat": 28.608,
+      "lon": -17.778,
+      "x": 451.9,
+      "y": 161.5,
+      "aliases": []
+    },
+    {
+      "id": "es-mataro",
+      "ciudad": "Mataró",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cataluña",
+      "lat": 41.54,
+      "lon": 2.444,
+      "x": 506.2,
+      "y": 119.3,
+      "aliases": [
+        "Mataro"
+      ]
+    },
+    {
+      "id": "es-begur",
+      "ciudad": "Begur",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cataluña",
+      "lat": 41.954,
+      "lon": 3.208,
+      "x": 508.2,
+      "y": 117.9,
+      "aliases": [
+        "Bagur"
+      ]
+    },
+    {
+      "id": "es-cambrils",
+      "ciudad": "Cambrils",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cataluña",
+      "lat": 41.067,
+      "lon": 1.059,
+      "x": 502.7,
+      "y": 120.8,
+      "aliases": []
+    },
+    {
+      "id": "es-comillas",
+      "ciudad": "Comillas",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cantabria",
+      "lat": 43.386,
+      "lon": -4.291,
+      "x": 489.0,
+      "y": 113.3,
+      "aliases": []
+    },
+    {
+      "id": "es-leon",
+      "ciudad": "León",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Castilla y León",
+      "lat": 42.599,
+      "lon": -5.567,
+      "x": 485.7,
+      "y": 115.8,
+      "aliases": [
+        "Leon"
+      ]
+    },
+    {
+      "id": "es-marbella",
+      "ciudad": "Marbella",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Andalucía",
+      "lat": 36.51,
+      "lon": -4.886,
+      "x": 487.1,
+      "y": 135.6,
+      "aliases": []
+    },
+    {
+      "id": "es-reus",
+      "ciudad": "Reus",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cataluña",
+      "lat": 41.156,
+      "lon": 1.106,
+      "x": 502.8,
+      "y": 120.5,
+      "aliases": []
+    },
+    {
+      "id": "es-santa-cruz-de-la-palma",
+      "ciudad": "Santa Cruz de La Palma",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Islas Canarias",
+      "lat": 28.684,
+      "lon": -17.765,
+      "x": 451.9,
+      "y": 161.3,
+      "aliases": []
+    },
+    {
+      "id": "es-tarragona",
+      "ciudad": "Tarragona",
+      "pais": "España",
+      "pais_iso": "ES",
+      "region": "Cataluña",
+      "lat": 41.119,
+      "lon": 1.245,
+      "x": 503.1,
+      "y": 120.6,
+      "aliases": []
+    },
+    {
+      "id": "fr-port-grimaud",
+      "ciudad": "Port Grimaud",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Provenza-Alpes-Costa Azul",
+      "lat": 43.274,
+      "lon": 6.579,
+      "x": 516.7,
+      "y": 113.6,
+      "aliases": [
+        "Port-Grimaud"
+      ]
+    },
+    {
+      "id": "fr-sainte-maxime",
+      "ciudad": "Sainte-Maxime",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Provenza-Alpes-Costa Azul",
+      "lat": 43.309,
+      "lon": 6.636,
+      "x": 516.9,
+      "y": 113.5,
+      "aliases": [
+        "Sainte Maxime"
+      ]
+    },
+    {
+      "id": "fr-toulouse",
+      "ciudad": "Toulouse",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "region": "Occitania",
+      "lat": 43.605,
+      "lon": 1.444,
+      "x": 503.6,
+      "y": 112.6,
+      "aliases": [
+        "Tolosa"
+      ]
+    },
+    {
+      "id": "gb-kings-lynn",
+      "ciudad": "King's Lynn",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Norfolk",
+      "lat": 52.754,
+      "lon": 0.395,
+      "x": 500.9,
+      "y": 83.5,
+      "aliases": [
+        "Kings Lynn"
+      ]
+    },
+    {
+      "id": "gb-dinnet",
+      "ciudad": "Dinnet",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Aberdeenshire",
+      "lat": 57.077,
+      "lon": -2.897,
+      "x": 493.1,
+      "y": 70.3,
+      "aliases": []
+    },
+    {
+      "id": "gb-ely",
+      "ciudad": "Ely",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Cambridgeshire",
+      "lat": 52.399,
+      "lon": 0.262,
+      "x": 500.6,
+      "y": 84.6,
+      "aliases": []
+    },
+    {
+      "id": "gb-lancaster",
+      "ciudad": "Lancaster",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Lancashire",
+      "lat": 54.047,
+      "lon": -2.801,
+      "x": 493.2,
+      "y": 79.5,
+      "aliases": []
+    },
+    {
+      "id": "gb-leeds",
+      "ciudad": "Leeds",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Yorkshire del Oeste",
+      "lat": 53.801,
+      "lon": -1.549,
+      "x": 496.2,
+      "y": 80.3,
+      "aliases": []
+    },
+    {
+      "id": "gb-newcastle",
+      "ciudad": "Newcastle",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Tyne y Wear",
+      "lat": 54.978,
+      "lon": -1.618,
+      "x": 496.1,
+      "y": 76.7,
+      "aliases": [
+        "Newcastle upon Tyne"
+      ],
+      "nota": "Homónimo elegido: Newcastle upon Tyne, junto a Leeds en el libro; existe también Newcastle-under-Lyme"
+    },
+    {
+      "id": "gb-norwich",
+      "ciudad": "Norwich",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Norfolk",
+      "lat": 52.63,
+      "lon": 1.297,
+      "x": 503.1,
+      "y": 83.9,
+      "aliases": []
+    },
+    {
+      "id": "gb-st-albans",
+      "ciudad": "St Albans",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Hertfordshire",
+      "lat": 51.755,
+      "lon": -0.336,
+      "x": 499.1,
+      "y": 86.6,
+      "aliases": [
+        "St. Albans",
+        "Saint Albans"
+      ]
+    },
+    {
+      "id": "gb-tiverton",
+      "ciudad": "Tiverton",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Devon",
+      "lat": 50.902,
+      "lon": -3.488,
+      "x": 491.4,
+      "y": 89.3,
+      "aliases": []
+    },
+    {
+      "id": "gb-whitstable",
+      "ciudad": "Whitstable",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Kent",
+      "lat": 51.361,
+      "lon": 1.026,
+      "x": 502.4,
+      "y": 87.9,
+      "aliases": []
+    },
+    {
+      "id": "gb-windsor",
+      "ciudad": "Windsor",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "region": "Berkshire",
+      "lat": 51.484,
+      "lon": -0.604,
+      "x": 498.4,
+      "y": 87.5,
+      "aliases": []
+    },
+    {
+      "id": "ie-skibbereen",
+      "ciudad": "Skibbereen",
+      "pais": "Irlanda",
+      "pais_iso": "IE",
+      "region": "Munster",
+      "lat": 51.55,
+      "lon": -9.267,
+      "x": 477.3,
+      "y": 87.3,
+      "aliases": []
+    },
+    {
+      "id": "it-nemi",
+      "ciudad": "Nemi",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "region": "Lacio",
+      "lat": 41.721,
+      "lon": 12.715,
+      "x": 532.6,
+      "y": 118.7,
+      "aliases": []
+    },
+    {
+      "id": "mx-cancun",
+      "ciudad": "Cancún",
+      "pais": "México",
+      "pais_iso": "MX",
+      "region": "Quintana Roo",
+      "lat": 21.161,
+      "lon": -86.851,
+      "x": 260.9,
+      "y": 185.9,
+      "aliases": [
+        "Cancun"
+      ]
+    },
+    {
+      "id": "mx-tulum",
+      "ciudad": "Tulum",
+      "pais": "México",
+      "pais_iso": "MX",
+      "region": "Quintana Roo",
+      "lat": 20.211,
+      "lon": -87.465,
+      "x": 258.7,
+      "y": 189.1,
+      "aliases": []
+    },
+    {
+      "id": "ng-lagos",
+      "ciudad": "Lagos",
+      "pais": "Nigeria",
+      "pais_iso": "NG",
+      "region": "Lagos",
+      "lat": 6.524,
+      "lon": 3.379,
+      "x": 509.4,
+      "y": 233.7,
+      "aliases": []
+    },
+    {
+      "id": "ng-ile-ife",
+      "ciudad": "Ile-Ife",
+      "pais": "Nigeria",
+      "pais_iso": "NG",
+      "region": "Osun",
+      "lat": 7.482,
+      "lon": 4.56,
+      "x": 512.7,
+      "y": 230.6,
+      "aliases": [
+        "Ife"
+      ]
+    },
+    {
+      "id": "pt-lisboa",
+      "ciudad": "Lisboa",
+      "pais": "Portugal",
+      "pais_iso": "PT",
+      "region": null,
+      "lat": 38.722,
+      "lon": -9.139,
+      "x": 476.1,
+      "y": 128.4,
+      "aliases": [
+        "Lisbon"
+      ]
+    },
+    {
+      "id": "ph-baguio",
+      "ciudad": "Baguio",
+      "pais": "Filipinas",
+      "pais_iso": "PH",
+      "region": "Benguet",
+      "lat": 16.402,
+      "lon": 120.596,
+      "x": 834.7,
+      "y": 201.5,
+      "aliases": [
+        "Baguio City"
+      ]
+    },
+    {
+      "id": "th-kamphaeng-saen",
+      "ciudad": "Kamphaeng Saen",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Nakhon Pathom",
+      "lat": 14.016,
+      "lon": 99.988,
+      "x": 778.4,
+      "y": 209.3,
+      "aliases": []
+    },
+    {
+      "id": "th-kanchanaburi",
+      "ciudad": "Kanchanaburi",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Kanchanaburi",
+      "lat": 14.004,
+      "lon": 99.548,
+      "x": 777.2,
+      "y": 209.3,
+      "aliases": []
+    },
+    {
+      "id": "th-nonthaburi",
+      "ciudad": "Nonthaburi",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Nonthaburi",
+      "lat": 13.862,
+      "lon": 100.514,
+      "x": 780.0,
+      "y": 209.8,
+      "aliases": []
+    },
+    {
+      "id": "th-pak-chong",
+      "ciudad": "Pak Chong",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Nakhon Ratchasima",
+      "lat": 14.708,
+      "lon": 101.416,
+      "x": 782.2,
+      "y": 207.0,
+      "aliases": []
+    },
+    {
+      "id": "th-phayao",
+      "ciudad": "Phayao",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Phayao",
+      "lat": 19.166,
+      "lon": 99.902,
+      "x": 776.0,
+      "y": 192.5,
+      "aliases": []
+    },
+    {
+      "id": "th-phetchaburi",
+      "ciudad": "Phetchaburi",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Phetchaburi",
+      "lat": 13.112,
+      "lon": 99.94,
+      "x": 778.6,
+      "y": 212.3,
+      "aliases": []
+    },
+    {
+      "id": "th-rayong",
+      "ciudad": "Rayong",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Rayong",
+      "lat": 12.681,
+      "lon": 101.281,
+      "x": 782.5,
+      "y": 213.7,
+      "aliases": []
+    },
+    {
+      "id": "th-ubon-ratchathani",
+      "ciudad": "Ubon Ratchathani",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "region": "Ubon Ratchathani",
+      "lat": 15.244,
+      "lon": 104.847,
+      "x": 791.5,
+      "y": 205.3,
+      "aliases": []
+    },
+    {
+      "id": "ve-caracas",
+      "ciudad": "Caracas",
+      "pais": "Venezuela",
+      "pais_iso": "VE",
+      "region": "Distrito Capital",
+      "lat": 10.481,
+      "lon": -66.904,
+      "x": 312.8,
+      "y": 220.8,
+      "aliases": []
+    },
+    {
+      "id": "us-coronado",
+      "ciudad": "Coronado",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 32.686,
+      "lon": -117.183,
+      "x": 187.3,
+      "y": 148.2,
+      "aliases": []
+    },
+    {
+      "id": "us-buffalo",
+      "ciudad": "Buffalo",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva York",
+      "lat": 42.886,
+      "lon": -78.878,
+      "x": 298.1,
+      "y": 114.9,
+      "aliases": []
+    },
+    {
+      "id": "us-toledo",
+      "ciudad": "Toledo",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Ohio",
+      "lat": 41.654,
+      "lon": -83.537,
+      "x": 284.9,
+      "y": 118.9,
+      "aliases": [],
+      "nota": "Homónimo elegido: Toledo (Ohio), por «Medio Oeste» en el libro"
+    },
+    {
+      "id": "us-coram",
+      "ciudad": "Coram",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Montana",
+      "lat": 48.425,
+      "lon": -114.05,
+      "x": 216.4,
+      "y": 97.1,
+      "aliases": [],
+      "nota": "Homónimo elegido: Coram (Montana), por la región del libro; existe otra en Nueva York"
+    },
+    {
+      "id": "us-tulsa",
+      "ciudad": "Tulsa",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oklahoma",
+      "lat": 36.154,
+      "lon": -95.993,
+      "x": 247.0,
+      "y": 136.8,
+      "aliases": []
+    },
+    {
+      "id": "us-erie",
+      "ciudad": "Erie",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Pensilvania",
+      "lat": 42.129,
+      "lon": -80.085,
+      "x": 294.2,
+      "y": 117.3,
+      "aliases": []
+    },
+    {
+      "id": "us-magnolia-springs",
+      "ciudad": "Magnolia Springs",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Alabama",
+      "lat": 30.399,
+      "lon": -87.775,
+      "x": 264.0,
+      "y": 155.7,
+      "aliases": []
+    },
+    {
+      "id": "us-albany",
+      "ciudad": "Albany",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva York",
+      "lat": 42.653,
+      "lon": -73.757,
+      "x": 311.0,
+      "y": 115.6,
+      "aliases": [],
+      "nota": "Homónimo elegido: Albany (Nueva York); también existen en Georgia y Oregón"
+    },
+    {
+      "id": "us-astoria",
+      "ciudad": "Astoria",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Oregón",
+      "lat": 46.188,
+      "lon": -123.831,
+      "x": 188.3,
+      "y": 104.3,
+      "aliases": [],
+      "nota": "Homónimo elegido: Astoria (Oregón), por «Colorado y Oregón» en el libro; Astoria también es un barrio de Queens"
+    },
+    {
+      "id": "us-atlantic-city",
+      "ciudad": "Atlantic City",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva Jersey",
+      "lat": 39.364,
+      "lon": -74.423,
+      "x": 306.4,
+      "y": 126.3,
+      "aliases": []
+    },
+    {
+      "id": "us-bath",
+      "ciudad": "Bath",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Maine",
+      "lat": 43.911,
+      "lon": -69.821,
+      "x": 322.1,
+      "y": 111.6,
+      "aliases": [],
+      "nota": "Homónimo elegido: Bath (Maine), por la región del libro"
+    },
+    {
+      "id": "us-baton-rouge",
+      "ciudad": "Baton Rouge",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Luisiana",
+      "lat": 30.451,
+      "lon": -91.187,
+      "x": 254.9,
+      "y": 155.5,
+      "aliases": []
+    },
+    {
+      "id": "us-bellevue",
+      "ciudad": "Bellevue",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Washington",
+      "lat": 47.61,
+      "lon": -122.201,
+      "x": 194.7,
+      "y": 99.7,
+      "aliases": [],
+      "nota": "Homónimo elegido: Bellevue (Washington), por el contexto del libro"
+    },
+    {
+      "id": "us-beverly-hills",
+      "ciudad": "Beverly Hills",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.074,
+      "lon": -118.4,
+      "x": 185.6,
+      "y": 143.6,
+      "aliases": []
+    },
+    {
+      "id": "us-cambridge",
+      "ciudad": "Cambridge",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Massachusetts",
+      "lat": 42.373,
+      "lon": -71.11,
+      "x": 317.5,
+      "y": 116.6,
+      "aliases": [],
+      "nota": "Homónimo elegido: Cambridge (Massachusetts)"
+    },
+    {
+      "id": "us-carson-city",
+      "ciudad": "Carson City",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nevada",
+      "lat": 39.164,
+      "lon": -119.767,
+      "x": 188.2,
+      "y": 127.0,
+      "aliases": []
+    },
+    {
+      "id": "us-chantilly",
+      "ciudad": "Chantilly",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Virginia",
+      "lat": 38.894,
+      "lon": -77.431,
+      "x": 298.2,
+      "y": 127.9,
+      "aliases": [],
+      "nota": "Homónimo elegido: Chantilly (Virginia), junto a Tappahannock en el libro"
+    },
+    {
+      "id": "us-chatham",
+      "ciudad": "Chatham",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Massachusetts",
+      "lat": 41.682,
+      "lon": -69.96,
+      "x": 319.9,
+      "y": 118.8,
+      "aliases": [],
+      "nota": "Homónimo elegido: Chatham (Massachusetts), por el contexto del libro"
+    },
+    {
+      "id": "us-concord",
+      "ciudad": "Concord",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "New Hampshire",
+      "lat": 43.208,
+      "lon": -71.538,
+      "x": 317.1,
+      "y": 113.9,
+      "aliases": [],
+      "nota": "Homónimo elegido: Concord (New Hampshire), por el contexto del libro"
+    },
+    {
+      "id": "us-daytona-beach",
+      "ciudad": "Daytona Beach",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Florida",
+      "lat": 29.211,
+      "lon": -81.023,
+      "x": 281.4,
+      "y": 159.6,
+      "aliases": [
+        "Daytona"
+      ]
+    },
+    {
+      "id": "us-eastham",
+      "ciudad": "Eastham",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Massachusetts",
+      "lat": 41.83,
+      "lon": -69.974,
+      "x": 319.9,
+      "y": 118.3,
+      "aliases": []
+    },
+    {
+      "id": "us-fort-collins",
+      "ciudad": "Fort Collins",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Colorado",
+      "lat": 40.585,
+      "lon": -105.084,
+      "x": 228.1,
+      "y": 122.4,
+      "aliases": []
+    },
+    {
+      "id": "us-fredericksburg",
+      "ciudad": "Fredericksburg",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Virginia",
+      "lat": 38.303,
+      "lon": -77.461,
+      "x": 297.6,
+      "y": 129.8,
+      "aliases": [],
+      "nota": "Homónimo elegido: Fredericksburg (Virginia), por la región del libro; existe otra en Texas"
+    },
+    {
+      "id": "us-fresno",
+      "ciudad": "Fresno",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 36.738,
+      "lon": -119.787,
+      "x": 185.0,
+      "y": 134.9,
+      "aliases": []
+    },
+    {
+      "id": "us-garden-grove",
+      "ciudad": "Garden Grove",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 33.774,
+      "lon": -117.938,
+      "x": 186.5,
+      "y": 144.6,
+      "aliases": []
+    },
+    {
+      "id": "us-grand-haven",
+      "ciudad": "Grand Haven",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Michigan",
+      "lat": 43.063,
+      "lon": -86.228,
+      "x": 279.4,
+      "y": 114.3,
+      "aliases": []
+    },
+    {
+      "id": "us-hartford",
+      "ciudad": "Hartford",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Connecticut",
+      "lat": 41.764,
+      "lon": -72.685,
+      "x": 312.9,
+      "y": 118.5,
+      "aliases": []
+    },
+    {
+      "id": "us-ithaca",
+      "ciudad": "Ithaca",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva York",
+      "lat": 42.443,
+      "lon": -76.502,
+      "x": 303.7,
+      "y": 116.3,
+      "aliases": []
+    },
+    {
+      "id": "us-lake-placid",
+      "ciudad": "Lake Placid",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva York",
+      "lat": 44.28,
+      "lon": -73.982,
+      "x": 311.9,
+      "y": 110.4,
+      "aliases": []
+    },
+    {
+      "id": "us-little-rock",
+      "ciudad": "Little Rock",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Arkansas",
+      "lat": 34.746,
+      "lon": -92.29,
+      "x": 255.5,
+      "y": 141.4,
+      "aliases": []
+    },
+    {
+      "id": "us-long-beach",
+      "ciudad": "Long Beach",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 33.77,
+      "lon": -118.194,
+      "x": 185.8,
+      "y": 144.6,
+      "aliases": []
+    },
+    {
+      "id": "us-mclean",
+      "ciudad": "McLean",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Virginia",
+      "lat": 38.934,
+      "lon": -77.177,
+      "x": 298.9,
+      "y": 127.7,
+      "aliases": []
+    },
+    {
+      "id": "us-montgomery",
+      "ciudad": "Montgomery",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Alabama",
+      "lat": 32.367,
+      "lon": -86.3,
+      "x": 269.4,
+      "y": 149.2,
+      "aliases": []
+    },
+    {
+      "id": "us-ojai",
+      "ciudad": "Ojai",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.448,
+      "lon": -119.243,
+      "x": 183.7,
+      "y": 142.4,
+      "aliases": []
+    },
+    {
+      "id": "us-palm-springs",
+      "ciudad": "Palm Springs",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 33.83,
+      "lon": -116.545,
+      "x": 190.2,
+      "y": 144.4,
+      "aliases": []
+    },
+    {
+      "id": "us-pebble-beach",
+      "ciudad": "Pebble Beach",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 36.567,
+      "lon": -121.947,
+      "x": 179.1,
+      "y": 135.5,
+      "aliases": []
+    },
+    {
+      "id": "us-port-orchard",
+      "ciudad": "Port Orchard",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Washington",
+      "lat": 47.54,
+      "lon": -122.636,
+      "x": 193.5,
+      "y": 100.0,
+      "aliases": []
+    },
+    {
+      "id": "us-rock-hall",
+      "ciudad": "Rock Hall",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Maryland",
+      "lat": 39.138,
+      "lon": -76.235,
+      "x": 301.5,
+      "y": 127.1,
+      "aliases": []
+    },
+    {
+      "id": "us-ruston",
+      "ciudad": "Ruston",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Luisiana",
+      "lat": 32.523,
+      "lon": -92.638,
+      "x": 252.6,
+      "y": 148.7,
+      "aliases": []
+    },
+    {
+      "id": "us-salt-lake-city",
+      "ciudad": "Salt Lake City",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Utah",
+      "lat": 40.761,
+      "lon": -111.891,
+      "x": 210.7,
+      "y": 121.8,
+      "aliases": [
+        "Ciudad del Lago Salado"
+      ]
+    },
+    {
+      "id": "us-san-bernardino",
+      "ciudad": "San Bernardino",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 34.108,
+      "lon": -117.29,
+      "x": 188.5,
+      "y": 143.5,
+      "aliases": []
+    },
+    {
+      "id": "us-saratoga-springs",
+      "ciudad": "Saratoga Springs",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Nueva York",
+      "lat": 43.083,
+      "lon": -73.785,
+      "x": 311.3,
+      "y": 114.3,
+      "aliases": []
+    },
+    {
+      "id": "us-sonoma",
+      "ciudad": "Sonoma",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 38.292,
+      "lon": -122.458,
+      "x": 180.0,
+      "y": 129.8,
+      "aliases": []
+    },
+    {
+      "id": "us-sterling-heights",
+      "ciudad": "Sterling Heights",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Michigan",
+      "lat": 42.58,
+      "lon": -83.03,
+      "x": 287.1,
+      "y": 115.9,
+      "aliases": []
+    },
+    {
+      "id": "us-tallahassee",
+      "ciudad": "Tallahassee",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Florida",
+      "lat": 30.438,
+      "lon": -84.281,
+      "x": 273.4,
+      "y": 155.5,
+      "aliases": []
+    },
+    {
+      "id": "us-tappahannock",
+      "ciudad": "Tappahannock",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Virginia",
+      "lat": 37.925,
+      "lon": -76.859,
+      "x": 298.8,
+      "y": 131.0,
+      "aliases": []
+    },
+    {
+      "id": "us-tustin",
+      "ciudad": "Tustin",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "California",
+      "lat": 33.746,
+      "lon": -117.826,
+      "x": 186.7,
+      "y": 144.7,
+      "aliases": []
+    },
+    {
+      "id": "us-wichita",
+      "ciudad": "Wichita",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "region": "Kansas",
+      "lat": 37.687,
+      "lon": -97.33,
+      "x": 245.0,
+      "y": 131.8,
+      "aliases": []
+    }
+  ],
+  "regiones_nota": "Provincias, estados y regiones mencionados en los libros. lat/lon son el centro aproximado del territorio (no de su capital); x,y con la misma proyección que las ciudades.",
+  "regiones": [
+    {
+      "id": "th-tak",
+      "nombre": "Tak",
+      "tipo": "provincia",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "lat": 16.6,
+      "lon": 98.9,
+      "x": 774.4,
+      "y": 200.9,
+      "aliases": []
+    },
+    {
+      "id": "th-suphan-buri",
+      "nombre": "Suphan Buri",
+      "tipo": "provincia",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "lat": 14.5,
+      "lon": 99.95,
+      "x": 778.2,
+      "y": 207.7,
+      "aliases": [
+        "Suphan"
+      ]
+    },
+    {
+      "id": "th-prachuap-khiri-khan",
+      "nombre": "Prachuap Khiri Khan",
+      "tipo": "provincia",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "lat": 11.9,
+      "lon": 99.65,
+      "x": 778.2,
+      "y": 216.2,
+      "aliases": []
+    },
+    {
+      "id": "th-samut-prakan",
+      "nombre": "Samut Prakan",
+      "tipo": "provincia",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "lat": 13.6,
+      "lon": 100.6,
+      "x": 780.3,
+      "y": 210.7,
+      "aliases": []
+    },
+    {
+      "id": "th-nong-khai",
+      "nombre": "Nong Khai",
+      "tipo": "provincia",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "lat": 17.95,
+      "lon": 102.6,
+      "x": 784.0,
+      "y": 196.5,
+      "aliases": []
+    },
+    {
+      "id": "us-iowa",
+      "nombre": "Iowa",
+      "tipo": "estado",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "lat": 42.08,
+      "lon": -93.5,
+      "x": 259.7,
+      "y": 117.5,
+      "aliases": []
+    },
+    {
+      "id": "us-utah",
+      "nombre": "Utah",
+      "tipo": "estado",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "lat": 39.32,
+      "lon": -111.09,
+      "x": 211.0,
+      "y": 126.5,
+      "aliases": []
+    },
+    {
+      "id": "us-california",
+      "nombre": "California",
+      "tipo": "estado",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "lat": 37.25,
+      "lon": -119.75,
+      "x": 185.8,
+      "y": 133.2,
+      "aliases": []
+    },
+    {
+      "id": "gb-cornwall",
+      "nombre": "Cornwall",
+      "tipo": "condado",
+      "pais": "Inglaterra",
+      "pais_iso": "GB",
+      "lat": 50.4,
+      "lon": -4.85,
+      "x": 488.0,
+      "y": 90.9,
+      "aliases": [
+        "Cornualles"
+      ]
+    },
+    {
+      "id": "gr-thessaly",
+      "nombre": "Thessaly",
+      "tipo": "región",
+      "pais": "Grecia",
+      "pais_iso": "GR",
+      "lat": 39.55,
+      "lon": 22.0,
+      "x": 557.1,
+      "y": 125.7,
+      "aliases": [
+        "Tesalia",
+        "Thessalia"
+      ]
+    }
+  ],
+  "pendientes_verificacion": [
+    {
+      "ciudad": "Prachuap Khiri Khan",
+      "pais": "Tailandia",
+      "motivo": "Nombre de provincia y de su capital; confirmar cuál se refiere en el libro"
+    },
+    {
+      "ciudad": "Samut Prakan",
+      "pais": "Tailandia",
+      "motivo": "Nombre de provincia y de su capital; confirmar cuál se refiere en el libro"
+    },
+    {
+      "ciudad": "Nong Khai",
+      "pais": "Tailandia",
+      "motivo": "Nombre de provincia y de su capital; confirmar cuál se refiere en el libro"
+    },
+    {
+      "ciudad": "Suphan",
+      "pais": "Tailandia",
+      "motivo": "Nombre incompleto (¿Suphan Buri?); confirmar clasificación"
+    },
+    {
+      "ciudad": "Ojoto / Oraifite",
+      "pais": "Nigeria",
+      "motivo": "Coordenadas aproximadas (Anambra); afinar si se necesita más precisión"
+    },
+    {
+      "ciudad": "China",
+      "pais": "China",
+      "motivo": "El campo ciudad contiene el nombre del país; probablemente un error en books_data.json"
+    },
+    {
+      "ciudad": "Inglaterra",
+      "pais": "Inglaterra",
+      "motivo": "El campo ciudad contiene el nombre del país (libro «Tú te lo pierdes»); probablemente un error en books_data.json"
+    },
+    {
+      "ciudad": "Manuel",
+      "pais": "España",
+      "motivo": "Aparece con Catarroja y Gandía (Comunidad Valenciana) en «Una luz tímida». Existe un municipio llamado Manuel en Valencia, pero no está confirmado que sea el del libro"
+    },
+    {
+      "ciudad": "Gainesville",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado en books_data.json; hay varias (Florida, Georgia, Texas…). Confirmar cuál"
+    },
+    {
+      "ciudad": "San Marcos",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado en books_data.json; hay varias (Texas, California…). Confirmar cuál"
+    },
+    {
+      "ciudad": "Rockport",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado en books_data.json; hay varias (Massachusetts, Maine, Texas…). Confirmar cuál"
+    },
+    {
+      "ciudad": "Greenrock Valley",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Puppy Love» (Washington)"
+    },
+    {
+      "ciudad": "Leesboro",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Who I Was with Her» (Carolina del Norte)"
+    },
+    {
+      "ciudad": "Winthrop",
+      "pais": "Estados Unidos",
+      "motivo": "No existe un Winthrop en Vermont; «Winthrop» parece el nombre de una copa/instituto en «It's a Love/Skate Relationship». Confirmar"
+    },
+    {
+      "ciudad": "Tucker",
+      "pais": "Estados Unidos",
+      "motivo": "No hay un Tucker en Luisiana (el real está en Georgia); probablemente ficticia en «Where There's Smoke»"
+    },
+    {
+      "ciudad": "New South",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Where There's Smoke» (Luisiana)"
+    },
+    {
+      "ciudad": "Akatoria",
+      "pais": "México",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Bajo las sombras»"
+    },
+    {
+      "ciudad": "Brooklyn",
+      "pais": "Estados Unidos",
+      "motivo": "Distrito de Nueva York, no ciudad"
+    },
+    {
+      "ciudad": "East River",
+      "pais": "Estados Unidos",
+      "motivo": "Río/estrecho de Nueva York, no ciudad"
+    },
+    {
+      "ciudad": "Hollywood",
+      "pais": "Estados Unidos",
+      "motivo": "Barrio de Los Ángeles (también existe Hollywood, Florida); confirmar"
+    },
+    {
+      "ciudad": "Springfield",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado en books_data.json; hay muchas. En «Heart's Surrender» aparece Boston, pero no está confirmado"
+    },
+    {
+      "ciudad": "Mystic",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado en books_data.json; la más conocida está en Connecticut. Confirmar"
+    },
+    {
+      "ciudad": "Columbia Falls",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado en books_data.json; hay en Montana y Maine. Confirmar"
+    },
+    {
+      "ciudad": "Lago Tahoe",
+      "pais": "Estados Unidos",
+      "motivo": "Lago, no ciudad"
+    },
+    {
+      "ciudad": "Richvein Ridge",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Bright Falls",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Iris Kelly Doesn´t Date»"
+    },
+    {
+      "ciudad": "Rosemont Ridge",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «The Cupid Chronicles»"
+    },
+    {
+      "ciudad": "Mesa Verde",
+      "pais": "Estados Unidos",
+      "motivo": "Parque nacional en Colorado; no se localiza como ciudad (¿ficticia?); libro «Here We Go Again»"
+    },
+    {
+      "ciudad": "Wingapo",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Chaos Agent»"
+    },
+    {
+      "ciudad": "Asteria Heights",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Bajo la misma red»"
+    },
+    {
+      "ciudad": "Willowlake",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Latidos en el bosque»"
+    },
+    {
+      "ciudad": "Homer's Bluff",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Marigold»"
+    },
+    {
+      "ciudad": "Glen River",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «The Lost Girls» (Míchigan)"
+    },
+    {
+      "ciudad": "New Hope",
+      "pais": "Estados Unidos",
+      "motivo": "Hay un New Hope diminuto en Virginia, pero «The Girls Are Never Gone» parece ficticia. Confirmar"
+    },
+    {
+      "ciudad": "Deerbrook",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «The Spare Room»"
+    },
+    {
+      "ciudad": "Thunder Peak",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Losing Control»"
+    },
+    {
+      "ciudad": "St. Louis y Chicago",
+      "pais": "Estados Unidos",
+      "motivo": "Dos ciudades en un solo valor; separar en books_data.json"
+    },
+    {
+      "ciudad": "Boston aparece",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo en el campo ciudad de «Heart's Surrender»; corregir en books_data.json"
+    },
+    {
+      "ciudad": "No se confirma una segunda ciudad visitada",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo en el campo ciudad; corregir en books_data.json"
+    },
+    {
+      "ciudad": "no es una localización principal de la acción presente",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo en el campo ciudad; corregir en books_data.json"
+    },
+    {
+      "ciudad": "La Cloche",
+      "pais": "Canadá",
+      "motivo": "Cordillera/zona de Ontario, no ciudad"
+    },
+    {
+      "ciudad": "Heeley",
+      "pais": "Reino Unido",
+      "motivo": "Barrio de Sheffield, no ciudad"
+    },
+    {
+      "ciudad": "Ludbury",
+      "pais": "Reino Unido",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «The Goodmans»"
+    },
+    {
+      "ciudad": "Musikverein",
+      "pais": "Austria",
+      "motivo": "Sala de conciertos de Viena, no ciudad"
+    },
+    {
+      "ciudad": "Reynisfjara",
+      "pais": "Islandia",
+      "motivo": "Playa cerca de Vík í Mýrdal, no ciudad"
+    },
+    {
+      "ciudad": "Rio Paraná",
+      "pais": "Brasil",
+      "motivo": "Río, no ciudad"
+    },
+    {
+      "ciudad": "Los Limos",
+      "pais": "Perú",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «El bosque de las brujas»"
+    },
+    {
+      "ciudad": "Vall de Bruma",
+      "pais": "España",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «El invierno que nos volvimos a encontrar»"
+    },
+    {
+      "ciudad": "San Amaro das Follas",
+      "pais": "España",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «Un octubre para encontrarte» (Galicia)"
+    },
+    {
+      "ciudad": "ciudad donde Beatriz estudió y desarrolló su vida profesional",
+      "pais": "España",
+      "motivo": "Texto descriptivo en el campo ciudad; corregir en books_data.json"
+    },
+    {
+      "ciudad": "Khao Yai",
+      "pais": "Tailandia",
+      "motivo": "Parque nacional, no ciudad"
+    },
+    {
+      "ciudad": "Ekkamai",
+      "pais": "Tailandia",
+      "motivo": "Barrio de Bangkok, no ciudad"
+    },
+    {
+      "ciudad": "Sukhumvit",
+      "pais": "Tailandia",
+      "motivo": "Calle/barrio de Bangkok, no ciudad"
+    },
+    {
+      "ciudad": "Sathorn",
+      "pais": "Tailandia",
+      "motivo": "Distrito de Bangkok, no ciudad"
+    },
+    {
+      "ciudad": "Thonglor",
+      "pais": "Tailandia",
+      "motivo": "Barrio de Bangkok, no ciudad"
+    },
+    {
+      "ciudad": "Samyan",
+      "pais": "Tailandia",
+      "motivo": "Barrio de Bangkok, no ciudad"
+    },
+    {
+      "ciudad": "Lat Phrao",
+      "pais": "Tailandia",
+      "motivo": "Distrito de Bangkok, no ciudad"
+    },
+    {
+      "ciudad": "Vanderland / Rochester",
+      "pais": "—",
+      "motivo": "País y ciudad ficticios; libro «Lo que quiero es no quererte»"
+    },
+    {
+      "ciudad": "Chalonne / Loreux",
+      "pais": "—",
+      "motivo": "País y ciudad ficticios; libro «Never Ever Getting Back Together»"
+    },
+    {
+      "ciudad": "Italia",
+      "pais": "Italia",
+      "motivo": "El campo ciudad contiene el nombre del país (libro «Loving You»); probablemente un error en books_data.json"
+    },
+    {
+      "ciudad": "Puerto Rico",
+      "pais": "Estados Unidos",
+      "motivo": "Es un territorio con su propio país en el mapa, no una ciudad; revisar el país en books_data.json"
+    },
+    {
+      "ciudad": "Ítaca",
+      "pais": "Antigua Grecia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Greenpoint",
+      "pais": "Australia",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Herald Sun",
+      "pais": "Australia",
+      "motivo": "Periódico, no ciudad"
+    },
+    {
+      "ciudad": "Orquesta Filarmónica de Victoria",
+      "pais": "Australia",
+      "motivo": "Lugar, no ciudad"
+    },
+    {
+      "ciudad": "Cherry Peak",
+      "pais": "Canadá",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Clement Falls",
+      "pais": "Canadá",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Cougar Woods",
+      "pais": "Canadá",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Granville Street",
+      "pais": "Canadá",
+      "motivo": "Calle de Vancouver, no ciudad"
+    },
+    {
+      "ciudad": "Ninguna otra ciudad confirmada",
+      "pais": "Canadá",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Nueva Escocia",
+      "pais": "Canadá",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Ontario",
+      "pais": "Canadá",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Riverwalk",
+      "pais": "Canadá",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Toronto se menciona",
+      "pais": "Canadá",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Whispering Pines",
+      "pais": "Canadá",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "donde las protagonistas visitan un cementerio durante una misión (cap. 26)",
+      "pais": "Canadá",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Isla de Chiloé",
+      "pais": "Chile",
+      "motivo": "Isla: va en el campo region (ya registrada)"
+    },
+    {
+      "ciudad": "Anfeng",
+      "pais": "China",
+      "motivo": "Ciudad histórica/novelada; no se confirma ubicación exacta"
+    },
+    {
+      "ciudad": "Jingli",
+      "pais": "China",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Luohu",
+      "pais": "China",
+      "motivo": "Distrito de Shenzhen, no ciudad"
+    },
+    {
+      "ciudad": "Ningcheng",
+      "pais": "China",
+      "motivo": "Existe un Ningcheng (Mongolia Interior), pero no se confirma que sea el del libro"
+    },
+    {
+      "ciudad": "Qiancheng",
+      "pais": "China",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Shanping",
+      "pais": "China",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Shuizhen",
+      "pais": "China",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Wushan",
+      "pais": "China",
+      "motivo": "Varios homónimos (Chongqing, Gansu); no se confirma"
+    },
+    {
+      "ciudad": "Xicheng",
+      "pais": "China",
+      "motivo": "Distrito de Pekín (o ficticia); no ciudad"
+    },
+    {
+      "ciudad": "Yanzhou",
+      "pais": "China",
+      "motivo": "Homónimo histórico/real (Shandong); no se confirma"
+    },
+    {
+      "ciudad": "Lanarkshire",
+      "pais": "Escocia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Denpasar (Bali)",
+      "pais": "España",
+      "motivo": "País incorrecto: está en Indonesia"
+    },
+    {
+      "ciudad": "Galicia y Francia",
+      "pais": "España",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Gran Canaria",
+      "pais": "España",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Gràcia",
+      "pais": "España",
+      "motivo": "Barrio de Barcelona, no ciudad"
+    },
+    {
+      "ciudad": "Ibiza",
+      "pais": "España",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Lux tenebrae",
+      "pais": "España",
+      "motivo": "Texto descriptivo, no ciudad"
+    },
+    {
+      "ciudad": "No se confirma la visita a otras ciudades",
+      "pais": "España",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No se puede confirmar una lista completa de ciudades visitadas a partir de los metadatos",
+      "pais": "España",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Priorat",
+      "pais": "España",
+      "motivo": "Comarca: va en el campo region (ya registrada)"
+    },
+    {
+      "ciudad": "novela también menciona Asturias",
+      "pais": "España",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Beirut y Armenia",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Bellvale Hall",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Berlín",
+      "pais": "Estados Unidos",
+      "motivo": "País incorrecto: «Berlín» está registrada en Alemania"
+    },
+    {
+      "ciudad": "Boston y su paseo marítimo",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Brennan House",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Cal's Diner",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "California",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Carolina del Norte",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Carolina del Sur",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Casa victoriana de Vivian Porter",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Catedral de Notre Dame",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Cedar Creek",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Chicago se menciona",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Chicago y Boston. Son destinos de los conciertos previstos",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Chicago y Los Ángeles. París",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Ciudad natal de Robin",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo, no ciudad"
+    },
+    {
+      "ciudad": "Clarkston y Leavenworth",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Clover Lake",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Colorado",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Crescent Falls",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Crimson Valley",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Crow's Nest",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Daufuskie Island",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Denver Memorial",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Edgemont",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Edgewater",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); libro «The Prom» (Indiana)"
+    },
+    {
+      "ciudad": "Encino",
+      "pais": "Estados Unidos",
+      "motivo": "Barrio de Los Ángeles, no ciudad"
+    },
+    {
+      "ciudad": "Fableview",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Fair Oaks",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado; hay en California y Virginia. Confirmar"
+    },
+    {
+      "ciudad": "Faircombe",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Fallbank",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "False Beach",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Flin Flon",
+      "pais": "Estados Unidos",
+      "motivo": "País incorrecto: está en Canadá"
+    },
+    {
+      "ciudad": "Florida",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "French Quarter",
+      "pais": "Estados Unidos",
+      "motivo": "Barrio de Nueva Orleans, no ciudad"
+    },
+    {
+      "ciudad": "Fresno y Los Ángeles",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Gallows Hill",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar de Salem, no ciudad"
+    },
+    {
+      "ciudad": "Galway",
+      "pais": "Estados Unidos",
+      "motivo": "País incorrecto: está en Irlanda"
+    },
+    {
+      "ciudad": "Georgia",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Hawái",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Haya",
+      "pais": "Estados Unidos",
+      "motivo": "País incorrecto: ¿La Haya (Países Bajos)?"
+    },
+    {
+      "ciudad": "Herring Point",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Hotel Beaumont",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Indiana",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Instituto de Ophelia",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Iowa",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Junebug Farms",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Laboratorio dental",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Londres",
+      "pais": "Estados Unidos",
+      "motivo": "País incorrecto: «Londres» está registrada en Canadá"
+    },
+    {
+      "ciudad": "Los Ángeles / Malibu",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Louisiana",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Lowell y Buffalo",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Lyndhurst Cove",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Manhattan",
+      "pais": "Estados Unidos",
+      "motivo": "Distrito de Nueva York, no ciudad"
+    },
+    {
+      "ciudad": "Marquette se menciona",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Maryland",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Massachusett",
+      "pais": "Estados Unidos",
+      "motivo": "Errata de «Massachusetts» y además es un estado: va en el campo region"
+    },
+    {
+      "ciudad": "Massachusetts",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Maui",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Milán",
+      "pais": "Estados Unidos",
+      "motivo": "País incorrecto: «Milán» está registrada en Italia"
+    },
+    {
+      "ciudad": "Minnesota",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Montaña y senderos de Crescent Falls",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Moonrose",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Moscú",
+      "pais": "Estados Unidos",
+      "motivo": "País incorrecto: «Moscú» está registrada en Rusia"
+    },
+    {
+      "ciudad": "Mount Vernon",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado; hay muchos homónimos. Confirmar"
+    },
+    {
+      "ciudad": "Napa Valley",
+      "pais": "Estados Unidos",
+      "motivo": "Valle/zona, no ciudad (Napa ya está registrada)"
+    },
+    {
+      "ciudad": "New Hampshire",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Ninguna confirmada",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Ninguna otra ciudad confirmada",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No se confirma que las protagonistas visiten otras ciudades durante la narración",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No se confirma una lista extensa de visitas físicas a otras ciudades",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No se ha reconstruido una lista completa y verificada",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "No se identifican otras ciudades concretas visitadas",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No se identifican otras ciudades visitadas",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No se identifican otras ciudades visitadas con suficiente claridad",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Nueva Jersey",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Nueva Orleans y San Francisco",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Nueva York y Miami",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Nueva York: Trevor se traslada allí para abrir un restaurante",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Nuevo México",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Oakdale",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Oakridge",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Oficina de The Fixers",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Ohio",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Outer Banks",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Panamá se menciona",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "París",
+      "pais": "Estados Unidos",
+      "motivo": "País incorrecto: «París» está registrada en Francia"
+    },
+    {
+      "ciudad": "Pensilvania",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Putnam Manor",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Queens",
+      "pais": "Estados Unidos",
+      "motivo": "Distrito de Nueva York, no ciudad"
+    },
+    {
+      "ciudad": "Rhode Island",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Rhyville",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Ripton",
+      "pais": "Estados Unidos",
+      "motivo": "No existe un Ripton en Connecticut (el real está en Vermont); ¿ficticia?"
+    },
+    {
+      "ciudad": "Riverside",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado; hay muchos homónimos. Confirmar"
+    },
+    {
+      "ciudad": "Rosie's Rhythm Room",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Sicilia",
+      "pais": "Estados Unidos",
+      "motivo": "País incorrecto (Italia) y es región, no ciudad"
+    },
+    {
+      "ciudad": "Silicon Valley",
+      "pais": "Estados Unidos",
+      "motivo": "Zona, no ciudad"
+    },
+    {
+      "ciudad": "Silver Peaks",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Smithville",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado claro (región «Missouri y Nueva York»); existe en ambos. Confirmar"
+    },
+    {
+      "ciudad": "The Lodge",
+      "pais": "Estados Unidos",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Tribeca",
+      "pais": "Estados Unidos",
+      "motivo": "Barrio de Nueva York, no ciudad"
+    },
+    {
+      "ciudad": "Virginia",
+      "pais": "Estados Unidos",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Vista Summit",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Washington D",
+      "pais": "Estados Unidos",
+      "motivo": "Nombre cortado («Washington D. C.»)"
+    },
+    {
+      "ciudad": "Wellington Point, pueblo costero",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?); además lleva texto descriptivo"
+    },
+    {
+      "ciudad": "Westhaven",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Whimsy",
+      "pais": "Estados Unidos",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Zebulon",
+      "pais": "Estados Unidos",
+      "motivo": "Sin estado; hay en Carolina del Norte y Georgia. Confirmar"
+    },
+    {
+      "ciudad": "algunas referencias geográficas no implican desplazamientos de las protagonistas",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "apartamento de Erin",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "bar de martinis",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "barrio de Five Points",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "bosque y senderos de los Adirondacks",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "cabaña alquilada de Diana",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "cabaña de Emily",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "campamento de verano",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "campo de fútbol donde se celebra la graduación",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "campus universitario",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "casa de Aggie",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "casa de Michelle",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "casa de Pete",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "casa de Tracy",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "casas de clientes",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "casas de las protagonistas",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "club con escenarios y artistas aéreos",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "estudio de arte",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "granero donde se celebra el banquete de boda",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "habitaciones y espacios de la Hermandad",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "habitación privada dentro del club",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "hotel de Lucía",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "instalaciones de entrenamiento",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "instalaciones y lugares",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "jardín de rosas de Ophelia",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "mansión Putnam",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "montañas",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "montañas Blue Ridge en Carolina del Norte",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "no la considero una visita actual confirmada dentro de la trama principal",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "otras localidades de Maryland y Virginia vinculadas a las operaciones de The Fixers",
+      "pais": "Estados Unidos",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "plantación",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "posada Crescent Falls",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "sede de Devlin Hotels",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "sede de Hamilton Trust",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "sendero de excursión",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "taller mecánico usado para vigilancia",
+      "pais": "Estados Unidos",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Baguio y La Unión",
+      "pais": "Filipinas",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Benguet",
+      "pais": "Filipinas",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Londres y Milán",
+      "pais": "Francia",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Nueva York y Manhattan",
+      "pais": "Francia",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Saint-Maxime",
+      "pais": "Francia",
+      "motivo": "Errata: es «Sainte-Maxime» (ya registrada)"
+    },
+    {
+      "ciudad": "Creta",
+      "pais": "Grecia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Santorini",
+      "pais": "Grecia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Thessaly",
+      "pais": "Grecia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Cornwall",
+      "pais": "Inglaterra",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Dublín. Skibbereen",
+      "pais": "Irlanda",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "No hay una ciudad principal",
+      "pais": "Irlanda",
+      "motivo": "Texto descriptivo, no ciudad"
+    },
+    {
+      "ciudad": "Países Bajos (viaje para la Exposición Europea de Jóvenes Científicos)",
+      "pais": "Irlanda",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "no se confirma una visita de las protagonistas en todos los casos en que se menciona",
+      "pais": "Irlanda",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Ámsterdam",
+      "pais": "Irlanda",
+      "motivo": "País incorrecto: «Ámsterdam» está registrada en Países Bajos"
+    },
+    {
+      "ciudad": "Toscana",
+      "pais": "Italia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Hokkaido",
+      "pais": "Japón",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Biblioteca North Memorial",
+      "pais": "Nigeria",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Dolça Esposa en Montpellier",
+      "pais": "Nigeria",
+      "motivo": "País incorrecto (Francia) y texto de lugar"
+    },
+    {
+      "ciudad": "Ife/Ile-Ife",
+      "pais": "Nigeria",
+      "motivo": "Dos grafías en un valor; dejar «Ile-Ife» (ya registrada)"
+    },
+    {
+      "ciudad": "Londres (Inglaterra)",
+      "pais": "Nigeria",
+      "motivo": "País incorrecto: está en Reino Unido"
+    },
+    {
+      "ciudad": "Milas en Montreal",
+      "pais": "Nigeria",
+      "motivo": "País incorrecto (Canadá) y texto de lugar"
+    },
+    {
+      "ciudad": "Montpellier y París (Francia)",
+      "pais": "Nigeria",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Montreal y Halifax/Dartmouth (Canadá)",
+      "pais": "Nigeria",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Queen’s College en Yaba",
+      "pais": "Nigeria",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Satsuma",
+      "pais": "Nigeria",
+      "motivo": "Varios homónimos (Japón, Alabama…); no se confirma"
+    },
+    {
+      "ciudad": "Tánger (Marruecos)",
+      "pais": "Nigeria",
+      "motivo": "País incorrecto: está en Marruecos"
+    },
+    {
+      "ciudad": "Universidad de Saint Agnes",
+      "pais": "Nigeria",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "University College London",
+      "pais": "Nigeria",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "casa de Salomé en Halifax",
+      "pais": "Nigeria",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "galería The Odette",
+      "pais": "Nigeria",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "hogar familiar en Lagos",
+      "pais": "Nigeria",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Ika Whenu",
+      "pais": "Nueva Zelanda",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Axedale",
+      "pais": "Reino Unido",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Brewers Hall",
+      "pais": "Reino Unido",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Chelsea",
+      "pais": "Reino Unido",
+      "motivo": "Barrio de Londres, no ciudad"
+    },
+    {
+      "ciudad": "Chetwood",
+      "pais": "Reino Unido",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Eastbourne se menciona",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Edimburgo y Glasgow",
+      "pais": "Reino Unido",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Fráncfort",
+      "pais": "Reino Unido",
+      "motivo": "País incorrecto: está en Alemania"
+    },
+    {
+      "ciudad": "Hospital donde Hannah recibe tratamiento tras el atentado",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Londres (visita profesional de Ella y final de la FA Cup en Wembley)",
+      "pais": "Reino Unido",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Ninguna ciudad identificada",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Nisyros",
+      "pais": "Reino Unido",
+      "motivo": "País incorrecto: isla de Grecia"
+    },
+    {
+      "ciudad": "No",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Oxlea",
+      "pais": "Reino Unido",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Salchester",
+      "pais": "Reino Unido",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "School House",
+      "pais": "Reino Unido",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "Sherrinford",
+      "pais": "Reino Unido",
+      "motivo": "No se localiza como ciudad real (¿ficticia?)"
+    },
+    {
+      "ciudad": "Teatro Capital",
+      "pais": "Reino Unido",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "apartamento de Hannah",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "aulas",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "biblioteca",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "bosques y terrenos escolares",
+      "pais": "Reino Unido",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "cafetería donde Hannah tiene su cita con Carrie",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "cuartel de los Marshals",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "domicilio de los padres de Hannah",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "donde Erica viaja en tren (capítulo 27)",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "laboratorios mágicos",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "lago",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "oficina de Palmers and Co",
+      "pais": "Reino Unido",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Bangkok se menciona",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Distrito de Luohu y Nightfall Club en Shenzhen",
+      "pais": "Tailandia",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Ko Chang",
+      "pais": "Tailandia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Koh Chang",
+      "pais": "Tailandia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Koh Larn",
+      "pais": "Tailandia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Koh Lom",
+      "pais": "Tailandia",
+      "motivo": "Isla pequeña; no se confirma cuál"
+    },
+    {
+      "ciudad": "Koh Samet",
+      "pais": "Tailandia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Koh Samui",
+      "pais": "Tailandia",
+      "motivo": "Es una región ya registrada: va en el campo region, no en ciudad"
+    },
+    {
+      "ciudad": "Maldivas",
+      "pais": "Tailandia",
+      "motivo": "Es un país, no una ciudad"
+    },
+    {
+      "ciudad": "Ninguna otra ciudad identificada con suficiente certeza",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No se puede confirmar una lista fiable de otras ciudades visitadas físicamente",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "No se puede establecer una lista fiable de ciudades visitadas físicamente",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Parque Nacional Khao Nang Nuea",
+      "pais": "Tailandia",
+      "motivo": "Parque nacional, no ciudad"
+    },
+    {
+      "ciudad": "París",
+      "pais": "Tailandia",
+      "motivo": "País incorrecto: «París» está registrada en Francia"
+    },
+    {
+      "ciudad": "Prachuap",
+      "pais": "Tailandia",
+      "motivo": "Nombre incompleto (¿Prachuap Khiri Khan?)"
+    },
+    {
+      "ciudad": "Samut Prakan y Phuket",
+      "pais": "Tailandia",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "Se menciona un viaje a otro país para acceder a un tratamiento de reproducción asistida",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "Shenzhen",
+      "pais": "Tailandia",
+      "motivo": "País incorrecto: «Shenzhen» está registrada en China"
+    },
+    {
+      "ciudad": "Udon",
+      "pais": "Tailandia",
+      "motivo": "Nombre incompleto (¿Udon Thani?)"
+    },
+    {
+      "ciudad": "Unidad Phang Aree",
+      "pais": "Tailandia",
+      "motivo": "Lugar o edificio, no ciudad"
+    },
+    {
+      "ciudad": "barrio y hogar de Malai",
+      "pais": "Tailandia",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "bosque",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "destino de un viaje de las protagonistas",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "hospital",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "hospital mencionado en la trama retrospectiva",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "localizaciones de Estados Unidos durante el rodaje de los capítulos 27–28",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "mansión Kraisorn",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "mencionada",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "no se puede establecer una lista exhaustiva de ciudades",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "oficina y empresa de Phiraya",
+      "pais": "Tailandia",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "orfanato",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "pero no se identifica el país de destino en el fragmento disponible",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "propiedad y mansión de la familia Channarongprai",
+      "pais": "Tailandia",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "residencia de los guardabosques",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "restaurante donde trabaja Malai",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "se menciona la isla de Samet en el título de un capítulo",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "templo",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "terrenos privados y obras del complejo turístico",
+      "pais": "Tailandia",
+      "motivo": "Varios valores o texto en un solo campo; separar"
+    },
+    {
+      "ciudad": "texto no permite afirmar que todas las menciones geográficas correspondan a visitas completas de ambas protagonistas",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    },
+    {
+      "ciudad": "visitada físicamente",
+      "pais": "Tailandia",
+      "motivo": "Texto descriptivo o lugar, no ciudad"
+    }
+  ],
+  "aliases_pais": {
+    "Inglaterra": "GB",
+    "Escocia": "GB",
+    "Unión Soviética": "RU",
+    "República Checa": "CZ",
+    "Vaticano": "VA",
+    "Fiyi": "FJ",
+    "Filandia": "FI",
+    "Antigua Grecia": "GR",
+    "Principado de Valaquia": "RO"
+  },
+  "aliases_pais_nota": "Nombres de país que aparecen en books_data.json pero no existen como polígono en world_map_data.json (nación constituyente o estado histórico). Se resuelven al ISO-2 indicado para colocar ciudades y regiones; no se pintan como país."
+}
