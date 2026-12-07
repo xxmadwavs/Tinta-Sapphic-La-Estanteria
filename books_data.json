@@ -22984,58 +22984,6 @@
     "spine_color": "#090412"
   },
   {
-    "id": "b_1778009007237_z6zl4",
-    "title": "Chicas de nieve y cristal",
-    "authors": [
-      "Melissa Bashardoust"
-    ],
-    "year": 2017,
-    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1531680324i/40817177.jpg",
-    "synopsis": "Mina tiene dieciséis años y un secreto que ignora: su padre, un poderoso mago, reemplazó su corazón por uno de cristal. Decidida a conocer el amor, planea enamorar al rey y convertirse en reina, aunque eso signifique ser madrastra. Lynet, de quince años, es su hijastra, una joven creada con nieve a imagen de su madre muerta.\n\nLa paz se quiebra cuando Lynet es nombrada reina del sur, destituyendo a Mina. La rivalidad surge y el odio parece inevitable entre dos mujeres condenadas a enfrentarse por el poder. Sin embargo, en un mundo de magia y traiciones, ambas deberán decidir si destruirse o reconstruir su historia juntas. Una reinvención sáfica y oscura de los cuentos de hadas sobre la identidad y los lazos que elegimos.",
-    "pages": 320,
-    "isbn": null,
-    "wattpad": null,
-    "ship": [],
-    "genres": [
-      "Fantasía",
-      "Fantasía Urbana"
-    ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
-    "pais_cultura": [],
-    "ubicaciones": [],
-    "epoca": null,
-    "periodo": null,
-    "tipo_mundo": "Mundo ficticio",
-    "entornos": [],
-    "idioma_original": "Inglés",
-    "pais_origen": [
-      "Estados Unidos"
-    ],
-    "ambientacion": [],
-    "content_warnings": [],
-    "spicy": 0,
-    "formato": null,
-    "adaptacion": null,
-    "sagaName": null,
-    "sagaNum": null,
-    "source": "spanish",
-    "editions": [],
-    "saficlub": false,
-    "safi_categories": [],
-    "thaiclub": false,
-    "thai_categories": [],
-    "canal_rec": false,
-    "canal_month": null,
-    "my_rec": false,
-    "my_rec_categories": [],
-    "spine_color": "#050505"
-  },
-  {
     "id": "b_1778009537704_1kzl1",
     "title": "Chicas de papel y de fuego",
     "authors": [
@@ -74403,20 +74351,60 @@
     "synopsis": "Kit Hartman regresa derrotada a su pueblo natal para trabajar en el negocio familiar, encontrando consuelo únicamente en la adopción de Olive, una perra algo traviesa.\n\nEn un incidente en el parque, Olive derriba a Shawn McCoy, una conocida del pueblo que siempre se desvive por los demás para evitar enfrentarse a su propia identidad. Shawn se ofrece a entrenar a la perra, creando un vínculo inesperado entre ambas.\n\nAunque ninguna de las dos cree que su vida en el pueblo pueda mejorar, estas fiestas podrían ser el catalizador que lo cambie todo.",
     "pages": 294,
     "isbn": "9781642475869",
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Romance",
-      "Contemporánea"
+      "Contemporánea",
+      "Comedia Romántica",
+      "Drama"
     ],
     "subgenres": [
       "Navidad",
-      "Small Town"
+      "Small Town",
+      "Queer",
+      "Autodescubrimiento",
+      "Familia"
     ],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "identidades": [
+      "Femme",
+      "No Binarie"
+    ],
+    "characters": [
+      "Diseñadora / Arquitecta",
+      "Panadera"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdqwj60y29",
+        "nombre": "Kit",
+        "profesiones": [
+          "Diseñadora / Arquitecta"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdqwj61m3s",
+        "nombre": "Shawn",
+        "profesiones": [
+          "Panadera"
+        ],
+        "identidades": [
+          "No Binarie"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Top × Bottom"
+    ],
     "tropes": [
-      "Sex Toys / Juguetes Sexuales"
+      "Sex Toys / Juguetes Sexuales",
+      "Friends to Lovers",
+      "Opposites Attract"
     ],
     "edad": [
       "25–39"
@@ -74424,14 +74412,39 @@
     "pais_cultura": [
       "Estados Unidos"
     ],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [],
+    "idioma_original": null,
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Conflictos Familiares",
+      "Comentarios discriminatorios",
+      "Presión social",
+      "Problemas de salud",
+      "Recuperación quirúrgica",
+      "Histerectomía",
+      "Ansiedad / Ataques de Pánico",
+      "Problemas de autoestima",
+      "Discusiones",
+      "Enfrentamientos verbales",
+      "Relaciones pasadas",
+      "Contenido sexual explícito",
+      "Prácticas BDSM consensuadas"
+    ],
     "spicy": 4,
+    "rapidez_romance": null,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -74442,13 +74455,13 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
     "spine_color": "#f3f5f3"
   },
   {
@@ -93757,37 +93770,105 @@
     "ship": [],
     "genres": [
       "Contemporánea",
-      "Romance"
+      "Romance",
+      "Ciencia Ficción",
+      "Drama",
+      "Paranormal"
     ],
-    "subgenres": [],
-    "identidades": [],
+    "subgenres": [
+      "Queer",
+      "Sobrenatural",
+      "Autodescubrimiento",
+      "Familia",
+      "Música",
+      "Erótica",
+      "Magia",
+      "Mitología",
+      "Universidad"
+    ],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
+    "protagonistas": [
+      {
+        "id": "pmxd1uhdkjgi",
+        "nombre": "Allie",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 22
+      },
+      {
+        "id": "pmxd1uhdkihy",
+        "nombre": "Nina",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 25
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Friends to Lovers",
+      "Forbidden Love",
+      "Hurt/Comfort",
+      "Jealousy Trope",
+      "One Night Stand → More",
+      "Secret Relationship",
+      "Strangers to Lovers",
+      "Soulmates",
+      "Unrequited Love",
+      "Workplace Romance"
+    ],
+    "edad": [
+      "New Adult (18–24)",
+      "25–39"
+    ],
     "pais_cultura": [],
     "ubicaciones": [],
-    "epoca": null,
-    "periodo": null,
-    "tipo_mundo": null,
+    "epoca": "Futurista",
+    "periodo": "Futuro lejano.",
+    "tipo_mundo": "Ciencia ficción",
     "entornos": [],
     "idioma_original": "Español",
     "pais_origen": [
       "México"
     ],
     "ambientacion": [],
-    "content_warnings": [],
-    "spicy": 1,
+    "content_warnings": [
+      "Enfermedad Terminal",
+      "Esclerosis múltiple avanzada",
+      "Quimioterapia",
+      "Pérdida de cabello",
+      "Deterioro físico",
+      "Pérdida de movilidad",
+      "Hospitalización",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Despedidas familiares",
+      "Engaño emocional",
+      "Conflicto con amistades"
+    ],
+    "spicy": 3,
+    "rapidez_romance": 5,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -93890,25 +93971,120 @@
     "synopsis": "Mina tiene dieciséis años y un secreto que ignora: su padre, un poderoso mago, reemplazó su corazón por uno de cristal. Decidida a conocer el amor, planea enamorar al rey y convertirse en reina, aunque eso signifique ser madrastra. Lynet, de quince años, es su hijastra, una joven creada con nieve a imagen de su madre muerta.\n\nLa paz se quiebra cuando Lynet es nombrada reina del sur, destituyendo a Mina. La rivalidad surge y el odio parece inevitable entre dos mujeres condenadas a enfrentarse por el poder. Sin embargo, en un mundo de magia y traiciones, ambas deberán decidir si destruirse o reconstruir su historia juntas. Una reinvención sáfica y oscura de los cuentos de hadas sobre la identidad y los lazos que elegimos.",
     "pages": 320,
     "isbn": "9786077547914",
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Fantasía",
-      "Fantasía Urbana"
+      "Fantasía Urbana",
+      "Romance",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
+    "subgenres": [
+      "Queer",
+      "Magia",
+      "Familia",
+      "Autodescubrimiento",
+      "Erótica",
+      "Universidad",
+      "Mitología",
+      "Sobrenatural",
+      "Coming of Age",
+      "Dark Romance"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Reina de Primavera Blanca",
+      "Cirujana"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxd1sq7m30r",
+        "nombre": "Mina",
+        "profesiones": [
+          "Reina de Primavera Blanca"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxd1sq7m8zr",
+        "nombre": "Lynet",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 15
+      },
+      {
+        "id": "pmxd1sq7mkvp",
+        "nombre": "Nadia",
+        "profesiones": [
+          "Cirujana"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 17
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Friends to Lovers",
+      "Forbidden Love",
+      "Found Family",
+      "Hurt/Comfort",
+      "Reencarnación",
+      "Slow Burn",
+      "Strangers to Lovers",
+      "Unrequited Love"
+    ],
+    "edad": [
+      "25–39",
+      "Young Adult (15–18)"
+    ],
     "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Medieval",
+    "periodo": null,
+    "tipo_mundo": "Fantasía",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Manipulación familiar",
+      "Abandono",
+      "Muerte de un Ser Querido",
+      "Muerte",
+      "Violencia",
+      "Envenenamiento",
+      "Heridas graves",
+      "Amputación",
+      "Intentos de asesinato",
+      "Creación de seres mediante magia",
+      "Control psicológico",
+      "Traición",
+      "Conflictos Familiares"
+    ],
     "spicy": 0,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [
       {
         "lang": "ES",
@@ -93919,13 +94095,13 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
     "spine_color": "#050505"
   },
   {
@@ -94265,15 +94441,76 @@
     "ship": [],
     "genres": [
       "Contemporánea",
-      "Romance"
+      "Romance",
+      "Drama",
+      "Comedia Romántica"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
-    "pais_cultura": [],
+    "subgenres": [
+      "Queer",
+      "Familia",
+      "Autodescubrimiento",
+      "Crimen",
+      "Feminismo",
+      "Música",
+      "Universidad",
+      "Mafia",
+      "Coming Out",
+      "Erótica",
+      "BDSM"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Stripper",
+      "Prostituta",
+      "Fundadora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdqmd5v5fm",
+        "nombre": "Irene",
+        "profesiones": [
+          "Stripper",
+          "Prostituta"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 30
+      },
+      {
+        "id": "pmxdqmd5vy9r",
+        "nombre": "Alejandra",
+        "profesiones": [
+          "Fundadora"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Fría × Cálida"
+    ],
+    "tropes": [
+      "Fake Relationship",
+      "Opposites Attract",
+      "Strangers to Lovers",
+      "Hurt/Comfort",
+      "Forbidden Love",
+      "Jealousy Trope"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "España"
+    ],
     "ubicaciones": [
       {
         "pais": "España",
@@ -94281,12 +94518,21 @@
         "ciudad": "Madrid",
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "República Dominicana",
+        "region": null,
+        "ciudad": "Punta Cana",
+        "localidad": null,
+        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
-    "entornos": [],
+    "entornos": [
+      "Ciudad"
+    ],
     "idioma_original": "Español",
     "pais_origen": [
       "España",
@@ -94294,17 +94540,20 @@
     ],
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": null,
+    "spicy": 4,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -95616,37 +95865,113 @@
     "ship": [],
     "genres": [
       "Contemporánea",
-      "Romance"
+      "Romance",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
+    "subgenres": [
+      "Queer",
+      "Familia",
+      "Autodescubrimiento",
+      "Erótica",
+      "Feminismo",
+      "Universidad",
+      "Mafia",
+      "Sobrenatural"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Doctora / Médica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxd1tdhrab4",
+        "nombre": "Lillian",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxd1tdhrxzj",
+        "nombre": "Rebecca",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Mentora × Aprendiz",
+      "Jefa × Subordinada",
+      "Fría × Cálida",
+      "Ice Queen × Sunshine"
+    ],
+    "tropes": [
+      "One Night Stand → More",
+      "Workplace Romance",
+      "Hurt/Comfort",
+      "Jealousy Trope",
+      "Ice Queen × Toaster Oven",
+      "Age Gap",
+      "Enemies to Lovers",
+      "Friends to Lovers",
+      "Forbidden Love",
+      "Fake Relationship",
+      "Love Triangle",
+      "Second Chance Romance",
+      "Secret Relationship",
+      "Strangers to Lovers"
+    ],
     "edad": [],
     "pais_cultura": [],
     "ubicaciones": [],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
-    "entornos": [],
+    "entornos": [
+      "Hospital",
+      "Cafetería"
+    ],
     "idioma_original": "Inglés",
     "pais_origen": [
       "Estados Unidos"
     ],
     "ambientacion": [],
-    "content_warnings": [],
-    "spicy": null,
+    "content_warnings": [
+      "Presión familiar",
+      "Expectativas profesionales excesivas",
+      "Críticas maternas",
+      "Conflicto laboral",
+      "Error durante una cirugía",
+      "Estrés hospitalario",
+      "Ruptura sentimental",
+      "Celos",
+      "Relación de poder profesional",
+      "Escenas sexuales explícitas"
+    ],
+    "spicy": 3,
+    "rapidez_romance": 4,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "Las Cirujanas Harrington",
     "sagaNum": 1,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -116326,24 +116651,89 @@
     "synopsis": "Dikê está muerta. Murió el día de su boda.\n\nEs lo único que sabe Lyra, de lo único que canta cada noche en el Ragweed. Al menos, hasta que uno de los Doce le dice la verdad:\n\nDikê está viva. Se la llevaron a Inferno.\n\nAsí que allí irá, a recuperarla. Más allá de las mentiras y amenazas de la mafia de los Doce, más allá de las sucias calles de la capital, más allá del C.A.N., más allá de la muerte. Armada con una guitarra y el recuerdo del oro en los labios de su esposa, Lyra compone una nueva canción:\n\nDikê está viva.\n\nY la traerá a casa.",
     "pages": 171,
     "isbn": "9788412285369",
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Ciencia Ficción",
-      "Romance"
+      "Romance",
+      "Drama",
+      "Fantasía",
+      "Distopía"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Queer",
+      "Mafia",
+      "Sobrenatural",
+      "Autodescubrimiento",
+      "Música",
+      "Familia",
+      "Bisexual",
+      "Coming Out",
+      "GL Thai 🇹🇭",
+      "Universidad",
+      "Omegaverse",
+      "BDSM",
+      "Erótica",
+      "Mitología",
+      "Poliamor"
+    ],
     "identidades": [
       "Andrógina",
       "Femme"
     ],
-    "characters": [],
-    "dinamicas": [
-      "Andrógina × Femme"
+    "characters": [
+      "Música",
+      "Empleada",
+      "Cantante"
     ],
-    "tropes": [],
+    "protagonistas": [
+      {
+        "id": "pmxdqla1yw0n",
+        "nombre": "Lyra",
+        "profesiones": [
+          "Música",
+          "Cantante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdqla1yf63",
+        "nombre": "Dikê",
+        "profesiones": [
+          "Empleada"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Andrógina × Femme",
+      "Boss × Employee"
+    ],
+    "tropes": [
+      "Forbidden Love",
+      "Hurt/Comfort",
+      "Strangers to Lovers",
+      "Soulmates",
+      "Reencarnación"
+    ],
     "edad": [],
     "pais_cultura": [
       "Mundo fantástico"
+    ],
+    "ubicaciones": [],
+    "epoca": "Futurista",
+    "periodo": "Futuro distópico y tecnológico.",
+    "tipo_mundo": "Ciencia ficción",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": [
+      "España"
     ],
     "ambientacion": [],
     "content_warnings": [
@@ -116353,12 +116743,14 @@
       "Enfermedad Terminal",
       "Guerra / Conflicto Armado"
     ],
-    "spicy": 3,
+    "spicy": 0,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [
       {
         "lang": "ES",
@@ -116369,13 +116761,13 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "España"
-    ],
     "spine_color": "#cf8ae8"
   },
   {
@@ -116392,18 +116784,81 @@
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Juvenil",
+      "New Adult",
+      "Psicológico"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Queer",
+      "Familia",
+      "Autodescubrimiento",
+      "Coming Out",
+      "Universidad",
+      "Erótica",
+      "Feminismo",
+      "Sobrenatural",
+      "Mafia",
+      "Omegaverse"
+    ],
     "identidades": [
       "Femme"
     ],
-    "characters": [],
-    "dinamicas": [
-      "Femme × Femme"
+    "characters": [
+      "Enfermera",
+      "Médica, posteriormente identificada como doctora",
+      "Doctora / Médica"
     ],
-    "tropes": [],
-    "edad": [],
+    "protagonistas": [
+      {
+        "id": "pmxd1qvs47ws",
+        "nombre": "María Fernanda",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxd1qvs48l9",
+        "nombre": "Valeria",
+        "profesiones": [
+          "Enfermera"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Dominante × Sumisa",
+      "Top × Bottom"
+    ],
+    "tropes": [
+      "Friends to Lovers",
+      "Unrequited Love",
+      "Jealousy Trope",
+      "Hurt/Comfort",
+      "Secret Relationship",
+      "Second Chance Romance",
+      "Love Triangle",
+      "Age Gap",
+      "Forbidden Love",
+      "Workplace Romance",
+      "Slow Burn",
+      "Roommates"
+    ],
+    "edad": [
+      "Young Adult (15–18)",
+      "25–39",
+      "New Adult (18–24)"
+    ],
     "pais_cultura": [],
     "ubicaciones": [
       {
@@ -116411,7 +116866,19 @@
         "region": null,
         "ciudad": "Mérida",
         "localidad": null,
-        "lugares": []
+        "lugares": [
+          "Pico Espejo",
+          "Estación del teleférico de Mérida",
+          "Sector Barinitas",
+          "Loma Redonda y zonas de páramo andino",
+          "Hospital",
+          "Consultorio de María Fernanda",
+          "Vivienda de la pareja",
+          "Casa familiar de los Uzcategui",
+          "Hoteles",
+          "Aeropuerto",
+          "Espacios de ocio"
+        ]
       },
       {
         "pais": "Venezuela",
@@ -116424,7 +116891,11 @@
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
-    "entornos": [],
+    "entornos": [
+      "Hospital",
+      "Universidad",
+      "Ciudad"
+    ],
     "idioma_original": "Español",
     "pais_origen": null,
     "ambientacion": [],
@@ -116435,16 +116906,19 @@
       "Depresión"
     ],
     "spicy": 3,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -119962,27 +120436,82 @@
     "synopsis": "¿Qué pasaría si tuvieras que estar en un ascensor durante siete horas con una completa desconocida?",
     "pages": 63,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica",
+      "Drama",
+      "Thriller"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Queer",
+      "Familia",
+      "Autodescubrimiento",
+      "Erótica",
+      "BDSM",
+      "Bisexual",
+      "Small Town"
+    ],
     "identidades": [
       "Andrógina",
       "Femme"
     ],
     "characters": [
-      "Abogada"
+      "Abogada",
+      "Panadera"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmxd1muzbmkb",
+        "nombre": "Diana",
+        "profesiones": [
+          "Abogada"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxd1muzbdz1",
+        "nombre": "Vera",
+        "profesiones": [
+          "Panadera"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Boss × Employee"
+    ],
     "tropes": [
       "Stranded Together",
       "Strangers to Lovers",
       "Forced Proximity",
-      "One Night Stand → More"
+      "One Night Stand → More",
+      "Bodyguard / VIP",
+      "Opposites Attract",
+      "Jealousy Trope",
+      "Friends to Lovers",
+      "Workplace Romance",
+      "Only One Bed",
+      "Slow Burn"
     ],
     "edad": [],
     "pais_cultura": [
+      "España"
+    ],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": null,
+    "pais_origen": [
       "España"
     ],
     "ambientacion": [],
@@ -119992,21 +120521,23 @@
       "Muerte de un Ser Querido"
     ],
     "spicy": 0,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "España"
-    ],
     "spine_color": "#160d28"
   },
   {
@@ -120156,24 +120687,64 @@
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica",
+      "Drama"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Queer",
+      "Autodescubrimiento",
+      "Coming Out",
+      "Familia",
+      "Navidad"
+    ],
     "identidades": [
-      "Femme"
+      "Femme",
+      "Lesbiana"
     ],
     "characters": [
-      "Escritora"
+      "Editora",
+      "Asistente"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdr0c5q8r2",
+        "nombre": "Claudia",
+        "profesiones": [
+          "Editora"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdr0c5q8m3",
+        "nombre": "Olivia",
+        "profesiones": [
+          "Asistente"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
     ],
     "dinamicas": [
-      "Femme × Femme"
+      "Femme × Femme",
+      "Dominante × Sumisa",
+      "Top × Bottom"
     ],
     "tropes": [
       "Enemies to Lovers",
       "Forced Proximity",
       "Slow Burn",
       "Workplace Romance",
-      "One Night Stand → More"
+      "One Night Stand → More",
+      "Opposites Attract",
+      "Coming Out tardío"
     ],
     "edad": [],
     "pais_cultura": [
@@ -120193,24 +120764,36 @@
         "ciudad": "Edimburgo",
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "España",
+        "region": null,
+        "ciudad": "Barcelona",
+        "localidad": null,
+        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
-    "entornos": [],
+    "entornos": [
+      "Oficina",
+      "Ciudad"
+    ],
     "idioma_original": "Español",
     "pais_origen": [
       "España"
     ],
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 2,
+    "spicy": 3,
+    "rapidez_romance": null,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [
       {
         "lang": "ES",
@@ -120223,6 +120806,7 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -130527,53 +131111,104 @@
       "Juvenil",
       "Drama",
       "Romance",
-      "YA"
+      "YA",
+      "Comedia Romántica",
+      "New Adult",
+      "Psicológico",
+      "Ciencia Ficción"
     ],
     "subgenres": [
       "Autodescubrimiento",
       "Coming Out",
-      "Queer"
+      "Queer",
+      "Familia",
+      "Erótica",
+      "Feminismo",
+      "Dark Romance",
+      "Mafia",
+      "Omegaverse",
+      "Universidad",
+      "Música"
     ],
     "identidades": [
       "Andrógina",
       "Femme"
     ],
     "characters": [
-      "Estudiante"
+      "Estudiante",
+      "Barista",
+      "Librera"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxd1paeoorv",
+        "nombre": "D",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxd1pc2sqto",
+        "nombre": "M",
+        "profesiones": [
+          "Barista",
+          "Librera"
+        ],
+        "identidades": [],
+        "edad": null
+      }
     ],
     "dinamicas": [
-      "Andrógina × Femme"
+      "Andrógina × Femme",
+      "Femme × Femme",
+      "Butch × Femme",
+      "Introvertida × Extrovertida"
     ],
     "tropes": [
       "Friends to Lovers",
       "Hurt/Comfort",
       "Opposites Attract",
-      "Secret Relationship"
+      "Secret Relationship",
+      "Unrequited Love",
+      "Coming Out tardío",
+      "Lesbian Awakening",
+      "Forbidden Love",
+      "Slow Burn"
     ],
     "edad": [],
     "pais_cultura": [],
     "ubicaciones": [],
-    "epoca": null,
+    "epoca": "Contemporánea",
     "periodo": null,
-    "tipo_mundo": null,
-    "entornos": [],
-    "idioma_original": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Universidad",
+      "Cafetería",
+      "Librería",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
     "pais_origen": [
       "Colombia"
     ],
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 3,
+    "spicy": 0,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -130596,13 +131231,20 @@
     "genres": [
       "Romance",
       "Contemporánea",
-      "Drama"
+      "Drama",
+      "Comedia Romántica"
     ],
     "subgenres": [
       "Erótica",
       "Autodescubrimiento",
       "Coming Out",
-      "Queer"
+      "Queer",
+      "BDSM",
+      "Familia",
+      "Bisexual",
+      "Crimen",
+      "Feminismo",
+      "Mafia"
     ],
     "identidades": [
       "Femme"
@@ -130611,8 +131253,30 @@
       "Abogada",
       "Diseñadora / Arquitecta"
     ],
+    "protagonistas": [
+      {
+        "id": "pmxd1nrq2bla",
+        "nombre": "Patricia",
+        "profesiones": [
+          "Abogada"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxd1nrq228i",
+        "nombre": "Leyre",
+        "profesiones": [
+          "Diseñadora / Arquitecta"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
     "dinamicas": [
-      "Femme × Femme"
+      "Femme × Femme",
+      "Dominante × Sumisa",
+      "Protectora × Delicada"
     ],
     "tropes": [
       "Age Gap",
@@ -130621,7 +131285,14 @@
       "Hurt/Comfort",
       "Jealousy Trope",
       "Opposites Attract",
-      "Sex Toys / Juguetes Sexuales"
+      "Sex Toys / Juguetes Sexuales",
+      "Friends to Lovers",
+      "Forbidden Love",
+      "Workplace Romance",
+      "Second Chance Romance",
+      "Slow Burn",
+      "Strangers to Lovers",
+      "Unrequited Love"
     ],
     "edad": [
       "25–39",
@@ -130638,27 +131309,40 @@
         "ciudad": null,
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Londres",
+        "localidad": null,
+        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
-    "entornos": [],
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
     "idioma_original": "Español",
     "pais_origen": null,
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": 5,
+    "spicy": 3,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -145703,7 +146387,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#b3b2cb"
   },
   {
     "id": "b_1792053659651_exg67",
@@ -145829,7 +146514,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#6e7847"
   },
   {
     "id": "b_1792055621326_p6bb3",
@@ -145973,7 +146659,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#e9b491"
   },
   {
     "id": "b_1792061528883_rlejk",
@@ -146123,7 +146810,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#6b504e"
   },
   {
     "id": "b_1792066423826_2tdw5",
@@ -146196,7 +146884,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#532813"
   },
   {
     "id": "b_1792742149657_ykgoo",
@@ -146337,7 +147026,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#abadb3"
   },
   {
     "id": "b_1792742449709_q1m4j",
@@ -146532,7 +147222,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#e9e5d6"
   },
   {
     "id": "b_1792742683339_ub63g",
@@ -146664,7 +147355,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#af6b70"
   },
   {
     "id": "b_1792743704939_eakj7",
@@ -146798,7 +147490,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#ccb596"
   },
   {
     "id": "b_1792743992744_ueodv",
@@ -146932,7 +147625,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#4cbed8"
   },
   {
     "id": "b_1792744234335_3d2pi",
@@ -147069,7 +147763,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d2cdd2"
   },
   {
     "id": "b_1792744395301_yrec5",
@@ -147197,7 +147892,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#eeafb5"
   },
   {
     "id": "b_1792745096763_9ptgz",
@@ -147324,7 +148020,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#322827"
   },
   {
     "id": "b_1792790284255_n3x49",
@@ -147477,7 +148174,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#52292a"
   },
   {
     "id": "b_1792791375438_4sj1j",
@@ -147624,7 +148322,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#fcd1d0"
   },
   {
     "id": "b_1792791502025_27eyq",
@@ -147773,7 +148472,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#90728f"
   },
   {
     "id": "b_1792791630539_79c2m",
@@ -147927,7 +148627,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#4d3034"
   },
   {
     "id": "b_1792791838692_da8ug",
@@ -148061,7 +148762,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#153452"
   },
   {
     "id": "b_1792791996596_t9ku0",
@@ -148214,7 +148916,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d1cbd3"
   },
   {
     "id": "b_1792833977238_ufk0t",
@@ -148316,7 +149019,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#03112d"
   },
   {
     "id": "b_1792834136166_q0fu1",
@@ -148425,7 +149129,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d4b5a9"
   },
   {
     "id": "b_1792834257628_w7nbx",
@@ -148532,7 +149237,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#b2c856"
   },
   {
     "id": "b_1792834418566_cp7u8",
@@ -148674,7 +149380,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#f4d1cd"
   },
   {
     "id": "b_1792834625077_tco4n",
@@ -148807,7 +149514,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d4d4d4"
   },
   {
     "id": "b_1792834778103_z8lto",
@@ -148926,7 +149634,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#52524e"
   },
   {
     "id": "b_1792834964339_qt9ea",
@@ -149030,7 +149739,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#0b0607"
   },
   {
     "id": "b_1792835124164_mfedn",
@@ -149182,7 +149892,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#36699a"
   },
   {
     "id": "b_1792835640795_yvl6e",
@@ -149363,7 +150074,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#55496c"
   },
   {
     "id": "b_1792835707868_036ds",
@@ -149506,7 +150218,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d7d1c8"
   },
   {
     "id": "b_1792835946638_lhlek",
@@ -149636,7 +150349,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#503637"
   },
   {
     "id": "b_1792836057423_vkqtu",
@@ -149766,7 +150480,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#6c5053"
   },
   {
     "id": "b_1792836155435_3v8oo",
@@ -149904,7 +150619,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d3cbcb"
   },
   {
     "id": "b_1792836261363_atjbi",
@@ -150027,7 +150743,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#cbb8a7"
   },
   {
     "id": "b_1792836324530_y2yom",
@@ -150168,7 +150885,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#f7f1ed"
   },
   {
     "id": "b_1792836397261_05zup",
@@ -150311,7 +151029,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#cdcecd"
   },
   {
     "id": "b_1792836458924_es1z3",
@@ -150426,7 +151145,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#2b376a"
   },
   {
     "id": "b_1792836539355_551j6",
@@ -150577,7 +151297,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#3b4c87"
   },
   {
     "id": "b_1792836601756_4r3pj",
@@ -150705,7 +151426,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#73271d"
   },
   {
     "id": "b_1792836668181_kpxij",
@@ -150826,7 +151548,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#cedb95"
   },
   {
     "id": "b_1792839732070_62vg9",
@@ -150953,7 +151676,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#fbfbfb"
   },
   {
     "id": "b_1792927960361_jpdhe",
@@ -151054,7 +151778,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#121110"
   },
   {
     "id": "b_1792929312765_shm1g",
@@ -151189,7 +151914,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#133032"
   },
   {
     "id": "b_1792932546323_ryqpm",
@@ -151318,7 +152044,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#abd1ca"
   },
   {
     "id": "b_1792932665113_0ceyn",
@@ -151428,7 +152155,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d0cecc"
   },
   {
     "id": "b_1792932793937_z18u2",
@@ -151532,7 +152260,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d6d4c8"
   },
   {
     "id": "b_1792932957777_ghxfd",
@@ -151656,7 +152385,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#af918d"
   },
   {
     "id": "b_1792933398063_6dz8i",
@@ -151753,7 +152483,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#4a4955"
   },
   {
     "id": "b_1793309183050_e84z5",
@@ -151881,7 +152612,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#281911"
   },
   {
     "id": "b_1793309862681_uj9gj",
@@ -151978,7 +152710,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#e7ab35"
   },
   {
     "id": "b_1793310603050_59m4l",
@@ -152098,7 +152831,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#070404"
   },
   {
     "id": "b_1793443876545_lfr8i",
@@ -152230,7 +152964,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#cfb1ad"
   },
   {
     "id": "b_1793444500065_q3rqf",
@@ -152382,7 +153117,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#703029"
   },
   {
     "id": "b_1793444661182_k51qw",
@@ -152497,7 +153233,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#151831"
   },
   {
     "id": "b_1793444796695_ethoi",
@@ -152614,7 +153351,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#534a53"
   },
   {
     "id": "b_1793445017351_ijv8f",
@@ -152734,7 +153472,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#6d758f"
   },
   {
     "id": "b_1793445338586_0xh7x",
@@ -152878,7 +153617,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#4e1829"
   },
   {
     "id": "b_1793553880713_luqij",
@@ -152991,7 +153731,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d8d1ce"
   },
   {
     "id": "b_1793555110876_epalx",
@@ -153117,7 +153858,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#084a2d"
   },
   {
     "id": "b_1793555189875_0t0os",
@@ -153223,7 +153965,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#182a49"
   },
   {
     "id": "b_1793631184822_podjn",
@@ -153369,7 +154112,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#eec8d0"
   },
   {
     "id": "b_1793632502905_ko3dx",
@@ -153486,7 +154230,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#10110e"
   },
   {
     "id": "b_1793632870360_5ori9",
@@ -153612,7 +154357,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#4e352e"
   },
   {
     "id": "b_1793792680910_fvfmn",
@@ -153743,7 +154489,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#f6f2ed"
   },
   {
     "id": "b_1794137366216_lexug",
@@ -153846,7 +154593,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#090b15"
   },
   {
     "id": "b_1794137688119_cyek6",
@@ -153954,7 +154702,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#b5d3eb"
   },
   {
     "id": "b_1794138094786_y5cxp",
@@ -154043,7 +154792,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#0d0b0c"
   },
   {
     "id": "b_1794138282153_zpfje",
@@ -154134,7 +154884,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#2b91a8"
   },
   {
     "id": "b_1794138427013_vsi6i",
@@ -154229,7 +154980,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#090a0b"
   },
   {
     "id": "b_1794138534395_20n94",
@@ -154375,7 +155127,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d1b08f"
   },
   {
     "id": "b_1792932170676_7jmwk",
@@ -154506,7 +155259,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#efd5ce"
   },
   {
     "id": "b_1794344838511_dik82",
@@ -154616,7 +155370,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#4c3170"
   },
   {
     "id": "b_1794345045656_b3fgg",
@@ -154695,7 +155450,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#0a1528"
   },
   {
     "id": "b_1794345193411_y7i18",
@@ -154774,7 +155530,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d1cfd2"
   },
   {
     "id": "b_1795799192980_xmcep",
@@ -154900,7 +155657,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#890411"
   },
   {
     "id": "b_1795799250571_hz769",
@@ -155051,7 +155809,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#2f1009"
   },
   {
     "id": "b_1795816114217_hxnhm",
@@ -155161,7 +155920,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#0d0910"
   },
   {
     "id": "b_1795816300290_fye7v",
@@ -155291,7 +156051,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#38b3d2"
   },
   {
     "id": "b_1795816392970_j5brb",
@@ -155436,7 +156197,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#b32538"
   },
   {
     "id": "b_1795816757800_16tkh",
@@ -155553,7 +156315,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#d6ac96"
   },
   {
     "id": "b_1795816852053_w6a8d",
@@ -155686,7 +156449,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#eff9f0"
   },
   {
     "id": "b_1795817004701_3v1ur",
@@ -155771,7 +156535,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#6d5249"
   },
   {
     "id": "b_1795818693220_cpgcg",
@@ -155885,7 +156650,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#eee6d7"
   },
   {
     "id": "b_1795819407384_a8swx",
@@ -156005,7 +156771,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#adcee3"
   },
   {
     "id": "b_1796329203771_4ypjt",
@@ -156156,7 +156923,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#30b3f6"
   },
   {
     "id": "b_1796329424132_pxho1",
@@ -156290,7 +157058,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#0e0908"
   },
   {
     "id": "b_1796329533605_itgov",
@@ -156427,7 +157196,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#ae6f50"
   },
   {
     "id": "b_1796329678534_9xn1o",
@@ -156547,7 +157317,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#2c324c"
   },
   {
     "id": "b_1796407080700_k0vyq",
@@ -156699,7 +157470,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#0b1728"
   },
   {
     "id": "b_1796407147130_60jn0",
@@ -156860,7 +157632,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#071114"
   },
   {
     "id": "b_1796407204752_5ry9h",
@@ -157000,7 +157773,8 @@
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
-    "my_rec_categories": []
+    "my_rec_categories": [],
+    "spine_color": "#f6ceb3"
   },
   {
     "id": "b_1796407309122_593h3",
@@ -157138,6 +157912,1827 @@
     "content_warnings": [],
     "spicy": 0,
     "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#f4c002"
+  },
+  {
+    "id": "b_1796677626322_31cip",
+    "title": "Una mentira sin importancia",
+    "authors": [
+      "Lea Santos"
+    ],
+    "year": 1999,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41EKG4KiQcL.jpg",
+    "synopsis": "Emie Jaramillo aprendió hace mucho tiempo que el cerebro importa más que la belleza y ya le está bien. Ni quiere ni necesita una relación. Cuando por su prestigiosa carrera académica la invitan a participar en un programa de la televisión nacional, se ilusiona mucho de poder hablar de su trabajo en el campo de la genética. Lo que no sabe es que esa edición del programa se titula «¡Abajo la pinta de empollona!». Aún peor: la preciosa maquilladora Gia Méndez, ante la cual Emie es lo bastante tonta como para bajar la guardia, forma parte de la humillante broma pesada.\n\nEl fiasco no hace más que convencer a Emie de lo que ya sabía: las relaciones no son para ella y las mujeres como Gia pertenecen a un mundo distinto al suyo. Sin embargo, Gia está a punto de compensar a Emie, convenciéndola de que no solo es lista, sino también hermosa… y que es la única mujer a la que Gia quiere en su vida.",
+    "pages": 117,
+    "isbn": "9788415574866",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Queer",
+      "Autodescubrimiento",
+      "Familia",
+      "Feminismo",
+      "Erótica"
+    ],
+    "identidades": [
+      "Andrógina"
+    ],
+    "characters": [
+      "Profesora",
+      "Artista"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdrdgu1ef5",
+        "nombre": "Emie",
+        "profesiones": [
+          "Profesora"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxdrdgu1vsp",
+        "nombre": "Gia",
+        "profesiones": [
+          "Artista"
+        ],
+        "identidades": [
+          "Andrógina"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Friends to Lovers",
+      "Opposites Attract"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Colorado",
+        "ciudad": "Denver",
+        "localidad": null,
+        "lugares": [
+          "Washington D. C.: Emie tiene previsto viajar allí para intervenir ante una comisión gubernamental",
+          "Pero el viaje no se desarrolla en la narración"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Chicago",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Universidad",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 4,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796677826252_ncmkp",
+    "title": "El circo de la rosa",
+    "authors": [
+      "Betsy Cornwell"
+    ],
+    "year": 2020,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81IDsIHTtBL._SL1500_.jpg",
+    "synopsis": "Nívea y Flama han nacido de la misma madre y todo lo que conocen es el circo. Nívea tiene el pelo blanco como la nieve, y Flama, rojo como el fuego.\nDe la autora superventas del New York Times llega un retelling del cuento Blancanieves y Rojaflor, de los hermanos Grimm, en el que dos hermanas adolescentes deben enfrentarse a extremistas religiosos en un mundo de inspiración steampunk para salvar a la familia que las ha criado.",
+    "pages": 275,
+    "isbn": "9788412189537",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Fantasía",
+      "Aventura",
+      "Romance",
+      "Juvenil",
+      "YA",
+      "Drama",
+      "Ciencia Ficción"
+    ],
+    "subgenres": [
+      "Queer",
+      "Familia",
+      "Autodescubrimiento",
+      "Magia",
+      "Feminismo",
+      "Música",
+      "Trans"
+    ],
+    "identidades": [
+      "Andrógina"
+    ],
+    "characters": [
+      "Artista",
+      "Estudiante",
+      "Tramoyista del Circo de la Rosa",
+      "Acróbata",
+      "Ilusionista",
+      "Artista circense"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdrjbkfjn0",
+        "nombre": "Nívea",
+        "profesiones": [
+          "Tramoyista del Circo de la Rosa"
+        ],
+        "identidades": [],
+        "edad": 17
+      },
+      {
+        "id": "pmxdrjbkfbf5",
+        "nombre": "Flama",
+        "profesiones": [
+          "Acróbata",
+          "Artista circense"
+        ],
+        "identidades": [],
+        "edad": 17
+      },
+      {
+        "id": "pmxdrjbkgnxs",
+        "nombre": "Tam",
+        "profesiones": [
+          "Ilusionista",
+          "Artista"
+        ],
+        "identidades": [
+          "Andrógina"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdrjbkgsjr",
+        "nombre": "Yuliya",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Found Family",
+      "Friends to Lovers",
+      "Forbidden Love",
+      "Opposites Attract",
+      "Lesbian Awakening",
+      "Childhood Friends"
+    ],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [
+      {
+        "pais": "Esting",
+        "region": null,
+        "ciudad": "Puerto del Cabo",
+        "localidad": null,
+        "lugares": [
+          "Parque Carter",
+          "Terrenos del Circo de la Rosa",
+          "Catedral de Puerto del Cabo",
+          "Templos de Iluminación",
+          "Catacumbas y Academia Femenina de Ingeniería Lampton"
+        ]
+      },
+      {
+        "pais": "Esting",
+        "region": null,
+        "ciudad": "capital de Esting",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": null,
+    "periodo": "Mundo de fantasía con inspiración steampunk.",
+    "tipo_mundo": "Fantasía",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 1,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796677920815_kpg7b",
+    "title": "La tentación vive al lado",
+    "authors": [
+      "Cris Ginsey"
+    ],
+    "year": 2017,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71Gu65ZZK9L._SL1500_.jpg",
+    "synopsis": "ora se acaba de mudar a un nuevo edificio y empieza una vida independiente tras haber compartido piso durante años con sus dos mejores amigas. A priori parecía el sitio ideal: un lugar silencioso en el que poder dedicarse a sus cuadros y preparar una nueva exposición para la galería en la que trabaja.\n\nKate lleva viviendo años en ese mismo edificio y ninguno de sus vecinos se ha quejado nunca por el trabajo que realiza: componer canciones. La primera le llega de la chica nueva, justo desde la puerta de enfrente, ya que parece no soportar el «ruido» que hace.\n\nAunque las dos vecinas no tengan nada en común, tal vez el tiempo les lleve a descubrir que la tentación no solo vive arriba.",
+    "pages": 361,
+    "isbn": "9798199019286",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica",
+      "Drama",
+      "Fantasía",
+      "Ciencia Ficción",
+      "Histórica",
+      "Thriller",
+      "Misterio",
+      "YA"
+    ],
+    "subgenres": [
+      "BDSM",
+      "Queer",
+      "Autodescubrimiento",
+      "Familia",
+      "Música",
+      "Erótica",
+      "Poliamor",
+      "Mafia",
+      "Omegaverse",
+      "GL Thai 🇹🇭",
+      "Baihee 🐉"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Música",
+      "Cantante",
+      "Artista",
+      "Artista plástica",
+      "Compositora musical"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdrlw6rr96",
+        "nombre": "Nora",
+        "profesiones": [
+          "Artista plástica",
+          "Artista"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdrlw6repd",
+        "nombre": "Kate",
+        "profesiones": [
+          "Compositora musical",
+          "Cantante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "Opposites Attract",
+      "Friends to Lovers",
+      "Jealousy Trope",
+      "Workplace Romance",
+      "One Night Stand → More",
+      "Friends with Benefits"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 5,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796677995515_kbjsx",
+    "title": "La flor y la muerte",
+    "authors": [
+      "Iria G. Parente",
+      "Selene M. Pascual"
+    ],
+    "year": 2020,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71K0KZqYhcL._SL1105_.jpg",
+    "synopsis": "Marte, 2628. Olympus es una gran corporación que se extiende por la galaxia y divide a la sociedad en trece Servicios basados en las funciones de los antiguos dioses olímpicos. Asha es una hades y lleva toda la vida rodeada de muerte. Ianthe es una deméter y lleva toda la vida enraizada en la soledad. Cuando ambas entran en la Akademeia, ya saben lo que les espera: tres años de internamiento y la Odisea, la prueba por grupos donde se elige a los mejores candidatos para liderar los Servicios. Pero la competición es dura y hay mucho en juego. El poder lo conseguirá quien esté dispuesto a todo por Olympus. La flor y la muerte da comienzo a la serie de Olympus (de las autoras de Sueños de piedra, Antihéroes y El orgullo del dragón), compuesta por novelas de ciencia ficción independientes e inspiradas en los mitos griegos.",
+    "pages": 632,
+    "isbn": "9788418440069",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Ciencia Ficción",
+      "Romance",
+      "Acción",
+      "Aventura",
+      "Distopía",
+      "Drama",
+      "YA",
+      "Fantasía",
+      "Juvenil",
+      "New Adult",
+      "Thriller"
+    ],
+    "subgenres": [
+      "BDSM",
+      "Queer",
+      "Autodescubrimiento",
+      "Magia",
+      "Familia",
+      "Feminismo",
+      "Mitología",
+      "Bisexual",
+      "Omegaverse",
+      "Mafia"
+    ],
+    "identidades": [],
+    "characters": [
+      "Estudiante",
+      "Dirige",
+      "Cultiva plantas"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdrnwz37pf",
+        "nombre": "Asha, heredera del Servicio de Hades",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxdrnwz30lp",
+        "nombre": "Ianthe, heredera del Servicio de Deméter",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxdrnwz3ate",
+        "nombre": "Asha",
+        "profesiones": [
+          "Dirige"
+        ],
+        "identidades": [],
+        "edad": 16
+      },
+      {
+        "id": "pmxdrnwz411p",
+        "nombre": "Ianthe",
+        "profesiones": [
+          "Cultiva plantas"
+        ],
+        "identidades": [],
+        "edad": 16
+      },
+      {
+        "id": "pmxdrnwz4n3h",
+        "nombre": "Aden",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxdrnwz48yy",
+        "nombre": "Oscar",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Hada × Humana",
+      "Diosa × Devota"
+    ],
+    "tropes": [
+      "Childhood Friends",
+      "Forced Proximity",
+      "Friends to Lovers",
+      "Forbidden Love",
+      "Slow Burn",
+      "Second Chance Romance",
+      "Enemies to Lovers",
+      "Opposites Attract",
+      "Found Family",
+      "Workplace Romance",
+      "Roommates"
+    ],
+    "edad": [
+      "Young Adult (15–18)",
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Futurista",
+    "periodo": "Futuro lejano.",
+    "tipo_mundo": "Ciencia ficción",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": [
+      "España"
+    ],
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Olympus",
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796678199131_ka0n0",
+    "title": "Buscando tu aprobado",
+    "authors": [
+      "Hydra Rosis"
+    ],
+    "year": 2018,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91KdPr61DcL._SL1500_.jpg",
+    "synopsis": "¿Puedes enamorarte de tu profesora de lengua solo por como transmite su asignatura? Alba, la protagonista de esta historia, se hace esa pregunta cuando conoce a Susana.\nTodos sus planes de encontrar al chico perfecto con el que casarse, formar una familia y ser tremendamente feliz quedan olvidados cuando una joven profesora de lengua se va colando en su vida, haciendo que su mundo gire como nunca lo había hecho.\nAunque en un principio Alba trate de autoconvencerse de que siente una profunda idealización, poco a poco descubrirá que hay algo más. Lejos de amilanarse y olvidarse de ella, decide jugar todas sus cartas para acercarse a su profesora, tratando de derribar los muros internos que ha creado para ella misma y acabar con todos los que surgen a su alrededor.\n\n«Si Susana era un error en mi vida, necesitaba estar equivocada siempre».\nAlba",
+    "pages": 351,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Juvenil",
+      "YA",
+      "New Adult",
+      "Comedia Romántica",
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Ciencia Ficción",
+      "Histórica",
+      "Thriller"
+    ],
+    "subgenres": [
+      "Queer",
+      "Autodescubrimiento",
+      "Coming Out",
+      "Familia",
+      "Universidad",
+      "Deporte",
+      "Celebridad",
+      "Crimen",
+      "Dark Romance",
+      "Mafia",
+      "Música",
+      "Poliamor",
+      "Omegaverse"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Profesora",
+      "Profesora de instituto",
+      "Estudiante",
+      "Profesora de Lengua en un instituto",
+      "Participa",
+      "Fotógrafa profesional",
+      "Material deportivo mientras estudia",
+      "Personal docente del instituto"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdrsgzsp9q",
+        "nombre": "Alba",
+        "profesiones": [
+          "Profesora de instituto",
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 21
+      },
+      {
+        "id": "pmxdrsgzs8bg",
+        "nombre": "Susana",
+        "profesiones": [
+          "Profesora de Lengua en un instituto",
+          "Participa"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 37
+      },
+      {
+        "id": "pmxdrsgzsqtq",
+        "nombre": "Malena",
+        "profesiones": [],
+        "identidades": [],
+        "edad": 25
+      },
+      {
+        "id": "pmxdrsgzs37z",
+        "nombre": "Clara",
+        "profesiones": [
+          "Fotógrafa profesional"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxdrsgzs9cy",
+        "nombre": "María",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxdrsgzsodz",
+        "nombre": "Sara",
+        "profesiones": [
+          "Material deportivo mientras estudia"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxdrsgzsus0",
+        "nombre": "Sonia",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxdrsgzsil0",
+        "nombre": "Teresa",
+        "profesiones": [
+          "Personal docente del instituto"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Top × Bottom",
+      "Switch × Switch"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Student × Teacher",
+      "Forbidden Love",
+      "Slow Burn",
+      "Second Chance Romance",
+      "Secret Relationship",
+      "Lesbian Awakening",
+      "Jealousy Trope",
+      "Workplace Romance",
+      "Friends to Lovers",
+      "Strangers to Lovers",
+      "One Night Stand → More",
+      "Love Triangle"
+    ],
+    "edad": [
+      "25–39",
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [
+      "España"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "España",
+        "region": "Salamanca",
+        "ciudad": "Salamanca",
+        "localidad": null,
+        "lugares": [
+          "París",
+          "Durante un viaje de Alba y Susana en la primera parte",
+          "Nueva York",
+          "Durante un viaje de Alba y Malena",
+          "Galicia",
+          "Durante el viaje de Alba y Susana al faro",
+          "Madrid",
+          "Ciudad a la que Susana se traslada al final de la relación",
+          "Pueblo del interior de España donde vive la familia de Susana. No se indica su nombre",
+          "Pueblo cercano a Salamanca donde Alba obtiene su destino docente",
+          "Viviendas de Alba y Susana",
+          "Instituto",
+          "Cafeterías",
+          "Universidad",
+          "Tiendas",
+          "Despacho profesional del padre de Sara y casas familiares"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Instituto",
+      "Universidad",
+      "Pueblo pequeño",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796678405268_jirw3",
+    "title": "Por mi ventana",
+    "authors": [
+      "Eva Gonzay"
+    ],
+    "year": 2022,
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1641160616i/60009773.jpg",
+    "synopsis": "Un terrible dolor de cabeza, eso es lo que provocará que Samanta descubra a su mujer, Katia, en los brazos de una rubia despampanante a la que le encantaría estrangular.\nIncapaz de comprender los motivos que la han llevado a hacerlo, Samanta guardará silencio y con la ayuda de su amiga Cristina, embarazada de tres meses y con el don nulo de la discreción, se dedicará a seguir los movimientos de Katia como una auténtica espía.\nLo que acaban descubriendo está muy lejos de la explicación que Samanta esperaba. ¿Puede haber justificación para una traición como esa? Ella estaba convencida de que no, pero después de tener toda la información en su poder comienza a dudarlo.\n¿Qué puede hacer que una mujer como Katia, enamorada hasta el tuétano de Samanta, cometa un error como ese?\n¿Podrá Samanta perdonarla?\n¿La perdonarías tú?",
+    "pages": 175,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Comedia Romántica",
+      "Acción",
+      "Aventura",
+      "Ciencia Ficción",
+      "Distopía",
+      "Fantasía",
+      "Histórica",
+      "Juvenil",
+      "Misterio",
+      "YA"
+    ],
+    "subgenres": [
+      "Queer",
+      "Familia",
+      "Bisexual",
+      "Bullying",
+      "Celebridad",
+      "Coming of Age",
+      "Coming Out",
+      "Crimen",
+      "Dark Romance",
+      "Deporte",
+      "Erótica",
+      "Feminismo",
+      "Mafia",
+      "Magia",
+      "Mitología",
+      "Omegaverse",
+      "Poliamor",
+      "Sobrenatural",
+      "Universidad",
+      "Viaje en el Tiempo",
+      "Wattpad"
+    ],
+    "identidades": [
+      "Femme",
+      "Sexual con Katia",
+      "Sexual con Samanta"
+    ],
+    "characters": [
+      "Abogada",
+      "Instructora de gimnasio",
+      "Las relaciones comerciales"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdrv6zkm5c",
+        "nombre": "Samanta",
+        "profesiones": [],
+        "identidades": [
+          "Femme",
+          "Sexual con Katia"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdrv6zklt7",
+        "nombre": "Katia",
+        "profesiones": [
+          "Abogada"
+        ],
+        "identidades": [
+          "Femme",
+          "Sexual con Samanta"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdrv6zkp6a",
+        "nombre": "Cristina",
+        "profesiones": [
+          "Instructora de gimnasio"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Top × Bottom",
+      "Switch × Switch",
+      "Jefa × Subordinada"
+    ],
+    "tropes": [
+      "Childhood Friends",
+      "Enemies to Lovers",
+      "Forbidden Love",
+      "Friends to Lovers",
+      "Friends with Benefits",
+      "Hurt/Comfort",
+      "Jealousy Trope",
+      "Lesbian Awakening",
+      "Love Triangle",
+      "One Night Stand → More",
+      "Second Chance Romance",
+      "Secret Relationship",
+      "Strangers to Lovers",
+      "Student × Teacher",
+      "Workplace Romance",
+      "Reencarnación",
+      "WhyChoose"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "España"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "España",
+        "region": null,
+        "ciudad": "Madrid",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796678508691_2n3wi",
+    "title": "Señora Miler",
+    "authors": [
+      "Eva Gonzay"
+    ],
+    "year": 2021,
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1625147071i/58466672.jpg",
+    "synopsis": "Ingrid Miler es cruel, fría y despiadada, alguien falto de empatía y de tacto que no sabe medir bien sus palabras. Al menos es así como la ven todos sus empleados.\nValeria es la joven secretaria de la señora Miler, lo que no sabe su jefa, es que la chica tiene un segundo empleo por las tardes que la convierte en Valkiria, una domina acostumbrada a castigar a sus sumisas.\nValkiria tiene una sesión esta tarde y la señora Miler acaba de cruzar la puerta.\n¡Sorpresa!",
+    "pages": null,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Comedia Romántica",
+      "Juvenil",
+      "YA",
+      "Thriller"
+    ],
+    "subgenres": [
+      "BDSM",
+      "Autodescubrimiento",
+      "Queer",
+      "Erótica",
+      "Feminismo",
+      "Crimen",
+      "Deporte",
+      "Bisexual",
+      "Mafia",
+      "Omegaverse",
+      "Sobrenatural"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Empresaria",
+      "Secretaria personal de Ingrid",
+      "Contable de la empresa",
+      "Empleado de la empresa"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdrzho60y6",
+        "nombre": "Ingrid",
+        "profesiones": [
+          "Empresaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 43
+      },
+      {
+        "id": "pmxdrzho6o9t",
+        "nombre": "Valeria",
+        "profesiones": [
+          "Secretaria personal de Ingrid"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 30
+      }
+    ],
+    "dinamicas": [
+      "Dominante × Sumisa",
+      "Top × Bottom",
+      "Boss × Employee",
+      "Jefa × Subordinada"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Forbidden Love",
+      "Workplace Romance",
+      "Opposites Attract",
+      "Hurt/Comfort",
+      "Second Chance Romance",
+      "Slow Burn",
+      "Secret Relationship",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [
+      "+40",
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 5,
+    "rapidez_romance": 4,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Valkiria.",
+    "sagaNum": 1,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796678625741_2yotz",
+    "title": "Arriesgar el Corazón",
+    "authors": [
+      "Grace Parkes"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61UM4fT5I-L._SL1300_.jpg",
+    "synopsis": "Salvar vidas es su trabajo.\nArriesgar el corazón podría destruirlo todo.\n\nLa doctora Isla Bennett es una de las mejores cirujanas de trauma del Hospital Oakridge. Brillante. Valiente. Peligrosamente segura de sí misma.\n\nCuando cada segundo cuenta, nunca duda.\n\nLas reglas para ella son solo una guía.\nLo único que importa es que sus pacientes sobrevivan.\n\nPero cuando decide romper varios protocolos para salvar la vida de un paciente que se está muriendo, su decisión atrae la atención de la única persona capaz de destruir su carrera.\n\nLa nueva responsable de riesgos.\n\nMarianne Cole ha sido contratada por el consejo del hospital para controlar a los médicos que creen estar por encima de las normas. Fría. Precisa. Imposible de intimidar. Marianne cree firmemente que los protocolos existen para proteger a los pacientes.\n\nY, según ella, Isla Bennett es exactamente el tipo de cirujana que pone todo en peligro.\n\nSin embargo, cuanto más revisa los casos de Isla, más descubre una verdad incómoda: detrás de su fama de rebelde hay una médica dispuesta a arriesgarlo todo para salvar vidas.\n\nIncluso la suya.\n\nY cuanto más tiempo pasan juntas, más difícil se vuelve ignorar la intensa atracción que crece entre ellas.\n\nIsla no confía en las burócratas.\nMarianne no confía en los médicos que rompen las reglas.\n\nPero entre guardias interminables, cirugías a vida o muerte y miradas que duran demasiado tiempo, nace una pasión que ninguna de las dos esperaba.\n\nY esta vez no son solo sus carreras las que están en juego.\n\nTambién sus corazones.",
+    "pages": 305,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Psicológico",
+      "Aventura",
+      "Ciencia Ficción",
+      "Distopía",
+      "Fantasía",
+      "Histórica",
+      "Juvenil",
+      "YA"
+    ],
+    "subgenres": [
+      "Queer",
+      "Autodescubrimiento",
+      "Erótica",
+      "Feminismo",
+      "Deporte",
+      "Bisexual",
+      "Poliamor",
+      "Mafia",
+      "Omegaverse",
+      "Sobrenatural",
+      "Universidad"
+    ],
+    "identidades": [
+      "Femme",
+      "Sexual con Marianne",
+      "Sexual con Isla"
+    ],
+    "characters": [
+      "Cirujana de traumatología",
+      "Directiva especializada en gestión de riesgos",
+      "Cumplimiento normativo sanitario",
+      "Consultora independiente"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxds0oww3yh",
+        "nombre": "Isla",
+        "profesiones": [
+          "Cirujana de traumatología"
+        ],
+        "identidades": [
+          "Femme",
+          "Sexual con Marianne"
+        ],
+        "edad": 36
+      },
+      {
+        "id": "pmxds0owwt7a",
+        "nombre": "Marianne",
+        "profesiones": [
+          "Directiva especializada en gestión de riesgos",
+          "Cumplimiento normativo sanitario",
+          "Consultora independiente"
+        ],
+        "identidades": [
+          "Femme",
+          "Sexual con Isla"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Boss × Employee",
+      "Jefa × Subordinada",
+      "Top × Bottom",
+      "Switch × Switch",
+      "Fría × Cálida",
+      "Caos × Control"
+    ],
+    "tropes": [
+      "Enemies to Lovers",
+      "Forbidden Love",
+      "Forced Proximity",
+      "Hurt/Comfort",
+      "Opposites Attract",
+      "Secret Relationship",
+      "Workplace Romance",
+      "Slow Burn",
+      "Second Chance Romance",
+      "Friends to Lovers",
+      "Love Triangle"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "California",
+        "ciudad": "Oakridge",
+        "localidad": null,
+        "lugares": [
+          "Departamento de traumatología",
+          "Quirófanos",
+          "Urgencias",
+          "Vestuarios",
+          "Despachos administrativos",
+          "Sala de conferencias",
+          "Apartamento de Isla",
+          "Apartamento de Marianne",
+          "Hotel de San Diego",
+          "Gimnasio",
+          "Auditorio del hospital"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "San Diego",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "donde se celebra el simposio anual de medicina del trauma",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Boston",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "donde a Isla le ofrecen un puesto de jefatura en un hospital prestigioso. No acepta la oferta",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Hospital",
+      "Isla",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 5,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Amor en urgencias",
+    "sagaNum": 8,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796679038975_7142b",
+    "title": "Doctora del Amor",
+    "authors": [
+      "Grace Parkes"
+    ],
+    "year": null,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61rg37nvCuL._SL1300_.jpg",
+    "synopsis": "Construyó su vida sobre el control.\nHasta que una residente la hizo desear soltarlo todo.\n\nLa doctora Maggie Laurel es una de las médicas más respetadas del Hospital Oakridge: brillante, serena e inaccesible. Seis años después de perder a su esposa, ha perfeccionado el arte de mantener la distancia emocional. Sus reglas son simples: centrarse en el trabajo, mantener los límites y no permitir que nadie se acerque lo suficiente como para volver a hacerle daño.\n\nEntonces la doctora Evelyn Brooks entra en su servicio de urgencias… y lo cambia todo.\n\nEvie es valiente, compasiva y no tiene miedo de desafiarla. Los choques profesionales entre ellas despiertan una atracción para la que ninguna está preparada. Cuando un caso médico de alto riesgo las obliga a trabajar juntas, la línea entre mentoría y deseo empieza a desdibujarse peligrosamente.\n\nUna conversación en una cafetería.\nUn momento de debilidad en la sala de guardia.\nUna decisión que lo cambia todo.\n\nCuando su relación sale a la luz, Maggie se enfrenta a una elección devastadora: proteger la carrera que tanto le ha costado reconstruir o luchar por la mujer que le ha enseñado lo que significa vivir de verdad. Mientras una investigación médica amenaza con destruirlas a ambas, Evie se niega a ser ocultada o tratada como un error.\n\n¿Pueden dos mujeres arriesgarlo todo por un amor que rompe todas las reglas?",
+    "pages": null,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Psicológico",
+      "Aventura",
+      "Ciencia Ficción",
+      "Comedia Romántica",
+      "Distopía",
+      "Fantasía",
+      "Histórica",
+      "Juvenil",
+      "YA"
+    ],
+    "subgenres": [
+      "Queer",
+      "Autodescubrimiento",
+      "Erótica",
+      "Familia",
+      "Bisexual",
+      "Coming Out",
+      "Coming of Age",
+      "Crimen",
+      "Dark Romance",
+      "Deporte",
+      "Feminismo",
+      "Mafia",
+      "Omegaverse",
+      "Poliamor",
+      "Sobrenatural",
+      "Universidad"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Doctora / Médica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxds3yc7ckb",
+        "nombre": "Maggie",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxds3yc7fiw",
+        "nombre": "Evie",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Caos × Control",
+      "Fría × Cálida",
+      "Jefa × Subordinada",
+      "Boss × Employee",
+      "Mentora × Aprendiz",
+      "Dominante × Sumisa",
+      "Top × Bottom",
+      "Switch × Switch",
+      "Veterana × Novata"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Enemies to Lovers",
+      "Forbidden Love",
+      "Forced Proximity",
+      "Hurt/Comfort",
+      "Opposites Attract",
+      "Secret Relationship",
+      "Workplace Romance",
+      "Slow Burn",
+      "Second Chance Romance",
+      "Friends to Lovers",
+      "Friends with Benefits"
+    ],
+    "edad": [],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "California",
+        "ciudad": "Los Ángeles",
+        "localidad": null,
+        "lugares": [
+          "Hospital Oakridge",
+          "Departamento de Medicina Interna",
+          "Urgencias",
+          "Habitaciones de guardia",
+          "Salas de reuniones",
+          "Cafetería hospitalaria",
+          "Vestuarios",
+          "Apartamentos de Maggie y Evie",
+          "Garaje del hospital",
+          "Consulta de la terapeuta y casa familiar de Rosa"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Sacramento",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Hospital",
+      "Cafetería",
+      "Ciudad"
+    ],
+    "idioma_original": null,
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Amor en urgencias.",
+    "sagaNum": 7,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796679249973_2uwia",
+    "title": "Su Cura",
+    "authors": [
+      "Grace Parkes"
+    ],
+    "year": 2025,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61hVCHiOInL._SL1300_.jpg",
+    "synopsis": "En el Hospital Oakridge, la médica de urgencias Dra. Deborah Morales brilla en medio del caos. Es rápida, segura de sí misma y vive al límite de cada decisión crítica.\n\nLa supervisora de UCI Hayley Foster es todo lo contrario: tranquila, empática y ferozmente protectora con sus pacientes.\n\nCuando un accidente múltiple las obliga a trabajar codo con codo, las chispas estallan al instante. Primero por tensión… luego por algo mucho más peligroso.\n\nLas discusiones se convierten en respeto.\nEl respeto se transforma en deseo.\nY muy pronto, Deborah y Hayley deberán enfrentarse a los muros que han levantado alrededor de sus propios corazones.\n\nEn un entorno donde cada decisión puede cambiar una vida, ¿se atreverán a ser vulnerables… y a encontrar fuerza en el amor?\n\nUn romance médico sáfico lleno de emoción, tensión y pasión, con un final feliz garantizado.",
+    "pages": 131,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Comedia Romántica",
+      "Psicológico"
+    ],
+    "subgenres": [
+      "Erótica",
+      "BDSM"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Enfermera",
+      "Doctora / Médica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdsdsz2znv",
+        "nombre": "Hayley",
+        "profesiones": [
+          "Enfermera"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdsdsz2oz6",
+        "nombre": "Deb",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Caos × Control",
+      "Boss × Employee",
+      "Jefa × Subordinada",
+      "Dominante × Sumisa",
+      "Top × Bottom"
+    ],
+    "tropes": [
+      "Enemies to Lovers",
+      "Opposites Attract",
+      "Workplace Romance",
+      "Age Gap",
+      "Forbidden Love",
+      "Forced Proximity",
+      "Friends to Lovers",
+      "Second Chance Romance",
+      "Secret Relationship",
+      "Slow Burn",
+      "One Night Stand → More",
+      "Hurt/Comfort",
+      "Love Triangle",
+      "Coming Out tardío",
+      "Lesbian Awakening"
+    ],
+    "edad": [],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "California",
+        "ciudad": "Los Ángeles",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Sacramento",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "San Luis",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Guadalajara",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Hospital",
+      "Ciudad"
+    ],
+    "idioma_original": null,
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 4,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Amor en urgencia",
+    "sagaNum": 6,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796680107372_40m5i",
+    "title": "El fuego entre nosotras",
+    "authors": [
+      "Dalia Rosetti"
+    ],
+    "year": 2021,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/811RLcUofyL._SL1500_.jpg",
+    "synopsis": "Enamorada de María -la ociosa dueña de la casa donde trabaja- e imposibilitada de separarse de ella siquiera unos días, Valeria, su empleada doméstica, trama cómo acompañarla hasta un congreso internacional de curaduría en la Patagonia.\n\nUna vez en el hotel, se hará amiga de Dalia Rosetti, quien le consigue trabajo, pero a sus espaldas urdirá estrategias para seducir a María: metida en su cuarto le dejará mensajes estrafalarios, que los influyentes asistentes al encuentro interpretarán como la obra revolucionaria de un genio anónimo, indicios irrefutables del surgimiento de una nueva vanguardia.\n\nComo Dalia Rosetti, la poeta, narradora, artista visual y curadora Fernanda Laguna trafica sus historias lésbico-fantástico-románticas de una gracia única, un humor irresistible y una tramposa ingenuidad. Agitadora fundamental de la escena latinoamericana desde hace dos décadas, Laguna (Rosetti) conoce a la perfección el universo sobre el que despliega El fuego entre nosotras. Del sexo desenfrenado de una porno, al amor idealizado de una novela rosa; de las películas de acción clase B a los papers académicos, Rosetti (Laguna) se alimenta de todo el sistema cultural contemporáneo para que su protagonista lidere un ejército de trabajadoras de la limpieza que montan una performance con el fin de ocultar el secuestro de una ministra de Seguridad y pueda acostarse con las mujeres que le gustan.",
+    "pages": 141,
+    "isbn": "9789877691160",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Contemporánea",
+      "Romance",
+      "Comedia Romántica",
+      "Drama",
+      "Fantasía",
+      "Aventura",
+      "Psicológico",
+      "Acción"
+    ],
+    "subgenres": [
+      "Queer",
+      "Erótica",
+      "Familia",
+      "Autodescubrimiento",
+      "Feminismo",
+      "Crimen",
+      "Small Town",
+      "Universidad",
+      "Mafia",
+      "Omegaverse",
+      "Magia",
+      "Música"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Curadora / Bibliotecaria",
+      "Empleada doméstica",
+      "Trabajadora de limpieza"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdshgx0aso",
+        "nombre": "Valeria",
+        "profesiones": [
+          "Empleada doméstica",
+          "Trabajadora de limpieza"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdshgx0d6x",
+        "nombre": "María",
+        "profesiones": [
+          "Curadora / Bibliotecaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdshgx05xw",
+        "nombre": "Dalia",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Famosa × Anónima",
+      "Jefa × Subordinada",
+      "Caos × Control",
+      "Dominante × Sumisa",
+      "Top × Bottom",
+      "Masc × Femme"
+    ],
+    "tropes": [
+      "Enemies to Lovers",
+      "Found Family",
+      "Friends to Lovers",
+      "Hurt/Comfort",
+      "Jealousy Trope",
+      "Lesbian Awakening",
+      "Love Triangle",
+      "One Night Stand → More",
+      "Rivals to Lovers",
+      "Slow Burn",
+      "Strangers to Lovers",
+      "Workplace Romance",
+      "Student × Teacher",
+      "Roommates",
+      "Vacation Romance",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [],
+    "pais_cultura": [
+      "Argentina"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Argentina",
+        "region": "Patagonia argentina",
+        "ciudad": "Bariloche",
+        "localidad": null,
+        "lugares": [
+          "Hotel de cinco estrellas en la montaña",
+          "Casa de María",
+          "Habitaciones del personal",
+          "Lavandería",
+          "Cocina",
+          "Comedor",
+          "Jardín",
+          "Terraza",
+          "Pista de esquí",
+          "Mirador",
+          "Cafetería",
+          "Habitaciones de huéspedes",
+          "Salón del congreso",
+          "Habitaciones de lujo",
+          "Lavandería del hotel",
+          "Caminos de montaña",
+          "Refugio en la montaña",
+          "Entrada de Bariloche",
+          "Cajero automático",
+          "Comercios de chocolates",
+          "Carretera y pueblo al pie de la montaña"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Cafetería",
+      "Pueblo pequeño",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1796680233916_1hufv",
+    "title": "El almanaque de las mujeres",
+    "authors": [
+      "Djuna Barnes"
+    ],
+    "year": 1928,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51In3sU6EpL.jpg",
+    "synopsis": "«Esta es la Historia de la Moza más hermosa y delicada que jamás humedeció una Cama. Se llamaba Evangeline Musset y había sido condecorada con una Enorme Cruz Roja por la Dedicación, el Alivio y la Distracción que proporcionaba a las Muchachas en sus Partes Posteriores, en las Anteriores y en cualquiera de esas Partes que tan Cruelmente las hace sufrir.»\n\nEscrito a modo de calendario medieval, El almanaque de las mujeres es una astuta parodia en torno al alocado círculo sáfico de Natalie Barney y su Académie des Femmes. Agudo, mordaz, ingenioso y trasgresor, es también un texto moderno y precursor en su visión del lesbianismo y las cuestiones que envuelven las relaciones entre mujeres. La endogamia afectiva, el travestismo, la maternidad, el matrimonio o las diferencias entre sexo y género están ya planteadas en El Almanaque con una carga de ironía y acidez poco frecuentes en el tratamiento del tema. Y es además un soplo de aire fresco, un referente imprescindible para conocer el mundo de las mujeres lesbianas en toda su amplitud y diversidad.",
+    "pages": 130,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Comedia Romántica",
+      "Ensayo",
+      "Filosofía",
+      "Histórica",
+      "Drama",
+      "Psicológico"
+    ],
+    "subgenres": [
+      "Queer",
+      "Feminismo",
+      "Erótica",
+      "Familia",
+      "Poesía",
+      "Bisexual",
+      "Trans",
+      "Universidad",
+      "Crimen",
+      "Magia",
+      "Mitología",
+      "Sobrenatural",
+      "Small Town",
+      "Navidad",
+      "GL Thai 🇹🇭"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Cantante",
+      "Actriz"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxdsz10v0l1",
+        "nombre": "Evangeline",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxdsz10vnh1",
+        "nombre": "Paciencia",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Jefa × Subordinada",
+      "Famosa × Anónima",
+      "Top × Bottom",
+      "Masc × Femme",
+      "Butch × Femme"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Forbidden Love",
+      "Found Family",
+      "Hurt/Comfort",
+      "Jealousy Trope",
+      "Love Triangle",
+      "Marriage of Convenience",
+      "Secret Relationship",
+      "Unrequited Love",
+      "Workplace Romance",
+      "Vacation Romance"
+    ],
+    "edad": [],
+    "pais_cultura": [
+      "Francia"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Francia",
+        "region": "Île-de-France",
+        "ciudad": "París",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Histórica",
+    "periodo": "La obra original se publicó en 1928 y parodia el ambiente sáfico parisino de las primeras décadas del siglo XX.",
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 0,
+    "rapidez_romance": null,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
