@@ -247,6 +247,7 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
 .section-header-asian .section-title{color:var(--gold)}
 .section-header-african .section-title{color:#8fd48f}
 .section-header-wattpad .section-title{color:#ff8a4c}
+.section-header-radar .section-title{color:#6fd0ca}
 .section-header-admin .section-count{font-size:11px;color:var(--muted);margin-left:auto}
 .section-sep{height:1px;background:var(--border2);margin:1.5rem 0}
 .source-chip-group{display:flex;gap:.4rem;margin-top:.4rem;flex-wrap:wrap}
@@ -259,6 +260,7 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
 .source-chip.active-asian{background:rgba(201,151,90,0.15);border-color:var(--gold);color:var(--gold)}
 .source-chip.active-african{background:rgba(91,164,91,0.15);border-color:#5ba45b;color:#8fd48f}
 .source-chip.active-wattpad{background:rgba(255,80,10,0.15);border-color:#ff500a;color:#ff8a4c}
+.source-chip.active-radar{background:rgba(58,166,160,0.15);border-color:#3aa6a0;color:#6fd0ca}
 
 /* ADMIN SEARCH / FILTER */
 .admin-filter-bar{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-bottom:1.2rem;padding:.9rem 1.1rem;background:var(--surface2);border:1px solid var(--border);border-radius:var(--radius)}
@@ -277,6 +279,7 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
 .admin-filter-chip.active-asian{background:rgba(201,151,90,0.15);border-color:var(--gold);color:var(--gold)}
 .admin-filter-chip.active-african{background:rgba(91,164,91,0.15);border-color:#5ba45b;color:#8fd48f}
 .admin-filter-chip.active-wattpad{background:rgba(255,80,10,0.15);border-color:#ff500a;color:#ff8a4c}
+.admin-filter-chip.active-radar{background:rgba(58,166,160,0.15);border-color:#3aa6a0;color:#6fd0ca}
 .admin-results-count{font-size:11.5px;color:var(--muted);white-space:nowrap}
 
 /* ── SAFICLUB admin ── */
@@ -706,6 +709,7 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
           <button class="admin-filter-chip" id="afAsian" onclick="setAdminFilter('asian')">🏮 Asiáticas</button>
           <button class="admin-filter-chip" id="afAfrican" onclick="setAdminFilter('african')">🪘 Africanas</button>
           <button class="admin-filter-chip" id="afWattpad" onclick="setAdminFilter('wattpad')">📙 Wattpad</button>
+          <button class="admin-filter-chip" id="afRadar" onclick="setAdminFilter('radar')">📡 En el radar</button>
         </div>
         <span class="admin-results-count" id="adminResultsCount"></span>
       </div>
@@ -1167,6 +1171,7 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
   <button class="source-chip" id="sourceAsian" onclick="setSource('asian')">🏮 Asiáticas</button>
   <button class="source-chip" id="sourceAfrican" onclick="setSource('african')">🪘 Africanas</button>
   <button class="source-chip" id="sourceWattpad" onclick="setSource('wattpad')">📙 Wattpad</button>
+  <button class="source-chip" id="sourceRadar" onclick="setSource('radar')">📡 En el radar</button>
 </div>
   </div>
 </div>
@@ -1472,17 +1477,17 @@ const SUBGENRES = [
 
 // ── 3. PERSONAJES · Profesiones ──────────────────────────────────────────
 const CHARACTERS = [
-  'Abogada','Actriz','Ángel','Arqueóloga','Artista','Azafata',
-  'Bailarina','Bombera','Bruja','Camarera','Cambiaformas','Cantante',
-  'CEO','Chef','Científica','Demonio','Deportista','Detective','Diosa','Doctora / Médica',
-  'Editora','Empresaria','Enfermera','Escritora','Espíritu / Fantasma','Estudiante',
-  'Famosa','Farmacéutica','Florista','Fotógrafa','Futbolista',
-  'Granjera','Guardaespaldas','Hacker','Hada',
-  'Inspectora','Investigadora','Jardinera',
-  'Madre Soltera','Millonaria / Billonaria','Modelo','Mujer Lobo','Música',
-  'Piloto','Pirata','Policía','Política','Profesora','Psicóloga',
-  'Realeza','Reportera / Periodista',
-  'Sirena','Tatuadora','Vampira','Veterinaria','Zombie'
+  'Abogada','Actriz','Ángel','Artista','Bailarina','Bombera','Bruja','Camarera','Cambiaformas',
+  'Cantante','Cazadora','CEO','Chef','Científica','Criminal / Mafia','Curadora / Bibliotecaria',
+  'Demonio','Deportista','Detective','Diosa','Diseñadora / Arquitecta','Doctora / Médica',
+  'Ejecutiva / Directiva','Empleada','Empresaria','Enfermera','Escort / Trabajadora sexual',
+  'Escritora','Espíritu / Fantasma','Estudiante','Famosa','Farmacéutica','Fisioterapeuta',
+  'Florista','Fotógrafa','Granjera','Guardaespaldas','Hacker','Hada','Influencer / Creadora',
+  'Ingeniera / Informática','Investigadora','Madre Soltera','Marketing / Ventas','Militar',
+  'Millonaria / Billonaria','Modelo','Mujer Lobo','Música','Oficios / Mecánica','Organizadora de eventos',
+  'Piloto','Pirata','Policía','Política','Profesora','Psicóloga','Realeza','Religiosa',
+  'Reportera / Periodista','Sirena','Stripper','Tatuadora','Vampira','Veterinaria',
+  'Zombie'
 ];
 
 // ── 4. IDENTIDAD Y EXPRESIÓN DE GÉNERO ──────────────────────────────────
@@ -1704,7 +1709,7 @@ let authors = []; // array of strings
 let editions = []; // array of {lang, store, url}
 
 const ADMIN_PAGE_SIZE = 25;
-let adminPages = {thais:1, other:1, spanish:1, baihee:1, asian:1, african:1, wattpad:1};
+let adminPages = {thais:1, other:1, spanish:1, baihee:1, asian:1, african:1, wattpad:1, radar:1};
 
 /* ── AUTH ── */
 async function adminLogin() {
@@ -1901,8 +1906,8 @@ function setAdminFilter(section) {
   adminFilterSection = section;
   // Reset all pages when section filter changes
   Object.keys(adminPages).forEach(k=>adminPages[k]=1);
-  const chips = {all:'afAll',thais:'afThais',other:'afOther',spanish:'afSpanish',baihee:'afBaihee',asian:'afAsian',african:'afAfrican',wattpad:'afWattpad'};
-  const cls = {thais:'active-thais',other:'active-other',spanish:'active-spanish',baihee:'active-baihee',asian:'active-asian',african:'active-african',wattpad:'active-wattpad'};
+  const chips = {all:'afAll',thais:'afThais',other:'afOther',spanish:'afSpanish',baihee:'afBaihee',asian:'afAsian',african:'afAfrican',wattpad:'afWattpad',radar:'afRadar'};
+  const cls = {thais:'active-thais',other:'active-other',spanish:'active-spanish',baihee:'active-baihee',asian:'active-asian',african:'active-african',wattpad:'active-wattpad',radar:'active-radar'};
   Object.entries(chips).forEach(([key,id]) => {
     const el = document.getElementById(id);
     if(!el) return;
@@ -1983,6 +1988,7 @@ function renderBookList() {
     {key:'asian', icon:'🏮', label:'Asiáticas', cls:'section-header-asian'},
     {key:'african', icon:'🪘', label:'Africanas', cls:'section-header-african'},
     {key:'wattpad', icon:'📙', label:'Wattpad', cls:'section-header-wattpad'},
+    {key:'radar', icon:'📡', label:'En el radar', cls:'section-header-radar'},
   ];
 
   let html='';
@@ -2549,8 +2555,8 @@ function setRapidez(v){
 }
 function setSource(v){
   sel.source=v;
-  const map={thais:'active-thais', other:'active-other', spanish:'active-spanish', baihee:'active-baihee', asian:'active-asian', african:'active-african', wattpad:'active-wattpad'};
-  const ids={thais:'sourceThais', other:'sourceOther', spanish:'sourceSpanish', baihee:'sourceBaihee', asian:'sourceAsian', african:'sourceAfrican', wattpad:'sourceWattpad'};
+  const map={thais:'active-thais', other:'active-other', spanish:'active-spanish', baihee:'active-baihee', asian:'active-asian', african:'active-african', wattpad:'active-wattpad', radar:'active-radar'};
+  const ids={thais:'sourceThais', other:'sourceOther', spanish:'sourceSpanish', baihee:'sourceBaihee', asian:'sourceAsian', african:'sourceAfrican', wattpad:'sourceWattpad', radar:'sourceRadar'};
   Object.entries(ids).forEach(([key,id])=>{
     const el=document.getElementById(id);
     if(el) el.className='source-chip'+(key===v?' '+map[key]:'');
@@ -2905,13 +2911,18 @@ function saveBook() {
   // ISBN principal: el de la edición ES si existe; si no, el del campo ISBN; si no, el de otra edición
   bookData.isbn=isbnPrincipal(bookData.editions,isbnNormalize(bookData.isbn)||bookData.isbn);
 
+  let movedFromRadar=false;
   if(editingId){
     const idx=books.findIndex(b=>b.id===editingId);
     if(idx>=0){
       // Conserva cualquier campo del libro original que este formulario no gestione
       const extra={};
       Object.keys(books[idx]).forEach(k=>{ if(!(k in bookData)) extra[k]=books[idx][k]; });
+      const leavesRadar=books[idx].source==='radar'&&bookData.source!=='radar';
       books[idx]=Object.assign(bookData,extra);
+      // Sale de «En el radar» hacia otra categoría: se mueve al final del JSON para que en la web
+      // aparezca el primero en «Recién añadidos» (ese orden es la posición en books_data.json).
+      if(leavesRadar){ books.push(books.splice(idx,1)[0]); movedFromRadar=true; }
     }
   } else {
     books.push(bookData);
@@ -2920,7 +2931,7 @@ function saveBook() {
   closeModal();
   renderBookList();
   updateStats();
-  showToast(editingId?'Libro actualizado ✓':'Libro añadido ✓');
+  showToast(movedFromRadar?'Libro actualizado ✓ — sale el primero en «Recién añadidos» de la web':(editingId?'Libro actualizado ✓':'Libro añadido ✓'));
 }
 
 function deleteBook(id){
@@ -3714,7 +3725,7 @@ function tpPlaceHeads(v){
   }).filter(function(x){return x&&!tpUnspec(x)&&!/sin\s+nombre|opcional/i.test(x);});
 }
 function tpIsArea(x){return /^(frontera|norte|sur|este|oeste|noreste|noroeste|sureste|suroeste|centro|zona|[aá]rea|regi[oó]n|periferia|afueras)\b/i.test(x);}
-var TP_SECCION_LBL={thais:'Thais',other:'Occidentales',spanish:'Español',baihee:'Baihee',asian:'Asiáticas',african:'Africanas',wattpad:'Wattpad'};
+var TP_SECCION_LBL={thais:'Thais',other:'Occidentales',spanish:'Español',baihee:'Baihee',asian:'Asiáticas',african:'Africanas',wattpad:'Wattpad',radar:'En el radar'};
 function tpSectionKey(v){
   var n=tpNorm(v);
   if(/thai|tailand/.test(n)) return 'thais';
@@ -3724,6 +3735,7 @@ function tpSectionKey(v){
   if(/asiatic/.test(n)) return 'asian';
   if(/african/.test(n)) return 'african';
   if(/wattpad/.test(n)) return 'wattpad';
+  if(/radar/.test(n)) return 'radar';
   return null;
 }
 var TP_PAIS_ASIA=['Corea del Sur','Japón','China','Taiwán','Vietnam','Filipinas','India','Indonesia','Malasia','Singapur','Hong Kong','Camboya','Laos','Myanmar','Nepal'];
@@ -5098,16 +5110,27 @@ async function cargarBingosAdmin(){
   }).join('');
 }
 
+// Cambia «activo» de un bingo y comprueba que Supabase lo ha guardado de verdad: si la política RLS
+// no permite actualizar, Supabase no da error sino 0 filas, y antes el aviso decía «hecho» igualmente.
+async function bingoSetActivo(id,activo){
+  const {data,error}=await sb.from('bingo_challenges').update({activo}).eq('id',id).select('id');
+  if(error) return 'Supabase no lo ha guardado: '+(error.message||error.code);
+  if(!data||!data.length) return 'Supabase no ha cambiado nada: falta permiso para editar bingos (política RLS de bingo_challenges).';
+  return null;
+}
 async function activarBingo(id){
-  await sb.from('bingo_challenges').update({activo:false}).eq('activo',true);
-  await sb.from('bingo_challenges').update({activo:true}).eq('id',id);
-  showToast('Bingo activado ✦','success');
+  for(const c of bingoAdminChallenges.filter(c=>c.activo&&c.id!==id)){
+    const err=await bingoSetActivo(c.id,false);
+    if(err){ showToast(err,'error'); cargarBingosAdmin(); return; }
+  }
+  const err=await bingoSetActivo(id,true);
+  showToast(err||'Bingo activado ✦',err?'error':'success');
   cargarBingosAdmin();
 }
 
 async function desactivarBingo(id){
-  await sb.from('bingo_challenges').update({activo:false}).eq('id',id);
-  showToast('Bingo desactivado','success');
+  const err=await bingoSetActivo(id,false);
+  showToast(err||'Bingo desactivado',err?'error':'success');
   cargarBingosAdmin();
 }
 
