@@ -119293,13 +119293,51 @@
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Familia",
+      "Autodescubrimiento",
+      "Small Town",
+      "Deporte"
+    ],
     "identidades": [
       "Femme"
     ],
-    "characters": [],
+    "characters": [
+      "Empresaria",
+      "Meteoróloga",
+      "Científica",
+      "Administradora de una estación ganadera",
+      "Explotación rural"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9nseu8rf",
+        "nombre": "Camila Bennet",
+        "profesiones": [
+          "Meteoróloga",
+          "Científica"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 34
+      },
+      {
+        "id": "pmxm9nseuvyr",
+        "nombre": "Darana Calloway",
+        "profesiones": [
+          "Empresaria",
+          "Administradora de una estación ganadera",
+          "Explotación rural"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
     "dinamicas": [
       "Femme × Femme",
       "Fría × Cálida"
@@ -119309,7 +119347,11 @@
       "Second Chance Romance",
       "Childhood Friends",
       "Slow Burn",
-      "Forced Proximity"
+      "Forced Proximity",
+      "Enemies to Lovers",
+      "Friends to Lovers",
+      "Forbidden Love",
+      "Hurt/Comfort"
     ],
     "edad": [
       "25–39"
@@ -119324,12 +119366,22 @@
         "ciudad": "Willow Creek",
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Australia",
+        "region": null,
+        "ciudad": "Birdsong Hills",
+        "localidad": null,
+        "lugares": []
       }
     ],
-    "epoca": null,
-    "periodo": null,
-    "tipo_mundo": null,
-    "entornos": [],
+    "epoca": "Contemporánea",
+    "periodo": "2026",
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Pueblo pequeño",
+      "Ciudad"
+    ],
     "idioma_original": "Español",
     "pais_origen": [
       "España"
@@ -119339,16 +119391,19 @@
       "Muerte de un Ser Querido"
     ],
     "spicy": 4,
+    "rapidez_romance": 3,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "Birdsong Hills",
     "sagaNum": 1,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -119369,13 +119424,48 @@
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Drama",
+      "Contemporánea"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Familia"
+    ],
     "identidades": [
       "Femme"
     ],
-    "characters": [],
+    "characters": [
+      "Editora",
+      "Poesía",
+      "Empresaria",
+      "CEO"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9m37uq5v",
+        "nombre": "Harper Delaney",
+        "profesiones": [
+          "Editora",
+          "Poesía"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 26
+      },
+      {
+        "id": "pmxm9m37uqfa",
+        "nombre": "Victoria Vance",
+        "profesiones": [
+          "Empresaria",
+          "CEO"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 59
+      }
+    ],
     "dinamicas": [
       "Femme × Femme",
       "Rich × Poor",
@@ -119403,12 +119493,22 @@
         "ciudad": "Nueva York",
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Brooklyn",
+        "localidad": null,
+        "lugares": []
       }
     ],
-    "epoca": null,
+    "epoca": "Contemporánea",
     "periodo": null,
-    "tipo_mundo": null,
-    "entornos": [],
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
     "idioma_original": "Español",
     "pais_origen": [
       "Estados Unidos"
@@ -119420,11 +119520,13 @@
       "Clasismo"
     ],
     "spicy": 3,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [
       {
         "lang": "ES",
@@ -119437,6 +119539,7 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -119457,17 +119560,44 @@
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
     "subgenres": [
-      "Deporte"
+      "Deporte",
+      "Familia",
+      "Autodescubrimiento"
     ],
     "identidades": [
       "Masc",
       "Femme"
     ],
     "characters": [
-      "Deportista"
+      "Deportista",
+      "Futbolista",
+      "Entrenadora",
+      "Profesora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9mvk8wfn",
+        "nombre": "Natalia Costa Oliveira",
+        "profesiones": [
+          "Futbolista"
+        ],
+        "identidades": [],
+        "edad": 31
+      },
+      {
+        "id": "pmxm9mvk8rg0",
+        "nombre": "Holland Callow",
+        "profesiones": [
+          "Profesora"
+        ],
+        "identidades": [],
+        "edad": null
+      }
     ],
     "dinamicas": [
       "Masc × Femme"
@@ -119487,13 +119617,28 @@
         "region": "Washington",
         "ciudad": "Seattle",
         "localidad": null,
-        "lugares": []
+        "lugares": [
+          "Capitol Hill",
+          "Pioneer Square",
+          "Crestview y los campos deportivos auxiliares de Seattle",
+          "São Paulo (origen",
+          "Recuerdos de Natalia)",
+          "Belo Horizonte (residencia de Bianca y lugar",
+          "Tacoma (procedencia familiar de Holland)",
+          "Lyon (anterior etapa sentimental",
+          "Deportiva de Natalia)",
+          "Mánchester",
+          "Nueva York",
+          "Reino Unido"
+        ]
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
-    "entornos": [],
+    "entornos": [
+      "Ciudad"
+    ],
     "idioma_original": "Español",
     "pais_origen": [
       "España"
@@ -119501,16 +119646,19 @@
     "ambientacion": [],
     "content_warnings": [],
     "spicy": 3,
+    "rapidez_romance": 3,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "Seattle Emerals",
     "sagaNum": 4,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -120432,20 +120580,82 @@
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Drama",
+      "Contemporánea"
     ],
     "subgenres": [],
     "identidades": [
       "Andrógina",
       "Femme"
     ],
-    "characters": [],
-    "dinamicas": [],
+    "characters": [
+      "Bailarina",
+      "Especialista en biomecánica aplicada",
+      "Ejecutiva / Directiva",
+      "Coordinadora de producción teatral",
+      "Profesional del equipo del centro"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9oa6yu7y",
+        "nombre": "Noa Rivas",
+        "profesiones": [
+          "Especialista en biomecánica aplicada"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 32
+      },
+      {
+        "id": "pmxm9oa6yy0c",
+        "nombre": "Maia Moura",
+        "profesiones": [
+          "Bailarina"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      },
+      {
+        "id": "pmxm9oa6yoxy",
+        "nombre": "Sofía",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [],
+        "edad": 34
+      },
+      {
+        "id": "pmxm9oa6ygpn",
+        "nombre": "Valeria",
+        "profesiones": [
+          "Coordinadora de producción teatral"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9oa6yjqb",
+        "nombre": "Mateo",
+        "profesiones": [
+          "Profesional del equipo del centro"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
     "tropes": [
       "Love Triangle",
       "Forbidden Love",
       "Slow Burn",
-      "Second Chance Romance"
+      "Second Chance Romance",
+      "Secret Relationship"
     ],
     "edad": [
       "25–39"
@@ -120459,13 +120669,33 @@
         "region": "Comunidad de Madrid",
         "ciudad": "Madrid",
         "localidad": null,
+        "lugares": [
+          "Centro de alto rendimiento de Noa",
+          "Teatro donde trabaja Maia",
+          "Apartamento de Maia",
+          "Casa de Noa",
+          "Sofía",
+          "Cafetería-librería",
+          "Calles",
+          "Aparcamiento de Madrid"
+        ]
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Londres",
+        "localidad": null,
         "lugares": []
       }
     ],
-    "epoca": null,
+    "epoca": "Contemporánea",
     "periodo": null,
-    "tipo_mundo": null,
-    "entornos": [],
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Cafetería",
+      "Librería",
+      "Ciudad"
+    ],
     "idioma_original": "Español",
     "pais_origen": null,
     "ambientacion": [],
@@ -120473,17 +120703,20 @@
       "Infidelidad",
       "Conflictos Familiares"
     ],
-    "spicy": 4,
+    "spicy": 3,
+    "rapidez_romance": 2,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -120499,22 +120732,105 @@
     "year": 2026,
     "cover": "https://m.media-amazon.com/images/I/71jLoinjUaL._SL1499_.jpg",
     "synopsis": "Londres, 1984. La periodista Maeve Gallagher está ahogada por las deudas. Su única salvación es un encargo irrechazable: viajar a un remoto castillo en las Highlands escocesas para ejercer como escritora fantasma de las memorias de Valerie Thorne, la indiscutible y misteriosa reina del Hollywood de los años cincuenta.\n\nSin embargo, al cruzar los pesados muros de la propiedad, Maeve descubre que su anfitriona no tiene ninguna intención de documentar su pasado. Valerie es una mujer implacable, gélida y letalmente seductora. Acostumbrada a devorar a quienes la rodean para mantener intacto su propio mito, ve en la joven escritora un espejo donde reflejarse y un nuevo juguete que quebrar.\n\nLo que empieza como una cruda batalla intelectual pronto muta en una pasión sáfica tan destructiva como adictiva. Rodeada de unos sirvientes que operan como cómplices silenciosos de la tiranía de su ama, Maeve se verá arrastrada a un juego de voyeurismo y dominación donde sus límites morales comenzarán a desdibujarse.",
-    "pages": 225,
+    "pages": 183,
     "isbn": "9798181833593",
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Psicológico",
+      "Thriller",
+      "Drama",
+      "Gótico"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
+    "subgenres": [
+      "Dark Romance"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Actriz",
+      "Escritora",
+      "Reportera / Periodista",
+      "Jardinero",
+      "Trabajador de mantenimiento de la propiedad",
+      "Ama de llaves",
+      "Responsable del servicio doméstico",
+      "Mayordomo",
+      "Cocinero"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9p02f2fn",
+        "nombre": "Maeve Gallagher",
+        "profesiones": [
+          "Reportera / Periodista"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      },
+      {
+        "id": "pmxm9p02fi1d",
+        "nombre": "Valerie Thorne",
+        "profesiones": [
+          "Actriz"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 68
+      },
+      {
+        "id": "pmxm9p02fl3q",
+        "nombre": "Lachlan",
+        "profesiones": [
+          "Jardinero",
+          "Trabajador de mantenimiento de la propiedad"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9p02g082",
+        "nombre": "Oona",
+        "profesiones": [
+          "Ama de llaves",
+          "Responsable del servicio doméstico"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9p02glow",
+        "nombre": "Bramwell",
+        "profesiones": [
+          "Mayordomo"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9p02glf5",
+        "nombre": "Duncan",
+        "profesiones": [
+          "Cocinero"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
     "dinamicas": [
-      "Dominante × Sumisa"
+      "Dominante × Sumisa",
+      "Femme × Femme",
+      "Rich × Poor"
     ],
     "tropes": [
       "Age Gap",
-      "Forbidden Love"
+      "Forbidden Love",
+      "Rich / Poor Romance"
     ],
     "edad": [
       "+40",
@@ -120530,11 +120846,130 @@
         "ciudad": null,
         "localidad": null,
         "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": "Escocia",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Camden Town",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "The Observer",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "carretera de acceso al castillo",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "acantilados",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "invernadero",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "cobertizo",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "establos",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "jardín",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "biblioteca",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "sala de archivos",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "vestidor",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "dormitorios",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "comedor",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "cocina",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "sótanos",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "dependencias del servicio",
+        "localidad": null,
+        "lugares": []
       }
     ],
-    "epoca": null,
-    "periodo": null,
-    "tipo_mundo": null,
+    "epoca": "Histórica",
+    "periodo": "1984",
+    "tipo_mundo": "Realista",
     "entornos": [],
     "idioma_original": "Español",
     "pais_origen": [
@@ -120548,12 +120983,14 @@
       "Consentimiento Dudoso (Dub-Con)",
       "Violencia Gráfica"
     ],
-    "spicy": null,
+    "spicy": 5,
+    "rapidez_romance": 0,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [
       {
         "lang": "ES",
@@ -120566,6 +121003,7 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -147170,136 +147608,6 @@
     "spine_color": "#2f1112"
   },
   {
-    "id": "b_1793448424095_2grd9",
-    "title": "Love's Echoes",
-    "authors": [
-      "Bangphan Homjan"
-    ],
-    "year": 2026,
-    "cover": "https://preview.redd.it/various-gmmtv-illustrated-novel-covers-v0-6mbnqjjfdgvh1.jpg?width=800&format=pjpg&auto=webp&s=6cf6c6fb3c96504af03430aa9834d34020da4fa4",
-    "synopsis": "Escribe una canción de amor para expresar lo que siente, pero antes de poder terminarla, va perdiendo poco a poco la audición.\n\n\n\nClara es una estrella en ascenso en el mundo de los ídolos.\n\n\n\nNew es un compositor genial que padece un trastorno genético incurable.\n\n\nTras más de diez años de separación, el destino los ha vuelto a unir. Con ello llegan una canción inacabada, una palabra que nunca se dijeron y un tiempo que se agota. Antes de que todos los sonidos se desvanezcan, recomponen su amor hecho añicos.\n\n\nA través de la música, el lenguaje de signos y el silencio, antes de que la música desaparezca… para siempre.\n\n\nHay canciones que tardan toda una vida en escucharse hasta el final.",
-    "pages": 472,
-    "isbn": null,
-    "wattpad": null,
-    "ship": [],
-    "genres": [
-      "Romance",
-      "Drama",
-      "Contemporánea"
-    ],
-    "subgenres": [
-      "GL Thai 🇹🇭",
-      "Música",
-      "Familia",
-      "Queer",
-      "Celebridad",
-      "Autodescubrimiento"
-    ],
-    "identidades": [
-      "Femme"
-    ],
-    "characters": [
-      "Artista",
-      "Música",
-      "Escritora",
-      "Cantante"
-    ],
-    "protagonistas": [
-      {
-        "id": "pmvwctsnm8vm",
-        "nombre": "Clara Lin",
-        "profesiones": [
-          "Cantante"
-        ],
-        "identidades": [
-          "Femme"
-        ],
-        "edad": 29
-      },
-      {
-        "id": "pmvwctsnm7uy",
-        "nombre": "New Nithan",
-        "profesiones": [
-          "Escritora"
-        ],
-        "identidades": [
-          "Femme"
-        ],
-        "edad": 28
-      }
-    ],
-    "dinamicas": [
-      "Ice Queen × Sunshine",
-      "Introvertida × Extrovertida"
-    ],
-    "tropes": [
-      "Childhood Friends",
-      "Friends to Lovers",
-      "Second Chance Romance",
-      "Forced Proximity"
-    ],
-    "edad": [
-      "25–39"
-    ],
-    "pais_cultura": [
-      "Tailandia"
-    ],
-    "ubicaciones": [
-      {
-        "pais": "Tailandia",
-        "region": null,
-        "ciudad": "Bangkok",
-        "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Francia",
-        "region": null,
-        "ciudad": "París",
-        "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Tailandia",
-        "region": null,
-        "ciudad": "Koh Chang",
-        "localidad": null,
-        "lugares": []
-      }
-    ],
-    "epoca": "Contemporánea",
-    "periodo": null,
-    "tipo_mundo": null,
-    "entornos": [
-      "Ciudad"
-    ],
-    "idioma_original": "Tailandés",
-    "pais_origen": null,
-    "ambientacion": [],
-    "content_warnings": [],
-    "spicy": 3,
-    "rapidez_romance": 3,
-    "formato": null,
-    "adaptacion": "Tiene serie",
-    "sagaName": null,
-    "sagaNum": null,
-    "source": "radar",
-    "traduccion": null,
-    "editions": [],
-    "saficlub": false,
-    "safi_categories": [],
-    "thaiclub": false,
-    "thai_categories": [],
-    "publicar_desde": null,
-    "radar_llega": "2026-12-14",
-    "radar_destino": "thais",
-    "canal_rec": false,
-    "canal_month": null,
-    "my_rec": false,
-    "my_rec_categories": [],
-    "spine_color": "#d1ebf2"
-  },
-  {
     "id": "b_1795946835532_r3gga",
     "title": "Descubriendo corazones",
     "authors": [
@@ -166925,6 +167233,3374 @@
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797191312606_ctsmi",
+    "title": "Una Navidad para entenderte",
+    "authors": [
+      "Mónica Benítez"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71gkSfcnz3L._SL1500_.jpg",
+    "synopsis": "Briar Larsen no espera que la quieran.\nEs autista, directa e incapaz de fingir ser alguien que no es. No entiende las normas sociales, detesta los cambios inesperados y jamás ha sido la primera elección de nadie.\n\nRachel Maddox es viuda después de sobrevivir a la peor llamada de su vida hace cinco años.\nDesde entonces vive sola con su hija y se ha dedicado a hacer lo único que sabe: trabajar, cuidar de Lucy y no pensar demasiado en el futuro.\nHasta que se muda y la niña decide cruzar el jardín.\n\nUna amistad improbable acaba convirtiéndose en algo que ninguna de las dos sabe cómo manejar. Porque Rachel no estaba lista para sentir de nuevo y Briar no estaba preparada para descubrir cuánto puede doler tener esperanza.\n\nUna teme no ser suficiente, la otra querer a alguien y volver a perderlo.",
+    "pages": null,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Familia",
+      "Autodescubrimiento"
+    ],
+    "identidades": [
+      "Bisexual",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Contable / Financiera",
+      "Doctora / Médica",
+      "Florista",
+      "Es pediatra",
+      "Empresaria",
+      "Ejecutiva / Directiva",
+      "Voluntaria",
+      "Terapeuta",
+      "Psiconeuróloga",
+      "Compañera de trabajo",
+      "Niñera",
+      "Se identifica como voluntaria"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9895iku4",
+        "nombre": "Briar Larsen",
+        "profesiones": [],
+        "identidades": [],
+        "edad": 29
+      },
+      {
+        "id": "pmxm9895j2z8",
+        "nombre": "Rachel Maddox",
+        "profesiones": [
+          "Es pediatra"
+        ],
+        "identidades": [],
+        "edad": 38
+      },
+      {
+        "id": "pmxm9895j9v7",
+        "nombre": "Corinne",
+        "profesiones": [
+          "Empresaria",
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jet7",
+        "nombre": "Ruth",
+        "profesiones": [
+          "Voluntaria"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jd6q",
+        "nombre": "Camile",
+        "profesiones": [
+          "Terapeuta"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jb2b",
+        "nombre": "Emma",
+        "profesiones": [
+          "Psiconeuróloga"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895j866",
+        "nombre": "Kendra",
+        "profesiones": [
+          "Compañera de trabajo"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895ja07",
+        "nombre": "Claire",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jof8",
+        "nombre": "Bruna",
+        "profesiones": [
+          "Niñera",
+          "Se identifica como voluntaria"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895j5ei",
+        "nombre": "Mabel",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jph4",
+        "nombre": "Mark",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jnvr",
+        "nombre": "Doug",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jslv",
+        "nombre": "Janet",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jg3i",
+        "nombre": "Dorothy",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jxah",
+        "nombre": "Walter",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9895jmag",
+        "nombre": "Lucy",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Age Gap",
+      "Slow Burn",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Hospital",
+      "Oficina",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 0,
+    "rapidez_romance": 2,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1793448424095_2grd9",
+    "title": "Love's Echoes",
+    "authors": [
+      "Bangphan Homjan"
+    ],
+    "year": 2026,
+    "cover": "https://preview.redd.it/various-gmmtv-illustrated-novel-covers-v0-6mbnqjjfdgvh1.jpg?width=800&format=pjpg&auto=webp&s=6cf6c6fb3c96504af03430aa9834d34020da4fa4",
+    "synopsis": "Escribe una canción de amor para expresar lo que siente, pero antes de poder terminarla, va perdiendo poco a poco la audición.\n\n\n\nClara es una estrella en ascenso en el mundo de los ídolos.\n\n\n\nNew es un compositor genial que padece un trastorno genético incurable.\n\n\nTras más de diez años de separación, el destino los ha vuelto a unir. Con ello llegan una canción inacabada, una palabra que nunca se dijeron y un tiempo que se agota. Antes de que todos los sonidos se desvanezcan, recomponen su amor hecho añicos.\n\n\nA través de la música, el lenguaje de signos y el silencio, antes de que la música desaparezca… para siempre.\n\n\nHay canciones que tardan toda una vida en escucharse hasta el final.",
+    "pages": 472,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Drama",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "GL Thai 🇹🇭",
+      "Música",
+      "Familia",
+      "Queer",
+      "Celebridad",
+      "Autodescubrimiento"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Artista",
+      "Música",
+      "Escritora",
+      "Cantante"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmvwctsnm8vm",
+        "nombre": "Clara Lin",
+        "profesiones": [
+          "Cantante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 29
+      },
+      {
+        "id": "pmvwctsnm7uy",
+        "nombre": "New Nithan",
+        "profesiones": [
+          "Escritora"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      }
+    ],
+    "dinamicas": [
+      "Ice Queen × Sunshine",
+      "Introvertida × Extrovertida"
+    ],
+    "tropes": [
+      "Childhood Friends",
+      "Friends to Lovers",
+      "Second Chance Romance",
+      "Forced Proximity"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Tailandia"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "Bangkok",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Francia",
+        "region": null,
+        "ciudad": "París",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "Koh Chang",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": null,
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Tailandés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": "Tiene serie",
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "thais",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#d1ebf2"
+  },
+  {
+    "id": "b_1797191682695_p2xdk",
+    "title": "La tregua de Valdelumbre",
+    "authors": [
+      "Tania Sánchez"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81id+0o1uIL._SL1500_.jpg",
+    "synopsis": "Julia buscaba catorce días de absoluta soledad en una cabaña perdida en la montaña para huir del ruido, de las expectativas familiares y de una ruptura que la dejó vacía. Lo último que esperaba era encontrarse dentro a Lucía: una mujer radiante, amante de los villancicos y de la Navidad, que había reservado exactamente el mismo alojamiento por un error informático. Entre normas de convivencia absurdas, risas imprevistas y un refugio improvisado frente a la chimenea, los muros de control que Julia tardó años en construir empiezan a derrumbarse. Pero cuando el miedo a sentir demasiado amenaza con destruirlo todo, ambas tendrán que decidir si se atreven a caminar sin caparazón o si dejan escapar el amor de sus vidas en una fría y dolorosa despedida.",
+    "pages": 211,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Small Town",
+      "Autodescubrimiento",
+      "Familia"
+    ],
+    "identidades": [],
+    "characters": [
+      "Contable / Financiera",
+      "Curadora / Bibliotecaria",
+      "Ilustradora / Dibujante",
+      "Responsable de la sección infantil",
+      "Juvenil de una biblioteca municipal (cap"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9hpipa6z",
+        "nombre": "Julia",
+        "profesiones": [],
+        "identidades": [],
+        "edad": 34
+      },
+      {
+        "id": "pmxm9hpipfow",
+        "nombre": "Lucía Hurtado",
+        "profesiones": [
+          "Responsable de la sección infantil",
+          "Juvenil de una biblioteca municipal (cap"
+        ],
+        "identidades": [],
+        "edad": 32
+      },
+      {
+        "id": "pmxm9hpip22c",
+        "nombre": "Elena",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9hpips96",
+        "nombre": "Carlos",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Grumpy × Sunshine",
+      "Caos × Control",
+      "Seria × Divertida",
+      "Dominante × Sumisa",
+      "Switch × Switch",
+      "Top × Bottom"
+    ],
+    "tropes": [
+      "Forced Proximity",
+      "Strangers to Lovers",
+      "Vacation Romance",
+      "Roommates",
+      "Opposites Attract"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Pueblo pequeño",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 4,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797192095017_u40q9",
+    "title": "The Unbroken",
+    "authors": [
+      "C.L. Clark"
+    ],
+    "year": 2021,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81ifp7PSsOL._SL1500_.jpg",
+    "synopsis": "Touraine es una soldada. Secuestrada cuando era niña y criada para matar y morir por el imperio, su única lealtad es hacia sus compañeros reclutas. Pero ahora, su compañía ha sido enviada de vuelta a su tierra natal para sofocar una rebelión, y los lazos de sangre podrían ser más fuertes de lo que ella pensaba.\n\nLuca necesita un traidor. Alguien lo suficientemente desesperado como para caminar de puntillas por la delgada línea que separa la traición de las órdenes. Alguien capaz de convencer a los rebeldes de que opten por la paz, mientras Luca se centra en lo que realmente importa: apartar a su tío del trono.\n\nEntre asesinatos y masacres, en dormitorios y salas de guerra, Touraine y Luca regatearán el precio de una nación. Pero hay cosas que no se venden.",
+    "pages": null,
+    "isbn": "9780316542692",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Fantasía",
+      "Acción",
+      "Aventura",
+      "Drama",
+      "Romance"
+    ],
+    "subgenres": [
+      "Magia",
+      "Familia"
+    ],
+    "identidades": [
+      "Butch",
+      "Femme"
+    ],
+    "characters": [
+      "Militar",
+      "Política",
+      "Heredera de la corona"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9qjzz9x2",
+        "nombre": "Touraine",
+        "profesiones": [
+          "Militar"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": 30
+      },
+      {
+        "id": "pmxm9qjzzeai",
+        "nombre": "Luca Ancier",
+        "profesiones": [
+          "Política",
+          "Heredera de la corona"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      }
+    ],
+    "dinamicas": [
+      "Boss × Employee",
+      "Butch × Femme",
+      "Femme × Femme",
+      "Jefa × Subordinada"
+    ],
+    "tropes": [
+      "Slow Burn",
+      "Workplace Romance",
+      "Found Family",
+      "Hurt/Comfort"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [
+      {
+        "pais": "Qazāl",
+        "region": "Territorios de Shālan",
+        "ciudad": "Qazāl",
+        "localidad": null,
+        "lugares": [
+          "Medina Vieja",
+          "Gran Bazar",
+          "Recinto militar balladairano",
+          "Gran Templo",
+          "Barrios populares",
+          "Desierto",
+          "Zonas comerciales",
+          "Asentamientos rebeldes",
+          "Alrededores del río"
+        ]
+      },
+      {
+        "pais": "Qazāl",
+        "region": null,
+        "ciudad": "El-Wast",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Qazāl",
+        "region": null,
+        "ciudad": "zona urbana",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Qazāl",
+        "region": null,
+        "ciudad": "comercial de Qazāl",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": null,
+    "periodo": "Época ficticia indeterminada, con organización imperial, monarquías, ejércitos coloniales, barcos, caballos y armas de fuego.",
+    "tipo_mundo": "Fantasía",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 0,
+    "rapidez_romance": 2,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Magic of the Lost",
+    "sagaNum": 1,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797192212335_tndct",
+    "title": "Unspoken",
+    "authors": [
+      "Helena Harte"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81gnNJM09AL._SL1500_.jpg",
+    "synopsis": "Dos mujeres. Un matrimonio roto. Pero si no luchan por su familia, perderán a sus hijos para siempre.\n\nEl mundo de Solo se desmorona la mañana en que Janie sale por la puerta. Al quedarse sola con sus trillizos de dieciocho meses, jura hacer lo que sea necesario para recuperar a su mujer, aunque Janie no le diga por qué se marchó.\n\nJanie pensaba que marcharse mantendría a todos a salvo. Pero cuando aparece su madre, en busca de la custodia y de la herencia de los trillizos, Janie se da cuenta de que el secreto en el que se ha estado ahogando sola podría costarle todo.\n\nPuede que su amor siga ahí, enterrado bajo secretos, miedo y demasiado orgullo. Pero si Solo y Janie no logran volver a encontrarse antes de que sea demasiado tarde, no quedará ninguna familia que salvar.\n\nUna historia de amor lésbico sobre una segunda oportunidad, que trata del amor que perdura incluso cuando todo lo demás se desmorona. Perfecta para los amantes de los reencuentros emotivos y pausados, y de las familias por las que vale la pena luchar.\n\nCómprala ahora y descubre si su segunda oportunidad es el comienzo de un nuevo «para siempre» o el fin de todo.",
+    "pages": null,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Familia",
+      "Segunda Oportunidad"
+    ],
+    "identidades": [
+      "Femme",
+      "Butch"
+    ],
+    "characters": [
+      "Militar",
+      "Artista",
+      "Abogada"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9s6fv3n1",
+        "nombre": "Janie Evans",
+        "profesiones": [
+          "Abogada"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 35
+      },
+      {
+        "id": "pmxm9s6fv9g4",
+        "nombre": "Solo (Hannah)",
+        "profesiones": [],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Butch × Femme",
+      "Boss × Employee",
+      "Jefa × Subordinada"
+    ],
+    "tropes": [
+      "Second Chance Romance",
+      "Found Family",
+      "Hurt/Comfort"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Illinois",
+        "ciudad": "Chicago",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": null,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "A Windy City",
+    "sagaNum": 3,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797192488546_qorwi",
+    "title": "Unwritten",
+    "authors": [
+      "Helena Harte"
+    ],
+    "year": 2024,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81hU3tiojiL._SL1500_.jpg",
+    "synopsis": "Sin ataduras. Una sola regla. Sin sentimientos. Hasta que una de ellas tire del hilo.\n\nCon una nueva carrera en la que centrarse y los dramas de su madre consumiendo lo que le queda de energía, Rosie Morgan ha renunciado a encontrar al «príncipe azul». Por eso se alegra muchísimo cuando una aventura de una noche con su nueva amiga Shay se convierte en una relación de «amigos con derecho a roce».\n\nShay Washington vive según una única regla: nunca encariñarse demasiado. Como pilar en el que se apoyan su familia y sus amigos, la diversión sin compromisos es su recompensa. Un encuentro inesperado con Rosie es justo lo que Shay necesita: divertido, esporádico y sin complicaciones.\n\nCuando ocurre una tragedia y Shay da un paso al frente antes incluso de que Rosie se lo pida, esa relación empieza a parecer algo completamente distinto. Pero si Shay no rompe su única regla y Rosie guarda silencio, perderán el amor más grande que ninguna de las dos haya conocido jamás.",
+    "pages": 292,
+    "isbn": "9781915009753",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "BDSM",
+      "Familia",
+      "Queer"
+    ],
+    "identidades": [
+      "Femme",
+      "Masc"
+    ],
+    "characters": [
+      "Militar",
+      "Marketing / Ventas",
+      "Oficios / Mecánica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxm9yieyc69",
+        "nombre": "Shanae Washington, conocida como Shay",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxm9yiez3m6",
+        "nombre": "Rosie Morgan",
+        "profesiones": [
+          "Marketing / Ventas"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 32
+      },
+      {
+        "id": "pmxm9yiezigg",
+        "nombre": "Shay",
+        "profesiones": [
+          "Oficios / Mecánica"
+        ],
+        "identidades": [
+          "Masc"
+        ],
+        "edad": 39
+      }
+    ],
+    "dinamicas": [
+      "Masc × Femme"
+    ],
+    "tropes": [
+      "Friends with Benefits",
+      "Found Family",
+      "Hurt/Comfort"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Illinois",
+        "ciudad": "Chicago",
+        "localidad": null,
+        "lugares": [
+          "Río Chicago",
+          "Lago Michigan",
+          "The Loop",
+          "East Grand",
+          "South Wabash",
+          "Taller mecánico",
+          "Apartamentos de las protagonistas",
+          "Sus amistades",
+          "Bares",
+          "Restaurantes",
+          "Oficinas de Mandele",
+          "Hospital",
+          "Funeraria",
+          "Floristería",
+          "Hotel de Tijuana"
+        ]
+      },
+      {
+        "pais": "México",
+        "region": null,
+        "ciudad": "Tijuana",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Restaurante",
+      "Hospital",
+      "Oficina",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "A Windy City Romance",
+    "sagaNum": 2,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797192645457_h4aaj",
+    "title": "Sanctuary",
+    "authors": [
+      "Helena Harte"
+    ],
+    "year": 2024,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81jQ73SxUlL._SL1500_.jpg",
+    "synopsis": "Una mujer que se adentra en su futuro. Otra mujer atrapada en su pasado. Pero la verdad podría acabar con sus posibilidades de un amor eterno.\n\nGabe Jackson ha dejado atrás el ejército y está lista para lo que venga después. Con sus antiguos compañeros del ejército y el taller de sus sueños esperándola, su vida va encajando. Y cuando entra en el Santuario, su nuevo comienzo se vuelve aún más emocionante.\n\nLori Turner ha puesto todo su corazón y su alma en el Sanctuary y en los animales rescatados que la necesitan. Su vida es sencilla, segura y exactamente lo que necesita tras un divorcio brutal. Pero la visita de una encantadora exsoldado despierta en Lori sentimientos que creía haber perdido para siempre.\n\nA medida que su atracción crece y las barreras de Lori comienzan a derrumbarse, algo precioso empieza a echar raíces. Pero Gabe oculta algo que podría acabar con todo, y cuanto más tarde ella en contar la verdad, más habrá que perder.\n\nUna novela romántica sáfica de «dolor y consuelo» sobre el valor que hace falta para volver a amar. Perfecta para los aficionados a la atracción que va creciendo poco a poco, a los animales rescatados y al amor que se niega a ser ignorado.\n\nCómprala ahora y descubre si el amor es suficiente para sobrevivir a la verdad.",
+    "pages": 352,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Familia",
+      "Amnesia",
+      "Baihee 🐉",
+      "BDSM",
+      "Bisexual",
+      "Bullying",
+      "Celebridad",
+      "Coming of Age",
+      "Coming Out",
+      "Crimen",
+      "Dark Romance",
+      "Deporte",
+      "Feminismo",
+      "GL Thai 🇹🇭",
+      "Interracial",
+      "Mafia",
+      "Magia",
+      "Mitología",
+      "Música",
+      "Navidad",
+      "No Binarie",
+      "Omegaverse",
+      "Poesía",
+      "Poliamor",
+      "Reality Show",
+      "Segunda Oportunidad",
+      "Small Town",
+      "Sobrenatural",
+      "Trans",
+      "Universidad",
+      "Viaje en el Tiempo",
+      "Wattpad"
+    ],
+    "identidades": [
+      "Femme",
+      "Masc"
+    ],
+    "characters": [
+      "Veterinaria",
+      "Militar",
+      "Propietaria",
+      "Responsable de un santuario de animales",
+      "Oficios / Mecánica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxma0kn6ox8",
+        "nombre": "Lori Turner",
+        "profesiones": [
+          "Propietaria",
+          "Responsable de un santuario de animales"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxma0kn6tr1",
+        "nombre": "Gabe Jackson",
+        "profesiones": [
+          "Oficios / Mecánica"
+        ],
+        "identidades": [
+          "Masc"
+        ],
+        "edad": 37
+      }
+    ],
+    "dinamicas": [
+      "Masc × Femme"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "Age Gap",
+      "Alpha/Beta/Omega",
+      "Arranged Marriage",
+      "Best Friend's Sister",
+      "Bi Awakening",
+      "Bodyguard / VIP",
+      "Childhood Friends",
+      "Coming Out tardío",
+      "Conexión Mental / Bond",
+      "Destined Lovers",
+      "Enemies to Lovers",
+      "Fake Relationship",
+      "Forbidden Love",
+      "Forced Proximity",
+      "Found Family",
+      "Friends with Benefits",
+      "Hurt/Comfort",
+      "Ice Queen × Toaster Oven",
+      "Jealousy Trope",
+      "Lesbian Awakening",
+      "Love Triangle",
+      "Marriage of Convenience",
+      "May-December Romance",
+      "One Night Stand → More",
+      "Only One Bed",
+      "Opposites Attract",
+      "Reencarnación",
+      "Revenge Romance",
+      "Rich / Poor Romance",
+      "Rivals to Lovers",
+      "Road Trip",
+      "Roommates",
+      "Second Chance Romance",
+      "Secret Relationship",
+      "Soulmates",
+      "Sex Toys / Juguetes Sexuales",
+      "Stranded Together",
+      "Student × Teacher",
+      "Toaster Oven",
+      "Unrequited Love",
+      "Vacation Romance",
+      "WhyChoose",
+      "Workplace Romance"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "A Windy City Romance",
+    "sagaNum": 1,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797192747679_bqxqa",
+    "title": "You Should See Me in a Crown",
+    "authors": [
+      "Leah Johnson"
+    ],
+    "year": 2020,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81sC1rDYAQL._SL1500_.jpg",
+    "synopsis": "Liz Lighty siempre ha creído que es demasiado negra, demasiado pobre y demasiado torpe para destacar en su pequeño y rico pueblo del Medio Oeste, obsesionado con el baile de fin de curso. Pero no pasa nada: Liz tiene un plan que la sacará de Campbell, Indiana, para siempre: estudiar en la superelitista Universidad de Pennington, tocar en su orquesta de fama mundial y convertirse en médica. Pero cuando la ayuda económica con la que contaba se esfuma inesperadamente, los planes de Liz se vienen abajo… hasta que le recuerdan la beca que ofrece su instituto para el rey y la reina del baile de fin de curso. No hay nada que Liz desee menos que soportar el calvario de los trolls de las redes sociales, las competidoras maliciosas y los humillantes actos públicos, pero, a pesar de su miedo devastador a ser el centro de atención, está dispuesta a hacer lo que sea necesario para llegar a Pennington. Lo único que hace que todo sea medianamente soportable es la chica nueva del instituto, Mack. Es inteligente, divertida y tan marginada como Liz. Pero Mack también opta al título de reina. ¿Enamorarse de su rival impedirá a Liz alcanzar sus sueños… o los hará realidad?",
+    "pages": 336,
+    "isbn": "9781338503623",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Juvenil",
+      "YA",
+      "Drama",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "Familia",
+      "Queer",
+      "Música",
+      "Coming of Age",
+      "Bullying"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Música",
+      "Estudiante"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxma4rklbzz",
+        "nombre": "Elizabeth Lighty, conocida como Liz o Lizzie",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxma4rklbfa",
+        "nombre": "Amanda McCarthy, conocida como Mack",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxma4rklwwd",
+        "nombre": "Liz",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 17
+      },
+      {
+        "id": "pmxma4rklq5u",
+        "nombre": "Mack",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Indiana",
+        "ciudad": "Campbell",
+        "localidad": null,
+        "lugares": [
+          "Campbell County High School",
+          "Melody Music",
+          "Old National Centre",
+          "Pennington College (mencionado",
+          "The Oaks",
+          "Barrio residencial de los Marino",
+          "Viviendas de las protagonistas",
+          "Sus amistades",
+          "Cafetería escolar",
+          "Pabellón deportivo",
+          "Auditorio",
+          "Sala de música",
+          "Hospital",
+          "Establecimientos comerciales de Campbell"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Indianápolis",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Indiana",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Instituto",
+      "Hospital",
+      "Cafetería",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 0,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797193071237_3vlvm",
+    "title": "Blurred Lines",
+    "authors": [
+      "Olivia Lucas"
+    ],
+    "year": 2023,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71TSbIV-l5L._SL1500_.jpg",
+    "synopsis": "Esta semana no está saliendo según lo previsto…\n\nHasta ahora, me han dejado plantada, un crío se ha burlado de mí y me han echado café encima. Y eso solo de camino a mi entrevista de trabajo.\n\nCasi no me lo podía creer cuando la guapa desconocida que chocó conmigo en la cafetería vino a rescatarme. Por desgracia, esta desconocida tiene un nombre —Natalie Dalton— y puede que también haya aparecido en mi entrevista de trabajo. Y luego, en una salida nocturna. De hecho, ahora no me deja en paz.\n\nMenos mal que no es ni de lejos mi tipo, o podría estar en un buen lío…\n\nDos desconocidas, un choque y una buena dosis de destino, caos y cama compartida se combinan en esta comedia romántica lésbica que te hará sentir bien.",
+    "pages": 291,
+    "isbn": "9781234567890",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica",
+      "Drama"
+    ],
+    "subgenres": [
+      "Familia"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Ejecutiva / Directiva",
+      "Diseñadora / Arquitecta"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxma9mkqnv6",
+        "nombre": "Mia Andrews",
+        "profesiones": [
+          "Diseñadora / Arquitecta"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 27
+      },
+      {
+        "id": "pmxma9mkqosk",
+        "nombre": "Natalie Dalton",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 30
+      }
+    ],
+    "dinamicas": [
+      "Boss × Employee",
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Workplace Romance",
+      "Forced Proximity",
+      "One Night Stand → More"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "California",
+        "ciudad": "San Diego",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "San Francisco",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Oficina",
+      "Restaurante",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797193131479_zatsm",
+    "title": "Find Me Under The Stars",
+    "authors": [
+      "Olivia Lucas"
+    ],
+    "year": 2024,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71tYc9Yvn+L._SL1500_.jpg",
+    "synopsis": "Volver a mi ciudad natal nunca ha formado parte de mis planes.\n\nSolo voy a vender la casa familiar y luego me largaré pitando de vuelta a la ciudad.\n\nTodo debería ir bien siempre y cuando no me cruce con mi «amiga-enemiga» de la infancia, Cameron Maxwell. No nos hemos visto en dieciocho años, y pienso que siga siendo así, sobre todo después de que ella me rompiera el corazoncito cuando tenía diez años.\n\nDesde luego, no voy a espiarla por la ventana, ni a dar paseos en barco con ella, ni a poner un pie en su ostentosa mansión. Y no me importa si Cameron intenta ser mi caballero de brillante armadura o si es lo más sexy desde que existe el Sol: está claro que no me va a ver desnuda.\n\nA menos, claro está, que sea por accidente...",
+    "pages": 318,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica",
+      "Drama"
+    ],
+    "subgenres": [
+      "Familia",
+      "Small Town",
+      "Crimen",
+      "Mafia"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Abogada",
+      "Consultora",
+      "Veterinaria",
+      "Empleada",
+      "Empresaria",
+      "Reflotar negocios con dificultades"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmad0mkwz3",
+        "nombre": "Chloe Bentley",
+        "profesiones": [
+          "Empleada"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      },
+      {
+        "id": "pmxmad0mkl72",
+        "nombre": "Cameron Maxwell",
+        "profesiones": [
+          "Empresaria",
+          "Reflotar negocios con dificultades"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 27
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Caos × Control",
+      "Grumpy × Sunshine"
+    ],
+    "tropes": [
+      "Childhood Friends",
+      "Friends to Lovers",
+      "Forced Proximity",
+      "One Night Stand → More"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Nueva York",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Pueblo pequeño"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797193377823_qybwh",
+    "title": "Love above the cloud",
+    "authors": [
+      "VANILLASIGN"
+    ],
+    "year": 2026,
+    "cover": "https://cdn-local.mebmarket.com/meb/server1/487660/Thumbnail/book_detail_large.gif?3",
+    "synopsis": "—Estás preciosa con este vestido —dijo Varithorn, recorriendo con el dedo el tirante del vestido de Lalita—. Sus ojos, negros como el azabache, brillaban de satisfacción—. Pero me gusta más cuando te lo quitas.\n\nVarithorn Nimmansindh, la propietaria del imperio tecnológico más poderoso de Asia. Le gustaba tenerlo todo bajo su control, ya fuera su negocio de cien mil millones, la política de alto nivel o las personas que la rodeaban.\n\nLalita Tharntechakul, la mujer que se había convertido en su nueva asesora jurídica.\n\n«Gracias por el cumplido, señorita Cir». Lalita le devolvió la sonrisa sin apartar la mirada. Se quedó mirando fijamente esos ojos oscuros, tan insondables como el océano.\n\n«Todos los asistentes a la fiesta no paraban de hablar de ti», susurró Varithorn, con su voz suave y melosa, llena de seducción. «Pero nunca sabrán lo apasionada que eres en la cama».\n\nAquella voz era como un hechizo que atraía a Lalita hacia ella, aunque su instinto le advertía de que no confiara en todo lo que se escondía tras la sonrisa de Varithorn.\n\nDetrás de toda esa riqueza y poder, existía un código secreto llamado Edelweiss. Y Lalita estaba segura de que Varithorn sabía algo al respecto, o incluso de que podría estar directamente implicada.\n\nPero cuando los suaves labios de aquella mujer rozaron ligeramente los suyos, todas las advertencias casi se desvanecieron.\n\n—¿Te puedes quedar esta noche? —preguntó Varithorn, en un tono que dejaba claro que no aceptaría un «no» por respuesta.\n\nBajo el traje caro y el reloj de lujo\n\nse esconde un secreto que, si se revelara, lo cambiaría todo.\n\nEn un mundo en el que todo el mundo lleva una máscara,\n\nel amor podría ser el juego más peligroso de todos.",
+    "pages": 651,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Thriller",
+      "Acción",
+      "Misterio",
+      "Drama",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "Crimen"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Abogada",
+      "Militar",
+      "Empresaria",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmahmk676a",
+        "nombre": "Warithorn Nimmanasin",
+        "profesiones": [
+          "Empresaria",
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmahmk6rhy",
+        "nombre": "Charinthip Tetrakarnwasin",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Boss × Employee",
+      "Jefa × Subordinada"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "Workplace Romance"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Tailandia"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Tailandia",
+        "region": "Bangkok",
+        "ciudad": "Bangkok",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "París",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "Francia. También se confirma que las protagonistas viajan a Estados Unidos en varias ocasiones",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "Montmartre y la zona de la Torre Eiffel",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "universidades",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "aeropuerto",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "juzgados",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "instalaciones militares",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "sede de Stratus Group",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "apartamentos",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": "hoteles",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Oficina",
+      "Ciudad"
+    ],
+    "idioma_original": null,
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797193569838_0oo12",
+    "title": "Being Hers",
+    "authors": [
+      "Anna Stone"
+    ],
+    "year": 2018,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81Nh22pjcCL._SL1500_.jpg",
+    "synopsis": "Melanie se ha pasado toda la vida abriéndose camino en la sociedad. Durante el día, estudia en la facultad de Derecho, y por la noche sirve copas en un club exclusivo para poder pagarse la matrícula. Pero nunca admitirá su verdadero deseo: escapar de su vida trepidante y llena de presión, aunque solo sea por un momento.\n\nCuando conoce a Vanessa, una glamurosa ejecutiva y clienta habitual del club, se siente atraída por aquella enigmática mujer de cabello azabache. Vanessa es implacable a la hora de perseguir lo que quiere… y lo que quiere es a Melanie. Pronto, Melanie se ve envuelta en los sensuales juegos de sumisión de Vanessa.\n\nMelanie insiste en que su relación se mantenga en el ámbito puramente físico. Pero a medida que se ponen a prueba sus límites, también lo hace la línea que separa la lujuria del amor. Cuando reaparecen los fantasmas del pasado, ambas mujeres deben enfrentarse a sus miedos más profundos. ¿Podrá Melanie entregarse por completo a Vanessa, o resultarán demasiado profundas las viejas heridas?",
+    "pages": 232,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Universidad",
+      "BDSM",
+      "Queer",
+      "Familia"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Camarera",
+      "Asistente / Secretaria",
+      "Estudiante",
+      "Empresaria",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmam6c4jcc",
+        "nombre": "Melanie Greene, conocida como Mel",
+        "profesiones": [
+          "Estudiante",
+          "Camarera"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 23
+      },
+      {
+        "id": "pmxmam6c43hs",
+        "nombre": "Vanessa Harper",
+        "profesiones": [
+          "Empresaria",
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 31
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Boss × Employee",
+      "Jefa × Subordinada",
+      "Dominante × Sumisa"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "Workplace Romance",
+      "One Night Stand → More",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [
+      "New Adult (18–24)",
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Universidad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Irresistibly Bound",
+    "sagaNum": 1,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797193625111_62gze",
+    "title": "Freeing Her",
+    "authors": [
+      "Anna Stone"
+    ],
+    "year": 2019,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81du0NgU3eL._SL1500_.jpg",
+    "synopsis": "Su nueva jefa, una mujer muy estricta, esconde un secreto tentador…\n\nFaith está encantada de haber conseguido un trabajo como niñera para una madre adinerada, recién divorciada y con dos hijos. El sueldo es increíble y los niños son unos angelitos. El único problema es su madre, Eve. Es tensa, controladora e imposible de complacer. ¿Lo peor de todo? Faith no puede dejar de pensar en ella.\n\nPero cuando Faith descubre una faceta de su nueva jefa que nunca habría imaginado, queda claro que, tras la fachada estricta de Eve, se esconde una mujer deseosa de liberarse y hacer que Faith sea suya. Faith sabe muy bien lo que es ocultar parte de sí misma. Y encuentra irresistibles a Eve y la dulce rendición que ella exige.\n\nPero mientras se enfrentan a sus deseos largamente reprimidos, Eve y Faith deben mantener en secreto todo lo que hay entre ellas. Eve está enzarzada en una batalla por la custodia con su exmarido, y él no tiene reparos en jugar sucio. A medida que aumenta lo que está en juego y el miedo amenaza con separarlas, ¿estarán dispuestas Faith y Eve a arriesgarlo todo?",
+    "pages": 234,
+    "isbn": "9780648419259",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance"
+    ],
+    "subgenres": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Niñera",
+      "Empresaria",
+      "Propietaria de su propia empresa"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmanocyc6d",
+        "nombre": "Faith Campbell",
+        "profesiones": [
+          "Niñera"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmanocz4gh",
+        "nombre": "Eve Lincoln",
+        "profesiones": [
+          "Empresaria",
+          "Propietaria de su propia empresa"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 30
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Boss × Employee",
+      "Jefa × Subordinada",
+      "Dominante × Sumisa"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "Workplace Romance",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Irresistibly Bound",
+    "sagaNum": 4,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797193804038_bsywl",
+    "title": "Her Surrender",
+    "authors": [
+      "Anna Stone"
+    ],
+    "year": 2018,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81nalatG1CL._SL1500_.jpg",
+    "synopsis": "Su aventura de una noche está a punto de convertirse en su mayor rival.\n \nTodo se está desmoronando para April Reid. Su última relación se ha ido al traste y la biblioteca que dirige ha sido vendida a una corporación despiadada que planea derribarla. Lo único que quiere es olvidarse de sus problemas. Pero cuando conoce a Vicki Blake en un bar una noche, April descubre que sus problemas no han hecho más que empezar.\n\nSegura de sí misma, cautivadora y con una belleza de infarto, Vicki tiene fama de ser una mujer que no se anda con rodeos. Aunque April ve más allá de la sonrisa de la seductora rubia, decide irse a casa con Vicki solo por esta vez. Y cuando su aventura de una noche despierta los deseos sumisos de April, ambas se quedan con ganas de más.\n\nPero April pronto descubre que la mujer con la que compartió una noche inolvidable es la vicepresidenta de la empresa que quiere derribar su biblioteca. Vicki está decidida a llevar el proyecto a buen puerto. April está decidida a detenerla. Cada vez que se enfrentan, ninguna de las dos puede resistirse a la química ardiente que hay entre ellas.\n\nA medida que aumenta la tensión, también lo hace lo que está en juego. ¿Provocará la volátil historia de amor de April y Vicki que todo por lo que ambas han trabajado se vaya al traste?",
+    "pages": 234,
+    "isbn": "9780648419228",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance"
+    ],
+    "subgenres": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Empresaria",
+      "Ejecutiva / Directiva",
+      "Vicepresidenta"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmaq09wlj7",
+        "nombre": "April Reid",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      },
+      {
+        "id": "pmxmaq09x659",
+        "nombre": "Vicki Blake",
+        "profesiones": [
+          "Ejecutiva / Directiva",
+          "Vicepresidenta"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Dominante × Sumisa"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "One Night Stand → More",
+      "Enemies to Lovers",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 5,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Irresistibly Bound",
+    "sagaNum": 2,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797193892712_ebo2p",
+    "title": "Hers to Keep",
+    "authors": [
+      "Anna Stone"
+    ],
+    "year": 2019,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91aW-FHaifL._SL1500_.jpg",
+    "synopsis": "Lindsey tenía grandes planes para su vida tras la escuela de arte: una carrera artística de éxito, viajes, amor. Nunca se imaginó que acabaría registrándose en una web de «sugar babies» para saldar su abrumadora deuda. Y desde luego no esperaba que su primera clienta fuera una seductora mujer mayor llamada Camilla.\n \nCamilla tiene una propuesta irresistible para Lindsey: mudarse a su mansión durante tres meses como su novia y sumisa, y todos los problemas económicos de Lindsey desaparecerán. Es la solución perfecta a sus problemas. ¿Y cómo podría Lindsey decir que no a tres meses de lujo y placer más allá de sus sueños más descabellados?\n \nCamilla ha dejado claro que se trata estrictamente de un acuerdo. Una vida difícil ha hecho que esta mujer solitaria se muestre reacia a dejar que nadie se acerque demasiado. Todo es solo una farsa.\n \nHasta que deja de serlo. A medida que los sentimientos de Lindsey hacia su Ama se convierten en algo que nunca creyó posible, ambas corren el riesgo de perderlo todo. Se suponía que era una farsa. Una gran mentira. ¿Qué ocurre cuando la mentira se convierte en realidad?",
+    "pages": 244,
+    "isbn": "9780648419235",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance"
+    ],
+    "subgenres": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Artista",
+      "Niñera",
+      "Política",
+      "Empresaria",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmat77bup0",
+        "nombre": "Lindsey",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 23
+      },
+      {
+        "id": "pmxmat77bptu",
+        "nombre": "Camilla Robinson",
+        "profesiones": [
+          "Empresaria",
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 39
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Dominante × Sumisa",
+      "Rich × Poor"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Fake Relationship",
+      "Lesbian Awakening",
+      "Rich / Poor Romance",
+      "Sex Toys / Juguetes Sexuales",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "New Adult (18–24)",
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 5,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Irresistibly Bound",
+    "sagaNum": 3,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797193964724_s4mm7",
+    "title": "Play To Kill",
+    "authors": [
+      "Arizona Tape"
+    ],
+    "year": 2018,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61ZIw49e3SL._SL1360_.jpg",
+    "synopsis": "Existe una chispa innegable entre la princesa Zafira y Jade, y eso complica las cosas. No hay lugar en el palacio para su amor retorcido, no mientras el hermano de Zafira siga vivo. Juntas, las dos princesas traman y conspiran para que el mundo que las rodea sea tal y como ellas quieren, sin importar el precio. Incluso si eso significa matar al príncipe heredero.**** *Play To Kill* es una novela romántica lésbica ambientada en la realeza y el segundo libro de la trilogía *Twisted*. ****EN LA SERIE: n.º 1 *Play To Kiss* (anteriormente titulado *Twisted Games*) n.º 2 *Play To Kill* (anteriormente titulado *Twisted Lives*) n.º 3 Por confirmar",
+    "pages": 172,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea"
+    ],
+    "subgenres": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Política",
+      "Princesa de su reino"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmaux9bb1n",
+        "nombre": "Zafira Zahran Al Abbassi",
+        "profesiones": [
+          "Princesa de su reino"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmaux9bn3p",
+        "nombre": "Jade Sophia de Liechtenstein",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Switch × Switch"
+    ],
+    "tropes": [
+      "Forbidden Love",
+      "Secret Relationship",
+      "Strangers to Lovers",
+      "Rivals to Lovers"
+    ],
+    "edad": [],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": null,
+    "periodo": null,
+    "tipo_mundo": "Mundo ficticio",
+    "entornos": [],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": "Trilogía",
+    "adaptacion": null,
+    "sagaName": "The Twisted Trilogy",
+    "sagaNum": 2,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797194082482_x1ryg",
+    "title": "Wolf Shirt & High Heels",
+    "authors": [
+      "Evie Marque"
+    ],
+    "year": 2024,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91bHdhlSgiL._SL1500_.jpg",
+    "synopsis": "Coquetear en el trabajo nunca había sido tan intenso… ni tan real.\n\n\nLo último que necesitaba Ramona St. Germaine era sufrir una humillación pública el día de su boda. Sin embargo, el universo tenía otros planes, dejándola abandonada y cuestionándose todo: las amistades, la lealtad y su propio criterio. Pronto descubre que el culpable de que su singular compromiso se fuera al traste es Quinn Archer. Tras investigar un poco en Internet, Ramona encuentra a Quinn. Podría enfrentarse a ella y pasar página… fácil. Bueno, fácil si ignora la atracción mutua que sienten.\n\nQuinn Archer se siente a gusto en el panorama gris y predecible de su trabajo en la empresa. Así que imagina su sorpresa cuando coge el mismo café que la mujer más intrigante que ha conocido jamás. A pesar de que las habilidades sociales de Quinn no son precisamente brillantes, la química entre ellas la atrae y esa previsibilidad pasa a un segundo plano.",
+    "pages": 482,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance"
+    ],
+    "subgenres": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Diseñadora / Arquitecta",
+      "Consultora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmax9g3cbp",
+        "nombre": "Ramona St. Germaine",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 34
+      },
+      {
+        "id": "pmxmax9g32rp",
+        "nombre": "Quinn Archer",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 36
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Introvertida × Extrovertida"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "Workplace Romance",
+      "Secret Relationship",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Nueva York",
+        "ciudad": "Nueva York",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 5,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Kissing At Work",
+    "sagaNum": 1,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797194181639_kf6bx",
+    "title": "Hot Tea & Bird Calls",
+    "authors": [
+      "Evie Marque"
+    ],
+    "year": 2025,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81h4tVhiwWL._SL1500_.jpg",
+    "synopsis": "Un romance fingido, pausas para el té y un verano lleno de sorpresas.\n\nCelene Vale no tenía pensado dejar atrás su vida perfectamente organizada en Manhattan para mudarse a la vieja y hortera casa de verano de su familia. Reformas, una nueva fachada… arreglos tangibles, aunque ella no sea muy manitas. Una vez vendida, se librará de ella y podrá pasar a lo que realmente le conviene. Ojalá su familia pudiera modernizarse al mismo tiempo.\n\nSkye Florentine está acostumbrada a dejar que su mente se pierda en las nubes. La naturaleza y la gestión de una tienda de arte local suelen mantenerla con los pies en la tierra, pero se siente inquieta y ansiosa por algo más. Un encuentro fortuito introduce a Celene en su mundo y, de repente, ni siquiera sus ensoñaciones pueden competir con ello.\n\n¿Podrá una relación fingida traer paz? ¿O se difuminarán los límites hasta quedar irremediablemente borrosos? Sea como sea, ninguna de las dos saldrá de esta experiencia sin haber cambiado.",
+    "pages": 438,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance"
+    ],
+    "subgenres": [
+      "Familia"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana",
+      "Mantiene relaciones"
+    ],
+    "characters": [
+      "Consultora",
+      "Contable / Financiera",
+      "Artista",
+      "Gerente"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmazcwierb",
+        "nombre": "Celene Vale",
+        "profesiones": [
+          "Consultora"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 36
+      },
+      {
+        "id": "pmxmazcwi43h",
+        "nombre": "Skye Florentine",
+        "profesiones": [
+          "Gerente"
+        ],
+        "identidades": [
+          "Femme",
+          "Mantiene relaciones"
+        ],
+        "edad": 36
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Dominante × Sumisa",
+      "Jefa × Subordinada",
+      "Rich × Poor",
+      "Grumpy × Sunshine",
+      "Switch × Switch",
+      "Top × Bottom"
+    ],
+    "tropes": [
+      "Childhood Friends",
+      "Friends to Lovers",
+      "Fake Relationship",
+      "Opposites Attract"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Pensilvania",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Newark",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Filadelfia",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Pueblo pequeño"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Kissing At Work",
+    "sagaNum": 2,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797194426071_fs2ap",
+    "title": "Soft Life & Right Swipes",
+    "authors": [
+      "Evie Marque"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81wvcjYu2pL._SL1500_.jpg",
+    "synopsis": "Su rivalidad parece profesional. Su química, no tanto.\n\nNadine Hayes es una mujer que ha nacido en el seno de una familia privilegiada y lo asume con orgullo. Comodidad, acceso a todo, un círculo de personas en las que confía… Está plenamente satisfecha. Dejando a un lado las críticas sobre la maquinaria corporativa, tiene la intención de tomar el relevo de su madre, Maxine, al frente de una empresa de bienestar digital. Es un legado predecible pero bienvenido, sin que nada ni nadie se interponga en su camino.\n\nVanessa Sinclaire regresa a Nueva York, dejando atrás años de obligaciones familiares. Más o menos. Aun así, está lista para darse prioridad a sí misma por fin: relanzar su carrera, buscar piso y encontrar a alguien en Wily, una aplicación de citas lésbicas. Las dos últimas cosas son las más complicadas, pero al menos tiene un puesto de trabajo asegurado gracias a su mentora y amiga, Maxine Hayes.\n\nEntonces, Vanessa conoce a Nadine. Y ninguna de las dos queda impresionada.",
+    "pages": 504,
+    "isbn": "9798993150017",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance"
+    ],
+    "subgenres": [],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Empresaria",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmb3tdewqz",
+        "nombre": "Nadine Hayes",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 37
+      },
+      {
+        "id": "pmxmb3tdeune",
+        "nombre": "Vanessa Sinclaire",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 40
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Introvertida × Extrovertida",
+      "Boss × Employee",
+      "Jefa × Subordinada",
+      "Rich × Poor",
+      "Switch × Switch",
+      "Top × Bottom"
+    ],
+    "tropes": [
+      "Enemies to Lovers",
+      "Workplace Romance",
+      "Roommates"
+    ],
+    "edad": [
+      "25–39",
+      "+40"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Nueva York",
+        "ciudad": "Nueva York",
+        "localidad": null,
+        "lugares": [
+          "SoHo",
+          "Tribeca",
+          "Midtown",
+          "West Village",
+          "Grand Central Terminal",
+          "Cobble Hill",
+          "Boerum Hill",
+          "Fort Greene",
+          "Clinton Hill",
+          "DUMBO",
+          "Greenpoint"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Bronx",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 5,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Kissing At Work",
+    "sagaNum": 3,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797194570994_1de3t",
+    "title": "Play To Keep",
+    "authors": [
+      "Arizona Tape"
+    ],
+    "year": 2021,
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1595550043i/54653490.jpg",
+    "synopsis": "La lucha por el poder abre una brecha entre Jade y Zafira que hace que la vida en el palacio resulte muy difícil. Para evitar la destrucción mutua, las dos princesas tendrán que reconciliarse si quieren evitar que grandes secretos salgan a la luz, pero no es tan fácil como parece. Una muerte inesperada las sitúa a ambas en el punto de mira y un nuevo invitado altera la dinámica del palacio. \n\n¿Cómo terminará este enrevesado romance?",
+    "pages": 181,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance"
+    ],
+    "subgenres": [
+      "Crimen"
+    ],
+    "identidades": [
+      "Femme",
+      "Afectiva con Jade",
+      "Afectiva con Zafira"
+    ],
+    "characters": [],
+    "protagonistas": [
+      {
+        "id": "pmxmb7gonfht",
+        "nombre": "Zafira",
+        "profesiones": [],
+        "identidades": [
+          "Femme",
+          "Afectiva con Jade"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmb7gon4y5",
+        "nombre": "Jade",
+        "profesiones": [],
+        "identidades": [
+          "Femme",
+          "Afectiva con Zafira"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Forbidden Love"
+    ],
+    "edad": [],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": null,
+    "periodo": null,
+    "tipo_mundo": "Fantasía",
+    "entornos": [],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Asesinato",
+      "Violencia física",
+      "Estrangulamiento",
+      "Envenenamiento",
+      "Muerte",
+      "Secuestro / Cautiverio",
+      "Encarcelamiento",
+      "Tortura",
+      "Humillación pública",
+      "Abuso de Poder",
+      "Abuso familiar",
+      "Homofobia",
+      "Consumo de tabaco",
+      "Escenas sexuales explícitas"
+    ],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": "Trilogía",
+    "adaptacion": null,
+    "sagaName": "The Twisted Triology",
+    "sagaNum": 3,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797194647236_cl6pa",
+    "title": "The Gravity of Her Love",
+    "authors": [
+      "Skye Von Triessen"
+    ],
+    "year": 2025,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81Kgk9askRL._SL1500_.jpg",
+    "synopsis": "Tras escapar de una vida que estuvo a punto de destrozarla, Dominique Dupont es por fin libre y vive una vida que antes creía imposible. La fuerza y la resiliencia de Robyn Diamont se forjaron en un pasado del que rara vez habla, un pasado que la convirtió en una mujer capaz de amar profundamente, a pesar de todo lo que ha soportado. Pero la libertad no borra las cicatrices, y el amor no acalla los ecos del trauma.\n\nA medida que Dominique y Robyn comienzan a construir una vida juntas, las heridas del pasado y las dolorosas verdades amenazan con romper la frágil paz que han encontrado. Y a medida que aumentan las presiones externas, el vínculo que han forjado —nacido de la supervivencia y el destino— se enfrenta a sus mayores pruebas.\n\nAl final, ¿será el amor suficiente para que se elijan la una a la otra y superen todo lo que la vida les depara? ¿O hay cosas a las que ni siquiera el amor puede sobrevivir?",
+    "pages": 510,
+    "isbn": "9798290318578",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance"
+    ],
+    "subgenres": [
+      "Bisexual",
+      "Queer"
+    ],
+    "identidades": [
+      "Butch",
+      "Femme",
+      "Bisexual"
+    ],
+    "characters": [
+      "Empleada",
+      "Artista",
+      "Desarrolladora de software especializada en ciberseguridad",
+      "Creadora de contenido gastronómico",
+      "Presentadora de programas de cocina"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmb9lrjtba",
+        "nombre": "Robyn Diamont",
+        "profesiones": [
+          "Desarrolladora de software especializada en ciberseguridad"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": 27
+      },
+      {
+        "id": "pmxmb9lrjcmr",
+        "nombre": "Dominique",
+        "profesiones": [
+          "Creadora de contenido gastronómico",
+          "Presentadora de programas de cocina"
+        ],
+        "identidades": [
+          "Femme",
+          "Bisexual"
+        ],
+        "edad": 45
+      }
+    ],
+    "dinamicas": [
+      "Butch × Femme",
+      "Boss × Employee"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Friends to Lovers",
+      "Hurt/Comfort",
+      "Coming Out tardío"
+    ],
+    "edad": [
+      "25–39",
+      "+40"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Violencia Doméstica",
+      "Agresión sexual",
+      "Violación",
+      "Violencia física",
+      "Intento de agresión sexual",
+      "Asesinato en defensa propia",
+      "Detención",
+      "Encarcelamiento",
+      "Corrupción política",
+      "Abuso de Poder",
+      "PTSD / Trauma",
+      "Pesadillas",
+      "Racismo",
+      "Homofobia",
+      "Rechazo familiar",
+      "Amenazas",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Conflictos Familiares",
+      "Embarazo"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Survivors",
+    "sagaNum": 2,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797194733782_4uo4p",
+    "title": "The Club Revisited",
+    "authors": [
+      "A.L. Brooks"
+    ],
+    "year": 2021,
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1625757918i/58515995.jpg",
+    "synopsis": "Bienvenidos de nuevo a «The Club». Las reglas siguen siendo las mismas, pero los protagonistas han cambiado. Mandy sigue regentando su singular club nocturno. Ahora está dispuesta a recuperar el amor y la pasión en su vida, pero ¿encontrarlos? Bueno, quizá el universo tenga sentido del humor. Lindsey ha salido del armario ya mayor y busca reforzar su autoestima, y un cliente habitual del club está encantado de echarle una mano. A Caitlin le encantaría poner a prueba sus límites después de que un ex la avergonzara por sus deseos. Jody cree que nadie querrá volver a tener intimidad con ella después de que un trágico accidente dejara su cuerpo cambiado para siempre. Su mejor amiga, Kris, tiene otras ideas. Joanna y Suzanne llevan juntas años. Siguen enamoradas, pero les falta algo. ¿Quizá «The Club» pueda ayudarles a darle un poco de sabor a su vida íntima? Laura ha superado en gran parte el dolor por la pérdida de su esposa, pero se pregunta si aún es capaz de tener intimidad con alguien.\n\nSea lo que sea lo que necesiten, lo encontrarán. El anonimato, la dulzura, la sensualidad y las oportunidades inesperadas abundan en «The Club», mientras Mandy vela por todas ellas.",
+    "pages": 187,
+    "isbn": "9783963245640",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance"
+    ],
+    "subgenres": [
+      "BDSM",
+      "Trans",
+      "Queer"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana",
+      "Butch"
+    ],
+    "characters": [
+      "Empresaria",
+      "Propietaria",
+      "Paisajista",
+      "Paisajismo",
+      "Profesional del sector de la iluminación",
+      "Clienta habitual",
+      "Profesional de coordinación",
+      "Conductora de vehículos de mudanzas",
+      "Profesora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmbb281oc4",
+        "nombre": "Mandy",
+        "profesiones": [
+          "Empresaria",
+          "Propietaria"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 55
+      },
+      {
+        "id": "pmxmbb281n7z",
+        "nombre": "Laura",
+        "profesiones": [
+          "Paisajista",
+          "Empresaria",
+          "Paisajismo"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 52
+      },
+      {
+        "id": "pmxmbb281q4h",
+        "nombre": "Lindsey",
+        "profesiones": [
+          "Profesional del sector de la iluminación"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmbb282a82",
+        "nombre": "Vivian",
+        "profesiones": [
+          "Clienta habitual"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmbb2825ww",
+        "nombre": "Caitlin",
+        "profesiones": [
+          "Profesional de coordinación"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmbb2821b2",
+        "nombre": "Jas",
+        "profesiones": [
+          "Clienta habitual"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmbb282v8e",
+        "nombre": "Jody",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmbb282j0n",
+        "nombre": "Kris",
+        "profesiones": [
+          "Conductora de vehículos de mudanzas"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmbb282qs9",
+        "nombre": "Suzanne",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmbb282hyv",
+        "nombre": "Joanna",
+        "profesiones": [
+          "Profesora"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Butch × Femme",
+      "Dominante × Sumisa"
+    ],
+    "tropes": [
+      "Friends to Lovers",
+      "Coming Out tardío"
+    ],
+    "edad": [
+      "+40"
+    ],
+    "pais_cultura": [
+      "Reino Unido"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Reino Unido",
+        "region": "Inglaterra",
+        "ciudad": "Manchester",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
+    "ambientacion": [],
+    "content_warnings": [
+      "Contenido sexual explícito",
+      "BDSM",
+      "Azotes",
+      "Dominación",
+      "Sumisión consensuadas",
+      "Homofobia",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Divorcio",
+      "Matrimonio heterosexual insatisfactorio",
+      "PTSD / Trauma",
+      "Dificultades de autoestima",
+      "Terapia psicológica"
+    ],
+    "spicy": 5,
+    "rapidez_romance": null,
+    "formato": "Dúo",
+    "adaptacion": null,
+    "sagaName": "The Club",
+    "sagaNum": 2,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797194799176_da0n3",
+    "title": "The Contract",
+    "authors": [
+      "Cynthia Dane",
+      "Hildred Billings"
+    ],
+    "year": 2023,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91kacGfV8gL._SL1500_.jpg",
+    "synopsis": "Jamie necesita un trabajo. Etta necesita una sumisa.\n\nSeguro que pueden llegar a algún tipo de acuerdo.\n\nJamie está en paro y se le acaba el último dólar; vive en la miseria y solo tiene un gato que la mantiene cuerda. El día de una importante entrevista de trabajo, la descubre Etta Coleman, la inteligente y llamativa multimillonaria soltera que gasta a sus asistentes como si fueran pañuelos de papel baratos.\n\nEtta la quiere. Para que sea su asistente. Para que sea su sumisa.\n\nDurante seis meses, lo único que Jamie tiene que hacer es estar a la entera disposición de Etta. En la oficina, en la sala de juntas... y en el dormitorio.\nA cambio, se convertirá en millonaria.\n\nDicen que toda mujer tiene su precio. Etta está dispuesta a pagar el de Jamie. Ahora se adentrará en un mundo decadente de dinero, chistes malos, corazones rotos, socios peligrosos y el dulce poder de los ejecutivos.\n\nEn el momento en que Jamie firme ese contrato de mil millones de dólares, pasará a pertenecer a Etta Coleman. ¡En cuerpo… y en alma!",
+    "pages": 433,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Queer",
+      "Bisexual"
+    ],
+    "identidades": [
+      "Femme",
+      "Mantiene relaciones sexuales",
+      "Sentimentales con Etta",
+      "Butch",
+      "Sentimentales con mujeres"
+    ],
+    "characters": [
+      "Ejecutiva / Directiva",
+      "Empresaria",
+      "Desempleada",
+      "En búsqueda activa de trabajo",
+      "Multimillonaria"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmbcwi1let",
+        "nombre": "Jamie",
+        "profesiones": [
+          "Desempleada",
+          "En búsqueda activa de trabajo"
+        ],
+        "identidades": [
+          "Femme",
+          "Mantiene relaciones sexuales",
+          "Sentimentales con Etta"
+        ],
+        "edad": 25
+      },
+      {
+        "id": "pmxmbcwi1eih",
+        "nombre": "Etta",
+        "profesiones": [
+          "Empresaria",
+          "Multimillonaria"
+        ],
+        "identidades": [
+          "Butch",
+          "Mantiene relaciones sexuales",
+          "Sentimentales con mujeres"
+        ],
+        "edad": 30
+      }
+    ],
+    "dinamicas": [
+      "Butch × Femme",
+      "Dominante × Sumisa",
+      "Boss × Employee"
+    ],
+    "tropes": [
+      "Workplace Romance"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Seattle",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Mundo criminal"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Relación con desigualdad de poder económico",
+      "Laboral",
+      "Contrato sexual remunerado",
+      "BDSM",
+      "Dominación",
+      "Sumisión",
+      "Azotes",
+      "Escenas sexuales explícitas",
+      "Precariedad económica",
+      "Inseguridad corporal",
+      "Secuestro / Cautiverio",
+      "Amenazas",
+      "Peligro físico"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 4,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797194918541_q5hgm",
+    "title": "The Girl Next Door",
+    "authors": [
+      "Cecilia Vinesse"
+    ],
+    "year": 2023,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91h4qQlmDBL._SL1500_.jpg",
+    "synopsis": "El último curso de Cleo Ferrara, la empollona del club de cine, era como un guion gráfico a la espera de ser rodado. Conocía las escenas, los protagonistas y el inevitable final feliz: estudiar en la escuela de cine con su novio, Daniel Sheridan; convertirse en una pareja de peso en el mundo del cine; arrasar en Hollywood. ¿Corte. Impresión. Fundido a negro?\n\nPero, en un giro argumental que Cleo nunca vio venir, Daniel la deja por Kiki Pearson, la capitana de las animadoras. Este sería el momento de la película en el que suena la «música de chica triste» mientras la protagonista mira con nostalgia por la ventana, pero cuando Cleo mira por la suya, ve a Marianne Lacerda, su antigua mejor amiga… y se desarrolla un nuevo guion gráfico.\n\nMarianne también está pasando por un desengaño amoroso. Cuando Daniel dejó a Cleo por Kiki, Kiki estaba dejando a Marianne por Daniel. Así que, en lugar de ver a sus ex pavoneándose por el instituto, Cleo y Marianne empiezan a fingir que salen juntas para desatar un poco de caos en este extraño cuadrado amoroso. Pero cualquier cinéfilo sabe que, cuando se introduce una relación falsa en el primer acto, esta se convierte en real para el tercer acto. Con la amistad, el futuro y el amor en juego, ¿podrá Cleo escribir un final feliz para sí misma, o le volverán a romper el corazón?",
+    "pages": 368,
+    "isbn": "9780063285897",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Comedia Romántica",
+      "Juvenil"
+    ],
+    "subgenres": [
+      "Bisexual",
+      "Queer"
+    ],
+    "identidades": [
+      "Femme",
+      "Bisexual"
+    ],
+    "characters": [
+      "Estudiante"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmbfhu5fiw",
+        "nombre": "Cleo Ferrara",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme",
+          "Bisexual"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmbfhu5oyo",
+        "nombre": "Marianne Lacerda",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Friends to Lovers",
+      "Fake Relationship",
+      "Jealousy Trope"
+    ],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Sureste de Estados Unidos",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Charlotte",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Atlanta",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Washington D. C.",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Instituto",
+      "Universidad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Ansiedad / Ataques de Pánico",
+      "TOC mencionado en un personaje",
+      "Miedo a perder a seres queridos",
+      "Ruptura sentimental",
+      "Infidelidad",
+      "Celos",
+      "Alcohol",
+      "Conflictos Familiares",
+      "Discusiones",
+      "Distanciamiento emocional",
+      "Contacto sexual no explícito"
+    ],
+    "spicy": 1,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797194986926_coeiq",
+    "title": "The Ice Queen CEO",
+    "authors": [
+      "Emily Hayes"
+    ],
+    "year": 2022,
+    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1670172984i/63924456.jpg",
+    "synopsis": "Los sueños creativos de McKinley están hechos trizas y una entrevista de trabajo como dependienta en la sede central de la mayor cadena de tiendas eróticas para mujeres de EE. UU. es la única esperanza que le queda para salir adelante.\n\nPero primero tiene que superar la entrevista con la famosa y exigente directora ejecutiva, Alev King.\n\nAlev es muy difícil de complacer, pero parece decidida a trabajar codo con codo con McKinley, y esta no puede evitar sentir el ardiente calor del deseo cada vez que está cerca de ella.\n\nLo único que quiere es complacer a Alev, pero ¿se derrumbarán alguna vez los muros que rodean el corazón tan bien protegido de Alev lo suficiente como para permitirle hacerlo?",
+    "pages": 200,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Acción"
+    ],
+    "subgenres": [
+      "Queer"
+    ],
+    "identidades": [
+      "Andrógina",
+      "Lesbiana",
+      "Femme"
+    ],
+    "characters": [
+      "Empresaria",
+      "Escritora",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxmbgvigmg0",
+        "nombre": "Alev King",
+        "profesiones": [
+          "Empresaria",
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Andrógina",
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxmbgvig21g",
+        "nombre": "McKinley Vodden",
+        "profesiones": [],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Andrógina × Femme",
+      "Boss × Employee",
+      "Jefa × Subordinada",
+      "Dominante × Sumisa",
+      "Rich × Poor"
+    ],
+    "tropes": [
+      "Age Gap",
+      "May-December Romance",
+      "Workplace Romance",
+      "Rich / Poor Romance",
+      "Jealousy Trope"
+    ],
+    "edad": [
+      "+40",
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "California",
+        "ciudad": "San Francisco",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Japón",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "durante las actividades de la Cumbre Internacional de Wicked Orchid",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "según la trayectoria profesional que se cuenta en el epílogo",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Ángeles. En el epílogo recuerda que viajaba allí algunos fines de semana y visitaba el club Lix antes de conocer a McKinley",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Austin Community College",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "su campus Berenato",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "franquicias de Wicked Orchid",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Cumbre Internacional",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "club Lix de Los Ángeles",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Escenas sexuales explícitas",
+      "Masturbación individual",
+      "Uso de juguetes sexuales",
+      "Relación sexual entre jefa",
+      "Empleada",
+      "Desigualdad de poder laboral",
+      "Económico",
+      "Diferencia de edad de 20 años",
+      "Relación inicialmente secreta",
+      "Celos",
+      "Ruptura sentimental",
+      "Infidelidad",
+      "Divorcio",
+      "Depresión",
+      "Dificultades emocionales",
+      "Abandono",
+      "Alcohol",
+      "Consumo ocasional de cannabis mencionado",
+      "Embarazo",
+      "Terapia psicológica"
+    ],
+    "spicy": 3,
+    "rapidez_romance": 4,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "CEO",
+    "sagaNum": 4,
     "source": "radar",
     "traduccion": null,
     "editions": [],
