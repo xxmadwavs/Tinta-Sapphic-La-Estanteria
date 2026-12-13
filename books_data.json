@@ -902,7 +902,7 @@
     "isbn": null,
     "wattpad": null,
     "ship": [
-      "NattPitcha"
+      "ChristineMae"
     ],
     "genres": [
       "Fantasía",
@@ -1035,6 +1035,7 @@
     "sagaName": "REVERSE 4 YOU",
     "sagaNum": 1,
     "source": "thais",
+    "traduccion": null,
     "editions": [
       {
         "lang": "ES",
@@ -1056,6 +1057,7 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -154766,7 +154768,7 @@
     "year": 2018,
     "cover": "https://m.media-amazon.com/images/I/81gZvZgVsqL._SL1500_.jpg",
     "synopsis": "Cuando pasas toda tu vida en la cima, solo hay un camino que puedes seguir.\nLa caída de la esquiadora alpina profesional Aspen Archer se produjo de la peor manera posible: un accidente que puso fin a su carrera durante una prueba en la que iba a por la medalla de oro en los Juegos Olímpicos de Vancouver de 2010. Aspen dejó atrás su vida destrozada, se recuperó de sus lesiones y ahora vive en un cómodo anonimato en estaciones de esquí de todo el mundo, dando clases a turistas e ignorando sus problemas.\nCate Tierney sabe quién es Aspen Archer, pero el último lugar en el que esperaba encontrarse con la exolímpica era durante un viaje de esquí a Australia. Herida por una relación pasada y con una hija adolescente a la que proteger, la reticencia inicial de Cate se ve rápidamente superada por su intensa atracción. Pero con las vacaciones de Cate a punto de terminar en unas pocas semanas y la aversión de Aspen a quedarse en un mismo lugar, ¿podrá su encuentro ser algo más que una aventura pasajera?\nCuando Cate descubre los secretos de Aspen, esta se ve obligada a enfrentarse a todo lo que había estado intentando olvidar. Y a todo lo que había olvidado que deseaba. Aspen ya sabe que el camino de principio a fin no siempre sale según lo planeado. Ahora tiene que averiguar cómo volver a encarrilar su vida de una vez por todas.",
-    "pages": 2018,
+    "pages": 283,
     "isbn": "9781594936104",
     "wattpad": null,
     "ship": [],
@@ -154861,6 +154863,8 @@
     "thaiclub": false,
     "thai_categories": [],
     "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "other",
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -155837,6 +155841,9 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "other",
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -156366,6 +156373,9 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "spanish",
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -156398,20 +156408,25 @@
     ],
     "identidades": [],
     "characters": [
-      "Escritora"
+      "Escritora",
+      "Comediante"
     ],
     "protagonistas": [
       {
         "id": "pmwzj234m1kx",
         "nombre": "Carolina",
-        "profesiones": [],
+        "profesiones": [
+          "Escritora"
+        ],
         "identidades": [],
         "edad": null
       },
       {
         "id": "pmwzj234mo9i",
         "nombre": "Amanda",
-        "profesiones": [],
+        "profesiones": [
+          "Comediante"
+        ],
         "identidades": [],
         "edad": null
       }
@@ -156452,6 +156467,9 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "spanish",
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -156567,6 +156585,9 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "spanish",
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -156605,20 +156626,27 @@
     "identidades": [],
     "characters": [
       "Estudiante",
-      "Camarera"
+      "Camarera",
+      "Deportista",
+      "Barista"
     ],
     "protagonistas": [
       {
         "id": "pmwzkh7lsknr",
         "nombre": "Alexa Jones",
-        "profesiones": [],
+        "profesiones": [
+          "Deportista",
+          "Estudiante"
+        ],
         "identidades": [],
         "edad": null
       },
       {
         "id": "pmwzkh7ls3wd",
         "nombre": "Raven Reyes",
-        "profesiones": [],
+        "profesiones": [
+          "Barista"
+        ],
         "identidades": [],
         "edad": null
       }
@@ -156688,6 +156716,9 @@
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "spanish",
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -158656,17 +158687,8 @@
     "subgenres": [
       "Queer",
       "Feminismo",
-      "Familia",
       "Poesía",
-      "Bisexual",
-      "Trans",
-      "Universidad",
-      "Crimen",
-      "Magia",
-      "Mitología",
-      "Sobrenatural",
-      "Small Town",
-      "Navidad"
+      "Bisexual"
     ],
     "identidades": [
       "Femme"
@@ -159228,29 +159250,9 @@
       "Psicológico"
     ],
     "subgenres": [
-      "Coming Out",
       "Autodescubrimiento",
-      "Coming of Age",
       "Queer",
-      "Feminismo",
-      "Familia",
-      "Universidad",
-      "Música",
-      "Crimen",
-      "BDSM",
-      "Bisexual",
-      "Poliamor",
-      "No Binarie",
-      "Trans",
-      "Magia",
-      "Mitología",
-      "Sobrenatural",
-      "Small Town",
-      "Navidad",
-      "Poesía",
-      "Viaje en el Tiempo",
-      "Mafia",
-      "Omegaverse"
+      "Feminismo"
     ],
     "identidades": [
       "Femme"
@@ -159435,25 +159437,8 @@
     ],
     "subgenres": [
       "Autodescubrimiento",
-      "Coming of Age",
       "Queer",
-      "Feminismo",
-      "Familia",
-      "Universidad",
-      "Música",
-      "Crimen",
-      "BDSM",
-      "Poliamor",
-      "No Binarie",
-      "Trans",
-      "Mitología",
-      "Sobrenatural",
-      "Small Town",
-      "Navidad",
-      "Poesía",
-      "Viaje en el Tiempo",
-      "Mafia",
-      "Omegaverse"
+      "Feminismo"
     ],
     "identidades": [
       "Femme"
@@ -161817,18 +161802,10 @@
     "subgenres": [
       "Autodescubrimiento",
       "Coming of Age",
-      "Coming Out",
-      "Familia",
-      "Queer",
       "Bullying",
-      "Bisexual",
-      "Interracial",
-      "Navidad",
-      "Música",
       "Deporte",
-      "Poesía",
-      "Small Town",
-      "Universidad"
+      "Interracial",
+      "Bisexual"
     ],
     "identidades": [
       "Femme",
@@ -161975,15 +161952,7 @@
     ],
     "subgenres": [
       "Queer",
-      "Autodescubrimiento",
-      "Familia",
-      "Bisexual",
-      "Bullying",
-      "Coming Out",
-      "Crimen",
-      "Interracial",
-      "Música",
-      "Navidad"
+      "Autodescubrimiento"
     ],
     "identidades": [
       "Lesbiana"
@@ -165570,6 +165539,1388 @@
     "content_warnings": [],
     "spicy": 5,
     "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797172659008_6mv2p",
+    "title": "Reina por Navidad",
+    "authors": [
+      "Nerea Morte"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71i06qT7d2L._SL1500_.jpg",
+    "synopsis": "Greta Lindholm ha dedicado los últimos años a mantener vivo el Juniper, el pequeño teatro de su abuela en Harlow Falls. Pero cuando la protagonista de la tradicional función navideña sufre un accidente y la junta amenaza con vender el edificio, Greta se queda sin actriz y sin margen para cometer errores.\nSu última esperanza es Hazel Brandt, la electricista que lleva meses trabajando en el teatro, conoce cada rincón del escenario y, para sorpresa de Greta, se sabe de memoria el papel de la reina de la escarcha. Convencerla para que se suba a un escenario no será fácil, pero Hazel acaba aceptando.\nEl problema es que Greta no está dispuesta a repetir los errores del pasado, y enamorarse de Hazel es precisamente el riesgo que juró no volver a correr. Pero algunas promesas son mucho más difíciles de mantener cuando el corazón empieza a tomar sus propias decisiones.\nY Hazel está a punto de convertirse en la reina más difícil de olvidar.",
+    "pages": 151,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Small Town",
+      "Familia",
+      "Autodescubrimiento"
+    ],
+    "identidades": [],
+    "characters": [
+      "Actriz",
+      "Ejecutiva / Directiva",
+      "Electricista"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxly5ap88d1",
+        "nombre": "Greta Lindholm",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxly5ap8ci5",
+        "nombre": "Hazel Brandt",
+        "profesiones": [
+          "Electricista"
+        ],
+        "identidades": [],
+        "edad": 38
+      }
+    ],
+    "dinamicas": [
+      "Jefa × Subordinada",
+      "Boss × Employee",
+      "Femme × Femme",
+      "Grumpy × Sunshine",
+      "Ice Queen × Sunshine",
+      "Dominante × Sumisa",
+      "Top × Bottom",
+      "Switch × Switch"
+    ],
+    "tropes": [
+      "Workplace Romance"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Harlow Falls",
+        "localidad": null,
+        "lugares": [
+          "Millrace",
+          "Barrio o comunidad donde se encuentra el teatro Juniper",
+          "Teatro Juniper: escenario principal de la novela",
+          "Lago Wenning: lugar donde vive Hazel con su padre y donde se encuentra su taller",
+          "Taller de Hazel: espacio de trabajo y escenario de varios encuentros entre las protagonistas",
+          "Casa de la abuela de Greta",
+          "En la calle Alder",
+          "Cafetería Pell's",
+          "Ferretería Hargrove",
+          "Avenida Fenwick",
+          "Teatro Calloway"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Chicago",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Pueblo pequeño",
+      "Cafetería",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 4,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "spanish",
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797172749400_fi193",
+    "title": "Perenne",
+    "authors": [
+      "Ruby Scott"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51USdYJ47yL._SL1500_.jpg",
+    "synopsis": "La arquitecta Zoe McGuire lleva años luchando por demostrar su valía. Cuando Alex Galbraith, una promotora inmobiliaria visionaria, la elige para ayudar a transformar un teatro histórico en un innovador espacio de vida sostenible, Zoe siente que por fin ha llegado la oportunidad que podría cambiar su carrera. Pero su jefe en Londres está decidido a arrebatarle el proyecto, obligándola a elegir entre la seguridad de lo conocido y el futuro que realmente desea.\n\nEntonces Alex la invita a Suecia.\n\nLo que comienza como una visita profesional pronto se convierte en algo mucho más peligroso. Las tormentas de nieve se acercan. Los límites se difuminan. Y esa mujer brillante y reservada con la que Zoe debería mantener una relación estrictamente profesional se vuelve imposible de resistir.\n\nMientras se adentran en la aislada comunidad de montaña que Alex ha construido desde cero, las conversaciones a altas horas de la noche y las miradas furtivas encienden una química innegable. Pero cuando una avalancha repentina las deja atrapadas en un paisaje helado, ambas se ven obligadas a enfrentarse a la verdad sobre quiénes son y hasta dónde están dispuestas a arriesgarse por amor",
+    "pages": 198,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Small Town",
+      "Familia",
+      "Autodescubrimiento"
+    ],
+    "identidades": [],
+    "characters": [
+      "Diseñadora / Arquitecta",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxly7rb3bhi",
+        "nombre": "Alex Galbraith",
+        "profesiones": [
+          "Diseñadora / Arquitecta",
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [],
+        "edad": 47
+      },
+      {
+        "id": "pmxly7rb3u9r",
+        "nombre": "Zoe McGuire",
+        "profesiones": [
+          "Diseñadora / Arquitecta"
+        ],
+        "identidades": [],
+        "edad": 32
+      }
+    ],
+    "dinamicas": [
+      "Jefa × Subordinada",
+      "Boss × Employee"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Workplace Romance",
+      "Forced Proximity",
+      "Only One Bed",
+      "Slow Burn",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "+40",
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Vintergrön",
+          "Comunidad rural ficticia situada en Suecia",
+          "Teatro Paramount",
+          "Edificio que se pretende transformar en viviendas comunitarias",
+          "Arquitectura Proudman",
+          "Nobble",
+          "Depp (PND)",
+          "Empresa donde trabaja Zoe al comienzo",
+          "Vanguard Opus",
+          "Empresa de Alex",
+          "Posada de Maria",
+          "Erik",
+          "En Vintergrön",
+          "Cabaña",
+          "Alojamiento compartido",
+          "Nantucket",
+          "Donde Alex tiene una casa y propone pasar juntas el Año Nuevo",
+          "Canadá",
+          "Donde Alex tiene otro proyecto inmobiliario en marcha",
+          "Finlandia",
+          "Relacionada con el pasado de uno de los habitantes de Vintergrön",
+          "No constituye una visita de las protagonistas"
+        ]
+      },
+      {
+        "pais": "Suecia",
+        "region": null,
+        "ciudad": "Estocolmo",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Futurista",
+    "periodo": "Futuro cercano.",
+    "tipo_mundo": "Ciencia ficción",
+    "entornos": [
+      "Pueblo pequeño",
+      "Empresa"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 2,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "spanish",
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797172827738_viomx",
+    "title": "En Navidad, todo puede pasar",
+    "authors": [
+      "Astrix Borges"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61kO2F0AjsL._SL1500_.jpg",
+    "synopsis": "La doctora Cruz Luján tiene tres problemas: unas vacaciones navideñas que no ha pedido, una hija que parece empeñada en reconciliarla con su pasado y una casa familiar que necesita más reparaciones de las que está dispuesta a pagar.\nEl cuarto problema tiene nombre: Alexandra Arteaga.\nEmpresaria, albañil, descarada y tremendamente atractiva, Alex es la mujer encargada de reformar su casa. También es la última persona con la que Cruz querría pasar sus vacaciones, especialmente después de que su primer encuentro terminara con un incidente y unas cuantas palabras poco amables.\nA veces basta una Navidad, un pequeño pueblo y la mujer equivocada —o quizá la indicada— para cambiarlo absolutamente todo.",
+    "pages": 172,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Familia",
+      "Small Town",
+      "Autodescubrimiento"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Empresaria",
+      "Doctora / Médica",
+      "Mantenimiento"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxlya5jk3du",
+        "nombre": "Cruz Luján",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 44
+      },
+      {
+        "id": "pmxlya5jk11r",
+        "nombre": "Alex",
+        "profesiones": [
+          "Empresaria",
+          "Mantenimiento"
+        ],
+        "identidades": [],
+        "edad": 36
+      },
+      {
+        "id": "pmxlya5jkr8a",
+        "nombre": "Lola",
+        "profesiones": [],
+        "identidades": [],
+        "edad": 26
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Age Gap",
+      "Secret Relationship",
+      "Only One Bed"
+    ],
+    "edad": [
+      "+40",
+      "25–39"
+    ],
+    "pais_cultura": [
+      "España"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "España",
+        "region": "Comunidad de Madrid y Castilla-La Mancha",
+        "ciudad": "La Paca",
+        "localidad": null,
+        "lugares": [
+          "Paca: pueblo de origen de Cruz y lugar donde vive Lola",
+          "Finca familiar de Lola",
+          "Donde Alex realiza reformas",
+          "Centro Holístico Savia",
+          "Negocio de Lola",
+          "Reformas Arteaga",
+          "Empresa de construcción",
+          "Mantenimiento de Alex",
+          "Hospital Santa María de Madrid",
+          "Donde trabaja Cruz al comienzo",
+          "Hospital Universitario de Ciudad Real",
+          "Donde trabaja Cruz en el epílogo",
+          "Casa de Alex",
+          "Donde se desarrollan varios encuentros entre las protagonistas",
+          "Casa de Cruz en La Paca",
+          "Casa de la familia de Alex en Bilbao",
+          "Finca de los padres de Cruz",
+          "Vinculada a sus recuerdos de infancia",
+          "Centro de trabajo de Sonia y la quesería",
+          "Donde se desarrolla parte de la trama secundaria"
+        ]
+      },
+      {
+        "pais": "España",
+        "region": null,
+        "ciudad": "Madrid. Cruz vive allí al principio y regresa durante la historia",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "España",
+        "region": null,
+        "ciudad": "Bilbao. Alex viaja allí para visitar a su familia",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Hospital",
+      "Empresa",
+      "Pueblo pequeño",
+      "Campo",
+      "Universidad",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "spanish",
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797172939616_4phsx",
+    "title": "The Ex-Mas Effect",
+    "authors": [
+      "Lily X"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71BQRz8n08L._SL1500_.jpg",
+    "synopsis": "Juno Gold sabe lidiar con la competencia. ¡Lo que no puede soportar es que su ex abra una tienda de antigüedades justo enfrente de la suya cuatro semanas antes de Navidad!\n\nCualquiera pensaría que tener una joyería de antigüedades en una localidad turística nevada sería el argumento de una película de Hallmark para televisión. Lo sería… si no fuera por la reaparición de Maisie Armitage, el antiguo amor de Juno Gold convertido ahora en su némesis.\n\nJuno juró que nunca volvería a acercarse a Army, pero ahora son adultos. Había aprendido a controlar sus emociones… más o menos.\n\nAhora, la acogedora rutina de Juno se ve sumida en el caos por encuentros incómodos, sentimientos ridículos y la aterradora posibilidad de que el amor que una vez compartieron no haya desaparecido como ella creía…\n\n¿Cómo demonios puede Juno evitar darle a Army una segunda oportunidad?",
+    "pages": 113,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Small Town",
+      "Familia",
+      "Segunda Oportunidad"
+    ],
+    "identidades": [
+      "Butch"
+    ],
+    "characters": [
+      "Empresaria",
+      "Joyera especializada en joyería antigua",
+      "De época",
+      "Comerciante de antigüedades"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxlyb7e8v0k",
+        "nombre": "Juno Gold",
+        "profesiones": [
+          "Joyera especializada en joyería antigua"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxlyb7e8edo",
+        "nombre": "Army",
+        "profesiones": [
+          "Comerciante de antigüedades",
+          "Empresaria"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": 18
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Second Chance Romance",
+      "Childhood Friends",
+      "Forced Proximity"
+    ],
+    "edad": [
+      "25–39",
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Winterbrook",
+        "localidad": null,
+        "lugares": [
+          "Market Street: calle comercial donde se encuentran las tiendas de las protagonistas",
+          "Church Street: calle donde se celebra el mercado navideño",
+          "The Gilded Knot: joyería antigua de Juno",
+          "Armitage Antiques: tienda de antigüedades de Army",
+          "Situada enfrente de The Gilded Knot",
+          "Antigua tienda familiar de Army: establecimiento que reabre tras regresar a Winterbrook",
+          "Cabaña de Juno: vivienda situada en el pueblo",
+          "Casa de Dottie: vivienda de una vecina anciana que conoce a las protagonistas desde pequeñas",
+          "Pub local: establecimiento frecuentado",
+          "Panadería de Brenna",
+          "Ayuntamiento y Tribunal Municipal: organismo local de mediación entre comerciantes y vecinos",
+          "Plaza del pueblo: espacio donde se celebra el mercado navideño",
+          "Pista de hielo: lugar donde Army pide a Juno que vuelva a ser su novia (cap",
+          "15)",
+          "Casa de los Gold: vivienda donde se celebra la reunión familiar de Navidad (cap",
+          "16)",
+          "Tienda antigua del padre de Army: lugar cargado de recuerdos familiares y que Army recupera después de su muerte",
+          "Tienda de la abuela de Juno: establecimiento heredado"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Pueblo pequeño",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Hers for the Holidays",
+    "sagaNum": 1,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "other",
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797173113849_amc8n",
+    "title": "The Fox Around the Corner",
+    "authors": [
+      "Kat Blackthorne"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81NLW2gdQ3L._SL1500_.jpg",
+    "synopsis": "Dos desconocidas, sin nombres, y una lucha por mantener vivo el espíritu navideño.\n\nSituada en el corazón de Winterbrook, la librería navideña de Zuzu Pennyworth es una de las tiendas más rentables de la ciudad y lleva décadas recibiendo la visita de los amantes de la Navidad. Consciente de la necesidad de ampliar el negocio, Zuzu presenta una oferta por un local más grande, a pesar de la falta de espíritu navideño que ha estado sintiendo. Cuando la Navidad es tu vida, ¿qué queda ya para despertar la magia?\n\nCuando recibe un mensaje de texto de un número equivocado una fría noche de diciembre, empieza a sentir una chispa de esa magia navideña que creía perdida.\n\nLo que Zuzu no sabe es que Fox Gladstone, su rival en el negocio de las librerías de dos pueblos más allá, no solo es la desconocida al otro lado del teléfono, sino también la mujer que ha presentado la oferta competidora.\n\nEmocionada por embarcarse en este nuevo capítulo navideño, Zuzu se da cuenta de que se está enamorando de la mujer misteriosa, sin saber que se está adentrando de lleno en un giro argumental que nunca verá venir.\n\nCuando se revele la verdad y la mujer al otro lado de sus mensajes resulte ser su mayor rival en los negocios, ¿prevalecerá la magia navideña o acabarán ambas solas y con el corazón roto esta Navidad?",
+    "pages": 118,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Small Town",
+      "Familia",
+      "Autodescubrimiento"
+    ],
+    "identidades": [
+      "Femme",
+      "Butch"
+    ],
+    "characters": [
+      "Librera",
+      "Empresaria",
+      "Comerciante de libros",
+      "Cómics"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxlyf6b64ly",
+        "nombre": "Zuzu Pennyworth",
+        "profesiones": [
+          "Librera",
+          "Empresaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxlyf6b6tk9",
+        "nombre": "Fox Gladstone",
+        "profesiones": [
+          "Empresaria",
+          "Comerciante de libros",
+          "Cómics"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Grumpy × Sunshine"
+    ],
+    "tropes": [
+      "Rivals to Lovers",
+      "Forced Proximity"
+    ],
+    "edad": [
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Librería",
+      "Pueblo pequeño"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 4,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Hers for the Holidays",
+    "sagaNum": 2,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "other",
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797173211492_d13np",
+    "title": "A Second Shot at Christmas",
+    "authors": [
+      "J.J. Arias"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81HNKTk00-L._SL1500_.jpg",
+    "synopsis": "Lo más aterrador del amor no es perderlo… sino volver a dejarlo entrar.\n\nEmilia Ayala, propietaria de un pub por casualidad, tiene 99 problemas. Hay una caldera antigua y malévola, unos clientes habituales entrometidos a los que quiere como a su familia, y todas esas tradiciones invernales extravagantes que convierten a Winterbrook en un destino turístico muy popular durante las fiestas.\n\nSu exnovia no es uno de sus problemas. O al menos no lo era… hasta que entró en el pub de Emilia.\n\nEmilia no ha visto a Meghan Knox desde la graduación. Pero Meghan no ha llegado a Winterbrook por casualidad. Está allí, con el corazón bien abierto, y esperando que no haya pasado demasiado tiempo. La única pregunta es: ¿se arriesgará Emilia de nuevo con su corazón maltrecho?\n\n«Una segunda oportunidad en Navidad» es una comedia romántica lésbica, acogedora y apasionante, sobre las segundas oportunidades y el valor que hace falta para dejar de proteger el corazón y, por fin, dejar que se acelere.",
+    "pages": 107,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica"
+    ],
+    "subgenres": [
+      "Universidad",
+      "Navidad",
+      "Small Town",
+      "Familia",
+      "Autodescubrimiento",
+      "Segunda Oportunidad"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Empresaria",
+      "Propietaria",
+      "Administradora de un pub",
+      "Diseñadora / Arquitecta"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxlyhs8ohk9",
+        "nombre": "Emilia Ayala",
+        "profesiones": [
+          "Propietaria",
+          "Administradora de un pub"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 32
+      },
+      {
+        "id": "pmxlyhs8od7q",
+        "nombre": "Meghan Knox",
+        "profesiones": [
+          "Diseñadora / Arquitecta",
+          "Empresaria"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 32
+      }
+    ],
+    "dinamicas": [
+      "Grumpy × Sunshine",
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Second Chance Romance"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Cocoa Beach",
+          "Florida",
+          "Emilia y Meghan pasaron allí un verano durante su etapa universitaria con otros estudiantes de Smith (cap",
+          "5)",
+          "Winter Swan: pub heredado por Emilia de su tía abuela Felicidad. Es el escenario principal de la novela",
+          "Apartamento de Emilia: vivienda situada encima del pub",
+          "Con acceso desde una escalera interior",
+          "Sótano del Winter Swan: espacio donde se encuentra la antigua caldera",
+          "Parte de las instalaciones del pub",
+          "Cocina del Winter Swan: zona de trabajo de Emilia",
+          "Josie",
+          "Larry",
+          "Market Street: calle comercial de Winterbrook",
+          "Con vistas desde el apartamento de Emilia",
+          "Pasta La Vista: restaurante italiano situado frente al pub",
+          "Al otro lado del mercado navideño",
+          "Cafetería de Winterbrook: lugar donde Emilia",
+          "Meghan desayunan durante su primera cita",
+          "Hotel o complejo turístico de Meghan: alojamiento del grupo de la despedida de soltera",
+          "Suite de Meghan: incluye salón",
+          "Dormitorio",
+          "Baño",
+          "Patio privado con jacuzzi",
+          "Vistas a la montaña",
+          "Patio del Winter Swan: lugar donde se produce el incendio del árbol navideño al comienzo de la novela",
+          "Zona de billar",
+          "Dardos del Winter Swan: espacio donde las protagonistas juegan",
+          "Se acercan físicamente",
+          "Winterbrook Park: parque relacionado con las actividades",
+          "Tradiciones del pueblo",
+          "Mercado navideño: espacio de celebración",
+          "Actividad comercial durante las fiestas",
+          "Cafeterías",
+          "Calles empedradas",
+          "Plaza central: espacios habituales de Winterbrook",
+          "Lago Walker: lago relacionado con los recuerdos de la familia de Meghan. No se confirma una visita durante la trama actual",
+          "Ozarks: región donde los padres de Meghan se han trasladado a vivir. No se visita durante la novela",
+          "Smith College: universidad donde estudiaron las protagonistas. Forma parte de sus recuerdos",
+          "No de la acción presente",
+          "Seattle: ciudad donde Meghan trabajó después de graduarse. No se visita durante la trama actual",
+          "Miami: ciudad donde Emilia nació",
+          "Se crio",
+          "Vivió tras graduarse. No se visita durante la trama actual"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Pueblo pequeño",
+      "Universidad",
+      "Cafetería",
+      "Restaurante"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": 4,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Hers for the Holidays",
+    "sagaNum": 3,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "other",
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797173943272_9becu",
+    "title": "Catching Strays",
+    "authors": [
+      "Chaos Davie"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/710QWFmmCJL._SL1500_.jpg",
+    "synopsis": "El amor tiene un momento de aparición terrible… y unos límites aún peores.\n\nSawyer siempre se ha considerado una persona solitaria, con una vida que gira en torno a su clínica y con su gato Salem como única compañía.\n\nCuando Carmen, una cuidadora de casas itinerante que está de paso durante la temporada alta de invierno, llega a la clínica de Sawyer con un gato callejero herido, eso no es más que el comienzo del vuelco que sufrirá el mundo cuidadosamente ordenado de Sawyer.\n\nCarmen es todo lo que Sawyer evita: alegre, extrovertida y demasiado cómoda alterando la vida tranquila que Sawyer se ha construido. Y, sin embargo… parece que no puede mantenerse alejada.\n\nSawyer sabe que no debe encariñarse, y Carmen nunca tuvo la intención de quedarse. Pero el invierno tiene una forma de aislar el mundo, y cuanto más tiempo se queda Carmen, más difícil resulta mantenerse alejada.",
+    "pages": 134,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "Small Town",
+      "Autodescubrimiento",
+      "Familia",
+      "BDSM",
+      "Navidad"
+    ],
+    "identidades": [
+      "Lesbiana",
+      "Femme"
+    ],
+    "characters": [
+      "Veterinaria",
+      "Camarera",
+      "Cuidadora de casas o house-sitter"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxlyxq3rsnx",
+        "nombre": "Sawyer",
+        "profesiones": [
+          "Veterinaria"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": 36
+      },
+      {
+        "id": "pmxlyxq3sg35",
+        "nombre": "Carmen Reyes",
+        "profesiones": [
+          "Cuidadora de casas o house-sitter"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Grumpy × Sunshine",
+      "Dominante × Sumisa"
+    ],
+    "tropes": [
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Reino Unido"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Clínica veterinaria de Sawyer: centro de trabajo",
+          "Escenario principal del encuentro inicial entre las protagonistas",
+          "Vivienda de Sawyer: pequeña casa de piedra conectada directamente con la clínica",
+          "The Stag: pub donde Carmen trabaja",
+          "Donde se celebra el karaoke",
+          "Casa de los Aldridge: vivienda que Carmen está cuidando durante su estancia en Winterbrook",
+          "Birch Lane: calle donde se encuentra la casa de los Aldridge",
+          "Blackwood: bosque",
+          "Sendero donde Carmen encuentra a Murphy",
+          "Donde posteriormente se pierde durante una tormenta",
+          "Bramblehurst: pueblo cercano a Winterbrook",
+          "Donde se encuentra una perrera",
+          "Desde donde responde el servicio policial local",
+          "Lago de Winterbrook: se congela durante el invierno",
+          "Es un lugar habitual para pasear",
+          "Patinar",
+          "Puesto de vino caliente de la señora Plum: establecimiento ambulante junto al lago",
+          "Cafetería del centro de Winterbrook: lugar donde Sawyer",
+          "Carmen desayunan juntas",
+          "Cocina",
+          "Salón de la vivienda de Sawyer: espacios donde comparten cenas",
+          "Conversaciones",
+          "Momentos de convivencia",
+          "Dormitorio de Sawyer: escenario de varios momentos de intimidad entre las protagonistas",
+          "Sala de recuperación de la clínica: espacio donde Sawyer atiende a Murphy",
+          "Bosque de Blackwood: lugar donde Sawyer encuentra a Carmen después de que esta se pierda durante la tormenta",
+          "Camping junto al mar: escenario del capítulo 15",
+          "Durante el viaje de las protagonistas seis meses después",
+          "Autocaravana Volkswagen: vehículo que comparten durante el viaje del epílogo",
+          "Playa",
+          "Dunas: entorno costero del camping del capítulo 15"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Pueblo pequeño",
+      "Cafetería"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Sexo explícito",
+      "Sexo oral",
+      "Tocamientos",
+      "Masturbación explícita",
+      "Ataduras suaves con sujeciones de seda",
+      "Dinámicas D/s",
+      "Fetiche de elogios",
+      "Control del orgasmo",
+      "Mensajes de texto sexuales",
+      "Sangre",
+      "Infección de una herida",
+      "Lenguaje fuerte"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 4,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Hers for the Holidays",
+    "sagaNum": 4,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "other",
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797175049249_p9uqq",
+    "title": "How the Critic Stole Christmas",
+    "authors": [
+      "Bryce Oakley"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81zMXJtqtKL._SL1500_.jpg",
+    "synopsis": "Andie Pine tiene un invierno para demostrar que puede dirigir «The Grand Alpine» mientras sus padres prueban a jubilarse durante un año. Un invierno para demostrar que el legado familiar del complejo turístico no se desmoronará en sus manos.\n\nExcepto que sí se está desmoronando. Literalmente.\n\nEl histórico trineo del vestíbulo se derrumba, la gigantesca estrella de Navidad del complejo no se enciende y de la guirnalda decorativa que cuelga sobre la recepción están saliendo a la luz cientos de mantis religiosas.\n\nEntonces llega Morgan Sharpe: crítica de viajes y destructora profesional de sueños. Observa cada desastre con mirada aguda y evaluadora, bolígrafo en mano, y Andie sabe en qué tipo de artículo podría convertirse todo esto.\n\nAsí que Andie traza un nuevo plan: le demostrará a Sharpe que la magia de Winterbrook es real, que el Grand Alpine es especial y que todo lo que se está desmoronando no es más que el caos festivo. Salvará la posada, impresionará a Morgan y, por supuesto, no se enamorará de la guapísima crítica con el poder de arruinarlo todo.",
+    "pages": 112,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Small Town",
+      "Familia",
+      "Autodescubrimiento"
+    ],
+    "identidades": [
+      "Lesbiana",
+      "Femme"
+    ],
+    "characters": [
+      "Reportera / Periodista",
+      "Escritora",
+      "Crítica de viajes",
+      "Establecimientos turísticos",
+      "Ejecutiva / Directiva",
+      "Hotel histórico"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxlz0lxo5zi",
+        "nombre": "Morgan Sharpe",
+        "profesiones": [
+          "Crítica de viajes",
+          "Escritora",
+          "Establecimientos turísticos"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxlz0lxooky",
+        "nombre": "Andie",
+        "profesiones": [
+          "Ejecutiva / Directiva",
+          "Hotel histórico"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 31
+      }
+    ],
+    "dinamicas": [
+      "Top × Bottom",
+      "Dominante × Sumisa",
+      "Switch × Switch",
+      "Grumpy × Sunshine"
+    ],
+    "tropes": [
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Pueblo pequeño",
+      "Restaurante",
+      "Librería"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 4,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Hers for the Holidays",
+    "sagaNum": 5,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "radar_llega": "2026-12-23",
+    "radar_destino": "other",
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797175146450_qnphg",
+    "title": "A Merrily Haunted Christmas",
+    "authors": [
+      "Isabel Sterling"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71D5u2APhjL._SL1500_.jpg",
+    "synopsis": "Puede que Sophie Langdon no sea una bruja, pero todas las personas con las que se cruza reconocen su asombrosa capacidad para anticiparse a sus necesidades. Llámalo intuición lésbica, saber escuchar o «experta en complacer a los demás», pero los resultados hablan por sí solos.\n\nAsí que cuando Madison Quinn, la mejor amiga de la infancia de Sophie, aparece sin avisar tras una crisis de identidad que le ha destrozado la vida, Sophie sabe exactamente qué hacer. Se lleva a Madison consigo a Midnight Manor, la pensión «éticamente» encantada donde va a pasar las vacaciones de Navidad. Sophie está segura de que el viaje animará a su amiga… y de que el enamoramiento que lleva una década sintiendo por ella no causará ningún problema.\n\nMidnight Manor es un lugar muy acogedor y el personal es encantador, pero cuando uno de los fantasmas se da cuenta de los sentimientos que Sophie ha albergado durante tanto tiempo hacia Madison, se desata el caos.\n\nSi los fantasmas entrometidos se salen con la suya, el secreto de Sophie no sobrevivirá a las vacaciones.",
+    "pages": 110,
+    "isbn": "9781969189012",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Fantasía",
+      "Paranormal"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Small Town",
+      "Magia",
+      "Sobrenatural",
+      "Autodescubrimiento",
+      "Familia",
+      "Queer"
+    ],
+    "identidades": [
+      "Lesbiana",
+      "Bisexual",
+      "Femme",
+      "Masc",
+      "Andrógina"
+    ],
+    "characters": [
+      "Asistente / Secretaria"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxlzmv3mhih",
+        "nombre": "Sophie Langdon",
+        "profesiones": [
+          "Asistente / Secretaria"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 25
+      },
+      {
+        "id": "pmxlzmv3mw75",
+        "nombre": "Madison Quinn",
+        "profesiones": [],
+        "identidades": [
+          "Bisexual",
+          "Masc",
+          "Andrógina"
+        ],
+        "edad": 25
+      }
+    ],
+    "dinamicas": [
+      "Dominante × Sumisa"
+    ],
+    "tropes": [
+      "Friends to Lovers",
+      "Childhood Friends",
+      "Only One Bed",
+      "Roommates"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Apartamento de Sophie: vivienda de una habitación en Oak Spires",
+          "Donde Madison se instala después de abandonar Derecho",
+          "Bar de Oak Spires: lugar donde Sophie conoce a una mujer al principio de la novela",
+          "Antes de que Madison aparezca en su puerta",
+          "Midnight Manor: B&B encantado donde Sophie",
+          "Madison pasan tres noches durante las vacaciones de Navidad",
+          "Habitación 4 de Midnight Manor: habitación asignada a Sophie",
+          "Madison para su estancia",
+          "Vestíbulo de Midnight Manor: espacio de recepción",
+          "Decoración navideña",
+          "Tablero donde los fantasmas dejan mensajes",
+          "Sala de estar: espacio donde las protagonistas conversan",
+          "Ven películas",
+          "Se producen momentos románticos",
+          "Biblioteca: lugar donde se organizan juegos",
+          "Actividades para los huéspedes",
+          "Comedor: espacio de comidas",
+          "Conversaciones con los fantasmas",
+          "Sala del segundo piso: lugar donde Pippa habla con Sophie sobre el hechizo que esta solicita",
+          "Habitación compartida: espacio donde Sophie",
+          "Madison duermen durante su estancia en el B&B",
+          "Porche de la vivienda de Sophie: lugar donde Madison aparece llorando al inicio de la novela",
+          "Casa de la infancia de Sophie: vivienda situada frente a la casa de la familia de Madison",
+          "Patio trasero de la casa de Madison: lugar donde ambas comienzan su amistad a los siete años",
+          "Universidad Oak Spires: institución donde Sophie trabaja",
+          "Donde ambas estudiaron",
+          "Facultad de Derecho de Madison: centro situado a varias horas de Oak Spires",
+          "Guardería local: lugar de trabajo de Madison en el epílogo. No se proporciona su nombre"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Fantasía",
+    "entornos": [
+      "Universidad",
+      "Pueblo pequeño"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 4,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Midnight Manor (Mansión de Medianoche).",
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797175239802_6t1fi",
+    "title": "Deck the Palms",
+    "authors": [
+      "Kat Jackson"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/811bBaklFuL._SL1500_.jpg",
+    "synopsis": "Por primera vez en su vida, Allison Bradley siente que tiene las riendas en la mano. Mudarse a Clearwater Beach para rehabilitar el negocio abandonado de su difunto abuelo es justo el nuevo comienzo que necesita. Por fin va por el buen camino y, para mantenerse en él, ha renunciado por completo a las relaciones sentimentales… o al menos eso intenta.\n\nEntra en escena Drew Kingsley: empresaria local, purista obstinada del diseño y una mujer que ha cerrado su corazón al amor para siempre. Drew no quiere saber nada de Allison ni de su proyecto de renovación. Pero bajo la atenta mirada y las intromisiones de unas cuantas señoras de cierta edad, imparables y empeñadas en hacer de casamenteras, la pareja se ve obligada a convivir en un espacio reducido.\n\nNinguna de las dos busca el amor. De hecho, apenas se soportan. Pero, a medida que derriban las viejas paredes del edificio, puede que se den cuenta de que los muros que han levantado alrededor de sus corazones también están a punto de derrumbarse.",
+    "pages": 329,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Small Town",
+      "Autodescubrimiento",
+      "Familia"
+    ],
+    "identidades": [
+      "Butch",
+      "Femme",
+      "Su presentación masculina"
+    ],
+    "characters": [
+      "Empresaria",
+      "Camarera",
+      "Bartender",
+      "Contratista de reformas",
+      "Renovaciones",
+      "Propietaria"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxlzoyit1jc",
+        "nombre": "Drew Kingsley",
+        "profesiones": [
+          "Empresaria",
+          "Contratista de reformas",
+          "Renovaciones"
+        ],
+        "identidades": [
+          "Butch",
+          "Su presentación masculina"
+        ],
+        "edad": 44
+      },
+      {
+        "id": "pmxlzoyitfs5",
+        "nombre": "Allison",
+        "profesiones": [
+          "Empresaria",
+          "Propietaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 41
+      }
+    ],
+    "dinamicas": [
+      "Butch × Femme",
+      "Grumpy × Sunshine",
+      "Fría × Cálida",
+      "Introvertida × Extrovertida",
+      "Switch × Switch",
+      "Dominante × Sumisa"
+    ],
+    "tropes": [
+      "Slow Burn"
+    ],
+    "edad": [
+      "+40"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Florida",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Sunset Dunes",
+          "Comunidad residencial para personas mayores donde vive June y donde Allison comienza a colaborar",
+          "Fizz",
+          "Bar de cócteles sin alcohol que Allison crea en la propiedad heredada",
+          "Southern Magnolia",
+          "Sede de la empresa de Drew",
+          "Kingsley Properties",
+          "Sede de la empresa familiar de Drew",
+          "The Hideout",
+          "Establecimiento donde Drew suele comer y donde trabaja Nan",
+          "Casa de Carol",
+          "Que incluye una pequeña vivienda alquilada a Allison",
+          "Propiedad heredada",
+          "Situada cerca de la playa y destinada a convertirse en Fizz",
+          "Harbor Bluffs",
+          "Zona de una obra en la que trabaja Drew",
+          "Bayside Drive",
+          "Calle",
+          "Avenida Eldorado",
+          "Donde Drew visita un edificio",
+          "Canal Mandalay",
+          "Junto a la zona de la vivienda y la terraza de Drew",
+          "Playa y costa del golfo de México",
+          "Escenario de distintos encuentros entre las protagonistas"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Pueblo pequeño",
+      "Empresa"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 2,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
