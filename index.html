@@ -3754,6 +3754,12 @@ async function loadBooks(){
       if(!b.authors) b.authors=b.author?[b.author]:[];
       return b;
     });
+    // «En el radar» con fecha de llegada (radar_llega) ya cumplida: pasa a su categoría de destino (radar_destino)
+    // y se pone al final (= el primero en «Recién añadidos»), en orden de fecha. Igual que el index nuevo.
+    const _llegados=allBooks.filter(b=>b.source==='radar'&&b.radar_llega&&b.radar_llega<=hoyISO&&b.radar_destino&&b.radar_destino!=='radar'&&SECTION_META[b.radar_destino])
+      .sort((a,b)=>a.radar_llega.localeCompare(b.radar_llega));
+    // _nuevoKey: «Recién añadidos» aquí ordena por id (= momento de alta); el libro cuenta como añadido el día que llega
+    if(_llegados.length){ const _set=new Set(_llegados); _llegados.forEach(b=>{ b.source=b.radar_destino; b._nuevoKey='b_'+String(new Date(b.radar_llega+'T00:00:00').getTime()).padStart(13,'0')+'_'; }); allBooks=allBooks.filter(b=>!_set.has(b)).concat(_llegados); }
   }catch(e){
     allBooks=[];
     document.getElementById('booksContainer').innerHTML=`<div class="empty-state"><div class="empty-big">Sin libros</div><p>No se encontró el archivo books_data.json.</p></div>`;
@@ -4196,7 +4202,7 @@ function applyFilters(resetPage=true){
   if(filters.valoracion==='no_valorado') books=books.filter(b=>!myRatings[b.id]);
   if(filters.leido==='no_leido') books=books.filter(b=>myReadingStatus[b.id]!=='read');
   const sort=document.getElementById('sortSel').value;
-  if(sort==='nuevo') books.sort((a,b)=>b.id.localeCompare(a.id));
+  if(sort==='nuevo') books.sort((a,b)=>(b._nuevoKey||b.id).localeCompare(a._nuevoKey||a.id));
   else if(sort==='top'){
     books.sort((a,b)=>{
       const ra=ratingsMap[a.id], rb=ratingsMap[b.id];
