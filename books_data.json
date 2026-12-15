@@ -110468,37 +110468,111 @@
   },
   {
     "id": "b_1781856621930_lrwq4",
-    "title": "Exposed Hearts",
+    "title": "Desnudando Corazones",
     "authors": [
       "Ruby Scott"
     ],
     "year": 2026,
-    "cover": "https://s3.amazonaws.com/romance.io/books/large/69e73b6e5ec6af6eaa6fbb64.jpg",
-    "synopsis": "Frankie Martinez asegura estar bien tras su ruptura, pero su calma se rompe cuando Bridge Cahill aparece en su entrenamiento de rescate escalando un acantilado sin equipo. Bridge es impulsiva, guarda secretos y entrena para una escalada en solitario de alto riesgo en Colorado. Tras un encuentro explosivo que termina en pasión esa misma noche, lo que parecía una atracción temporal se profundiza.\n\nFrankie, experta en tratar con animales salvajes, olvida su cautela ante la magnética Bridge. Entre rescates de montaña y entrenamientos al límite, la tensión crece hasta volverse incontrolable. Ambas deberán decidir si arriesgan sus corazones en una relación que desafía lo convencional. Un romance sáfico de intensidad emocional, riesgo y superación en naturaleza salvaje.",
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81nuLMUntML._SL1500_.jpg",
+    "synopsis": "Frankie Martinez lleva tres meses soltera y está perfectamente bien.\n\nEso dice ella.\n\nBridge Cahill aparece en el entrenamiento de búsqueda y rescate de Frankie encaramándose al borde de un precipicio de veinticinco metros. Sin cuerda. Sin arnés. Lo primero que hace es corregir a Frankie: el perro callejero es, en realidad, una perra.\n\nLo segundo es marcharse sin mirar atrás.\n\nAl caer la tarde, ambas están en el bar de Rosie.\nA medianoche, en un lugar considerablemente mejor.\n\nPorque algunas chispas no esperan.\n\nBridge está en Elk Ridge para pasar la temporada, entrenándose para una escalada en solitario integral que haría que la mayoría se replanteara sus decisiones vitales. Viaja ligera de equipaje, guarda celosamente sus secretos e interpreta a las personas como interpreta la roca, con una paciencia que parece una advertencia.\n\nFrankie enseña a los demás a acercarse a los animales salvajes despacio, con cuidado, sin asustarlos.\n\nDebería haber seguido su propio consejo.\n\nLo que comienza como una atracción irresistible pronto se convierte en algo mucho más difícil de ignorar. Entre rescates de montaña, entrenamientos de alto riesgo y momentos que difuminan la línea entre el control y la entrega, ambas mujeres se ven obligadas a enfrentarse a lo que desean y a lo que están dispuestas a arriesgar.\n\nPorque algunas conexiones no están destinadas a ser temporales.",
     "pages": 324,
     "isbn": "9798257583001",
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
-      "Romance"
+      "Romance",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
+    "subgenres": [
+      "Deporte",
+      "Familia"
+    ],
+    "identidades": [
+      "Lesbiana"
+    ],
+    "characters": [
+      "Educadora especializada en fauna salvaje",
+      "Escaladora profesional",
+      "Guía de escalada"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxoqe4glgc0",
+        "nombre": "Frankie Martinez",
+        "profesiones": [
+          "Educadora especializada en fauna salvaje"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxoqe4glubw",
+        "nombre": "Bridge Cahill",
+        "profesiones": [
+          "Escaladora profesional",
+          "Guía de escalada"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": 27
+      }
+    ],
     "dinamicas": [],
     "tropes": [
-      "Slow Burn"
+      "Slow Burn",
+      "Strangers to Lovers",
+      "One Night Stand → More",
+      "Hurt/Comfort",
+      "Sex Toys / Juguetes Sexuales"
     ],
-    "edad": [],
-    "pais_cultura": [],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Colorado",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Rosie's",
+          "Centro de conservación de fauna salvaje de Elk Ridge",
+          "Cabaña de Frankie",
+          "Apartamento de Bridge en Boulder",
+          "Eldorado Canyon",
+          "Redgarden Wall",
+          "South Boulder Creek",
+          "Indian Creek",
+          "Flatirons",
+          "Longs Peak"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [],
+    "idioma_original": "Español",
+    "pais_origen": [
+      "Reino Unido"
+    ],
     "ambientacion": [],
     "content_warnings": [],
-    "spicy": null,
+    "spicy": 5,
+    "rapidez_romance": 4,
     "formato": "Saga",
     "adaptacion": null,
-    "sagaName": "The Healing Hearts",
+    "sagaName": "Sanando Corazones nº",
     "sagaNum": 4,
-    "source": "other",
+    "source": "spanish",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -110509,13 +110583,13 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Reino Unido"
-    ],
     "spine_color": "#8e4f32"
   },
   {
@@ -162536,6 +162610,792 @@
     "content_warnings": [],
     "spicy": 4,
     "rapidez_romance": null,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797340694807_wer37",
+    "title": "Irlanda: Las hijas de la Magdalena",
+    "authors": [
+      "Felisa Lebrero"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81hrn-x22ML._SL1500_.jpg",
+    "synopsis": "Una novela sobre herencia, deseo y los secretos de las lavanderías irlandesas.\n\nElena McKenna, médico forense en Escocia, está acostumbrada a que los muertos no mientan. Cuando le asignan el cadáver de una mujer irlandesa muy influyente, el informe rutinario se tuerce: hay una herencia en disputa, documentos que no encajan y un nombre que aparece donde no debería.\n\nAlex Sinclair, abogada inglesa especializada en sucesiones complejas, llega para apagar el incendio mediático y legal. En lugar de eso, se ve arrastrada junto a Elena a los restos de una historia que Irlanda lleva décadas intentando enterrar: los hogares de madres y las lavanderías de la Magdalena, donde miles de mujeres y sus hijos desaparecieron entre muros, expedientes y silencios.\n\nMientras se hunden entre pruebas de ADN, testamentos y expedientes cerrados con llave, el caso se les mete debajo de la piel. La atracción entre ellas crece junto con una pregunta incómoda: ¿hasta dónde vale la pena arriesgarlo todo por decir la verdad cuando un país entero lleva décadas perfeccionando el arte de olvidar y ha decidido que el pasado \"estorba\"?\n\nLas hijas de la Magdalena ejemplifican hasta qué punto los cuerpos, los archivos y los afectos se convierten en campo de batalla cuando la memoria deja de ser un asunto del pasado y empieza a tocar a quienes aún están vivos.\n\nPrimer libro de la saga Huesos y Memoria. Romance sáfico con escenas explícitas, para mayores de 18 años.",
+    "pages": 171,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Misterio"
+    ],
+    "subgenres": [
+      "Familia",
+      "Feminismo"
+    ],
+    "identidades": [],
+    "characters": [
+      "Doctora / Médica",
+      "Abogada",
+      "Herencias"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxoq811hddx",
+        "nombre": "Elena McKenna",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxoq811hs8n",
+        "nombre": "Alexandra Sinclair",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxoq811ho7z",
+        "nombre": "Alex Sinclair",
+        "profesiones": [
+          "Abogada",
+          "Herencias"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Strangers to Lovers",
+      "Forced Proximity",
+      "Workplace Romance"
+    ],
+    "edad": [
+      "+40"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [
+      {
+        "pais": "Irlanda",
+        "region": "Escocia",
+        "ciudad": "Edimburgo",
+        "localidad": null,
+        "lugares": [
+          "Morgue de Edimburgo",
+          "Despacho jurídico de Londres",
+          "Propiedad de la señora O'Callaghan en los Highlands escoceses",
+          "Hotel en Galway",
+          "Centro de archivos históricos de St",
+          "Brigid's",
+          "Despachos jurídicos de Dublín"
+        ]
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Londres",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": null,
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 4,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Huesos y Memoria",
+    "sagaNum": 1,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797340735225_3axmn",
+    "title": "Viento en contra",
+    "authors": [
+      "Kate Ashford"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/616nAcPuJQL._SL1500_.jpg",
+    "synopsis": "Harper Quinn tiene dos una deuda de treinta y ocho mil dólares que amenaza con arrebatarle el negocio familiar y una mujer a la que no soporta.\nSloane Whitfield fue su rival durante años, hasta que una maniobra temeraria en plena competición le costó a Harper mucho más que una victoria. Un vídeo viral, una reputación destrozada y dos años de resentimiento después, lo último que necesita es volver a encontrársela.\nPero cuando una marca de ropa deportiva les ofrece quince mil dólares a cada una por compartir cesta durante los nueve días de la famosa Balloon Fiesta de Albuquerque, ambas descubren que hay cosas peores que volar juntas.\nA veces, para encontrar el rumbo, hay que aprender a volar con viento en contra.",
+    "pages": 95,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Familia"
+    ],
+    "identidades": [],
+    "characters": [
+      "Piloto",
+      "Empresaria",
+      "Vinculado a Whitfield Sky Team"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxoq92h6aul",
+        "nombre": "Harper",
+        "profesiones": [
+          "Piloto"
+        ],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxoq92h7rcw",
+        "nombre": "Sloane",
+        "profesiones": [
+          "Piloto"
+        ],
+        "identidades": [],
+        "edad": 36
+      },
+      {
+        "id": "pmxoq92h7ue8",
+        "nombre": "Grant",
+        "profesiones": [
+          "Vinculado a Whitfield Sky Team"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Enemies to Lovers",
+      "Forced Proximity",
+      "Workplace Romance"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Nuevo México",
+        "ciudad": "Albuquerque",
+        "localidad": null,
+        "lugares": [
+          "Balloon Fiesta Park",
+          "Montañas Sandía",
+          "Sandia Crest",
+          "Valle del río Grande",
+          "Campos de alfalfa",
+          "Aparcamiento de una iglesia",
+          "Gasolinera y propiedades rurales de los alrededores de Albuquerque"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Santa Fe",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Nuevo México",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad"
+    ],
+    "idioma_original": null,
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 3,
+    "rapidez_romance": null,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797340802656_ue5wi",
+    "title": "Una vendimia pendiente",
+    "authors": [
+      "Irene Balboa"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71fl9eVcp0L._SL1500_.jpg",
+    "synopsis": "La última vez que Jimena Arnáiz tuvo el futuro de Candela Sanz en sus manos, decidió despedirla. Cinco años después, necesita que vuelva.\n\nCandela ha tardado cinco años en reconstruir su carrera. Ahora es una enóloga reconocida, trabaja en una bodega donde valoran su talento y tiene una vida con la que está satisfecha. No necesita regresar al lugar donde creció. Y mucho menos ponerse otra vez a las órdenes de Jimena.\n\nPero Bodegas Arnáiz está en problemas. Sus vinos han perdido la identidad que los hizo famosos y Jimena, acostumbrada a tenerlo todo bajo control, empieza a quedarse sin respuestas. La solución que le propone su padre tiene un nombre que preferiría no volver a pronunciar.\n\nCandela Sanz.\n\nLo que ninguna de las dos puede olvidar es que, antes de convertirse en dos mujeres que apenas se soportan, fueron inseparables. Compartieron una infancia entre viñedos, secretos que nunca confesaron y algo que ninguna se atrevió a llamar amor.\n\nAhora, el proyecto enológico que el padre de Candela dejó inacabado podría darles una razón para volver a trabajar juntas. Y entre catas, vendimias y discusiones que nunca terminan donde empiezan, tendrán que enfrentarse a lo que ocurrió cinco años atrás.\n\nPorque Jimena sabe perfectamente lo que hizo.\n\nY Candela no está dispuesta a perdonarla solo porque todavía sienta algo por ella.",
+    "pages": 434,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Familia",
+      "Coming Out"
+    ],
+    "identidades": [
+      "Atracción romántica"
+    ],
+    "characters": [
+      "Enóloga profesional",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxoqahegrr7",
+        "nombre": "Candela Sanz",
+        "profesiones": [
+          "Enóloga profesional"
+        ],
+        "identidades": [],
+        "edad": 33
+      },
+      {
+        "id": "pmxoqahegoy8",
+        "nombre": "Jimena Arnáiz",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Atracción romántica"
+        ],
+        "edad": 33
+      }
+    ],
+    "dinamicas": [
+      "Jefa × Subordinada",
+      "Boss × Employee"
+    ],
+    "tropes": [
+      "Childhood Friends",
+      "Friends to Lovers",
+      "Workplace Romance"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "España"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "España",
+        "region": "Castilla y León",
+        "ciudad": "Aranda de Duero",
+        "localidad": null,
+        "lugares": [
+          "Bodegas Arnáiz",
+          "Viñedos de la familia Arnáiz",
+          "Hondonada",
+          "Casa familiar de los Arnáiz",
+          "Vivienda de Candela en Aranda",
+          "Pequeña bodega donde trabaja Candela después de su despido y diferentes instalaciones de producción y laboratorio"
+        ]
+      },
+      {
+        "pais": "España",
+        "region": null,
+        "ciudad": "Burgos",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "España",
+        "region": null,
+        "ciudad": "Valladolid",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 2,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797341031596_fabev",
+    "title": "Court off Guard",
+    "authors": [
+      "Sasha Brennan"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61h2Luwfd7L._SL1000_.jpg",
+    "synopsis": "A pesar de haberlo sacrificado todo para perseguir sus sueños en el baloncesto por todo el mundo, Olivia Clark ha vuelto al punto de partida: a su ciudad natal, sola y sin equipo. Reconstruir su vida y su carrera desde cero la lleva a cruzarse en el camino de la guapísima Zara, esa mejor amiga de la infancia que le hizo descubrir su homosexualidad y a la que decidió dejar atrás. Mientras lucha por recuperar su puesto en la selección británica, casi se siente aliviada cuando Zara, con su cuerpo tonificado y sus tatuajes, no quiere saber nada de ella. Casi.\n\nBeber para olvidar el abandono de su mejor amiga le costó a Zara una pierna y, casi, la vida. Ahora sobria, Zara ha escapado de su pasado y se ha construido una vida que adora como trabajadora social, rodeada de gente que la aprecia tal y como es. Cuando Olivia, esa despampanante mujer pelirroja ya adulta, vuelve a irrumpir en su vida tras una década de silencio, Zara la mantiene a distancia, protegiendo lo que se ha construido mientras se recupera del duro golpe que supuso su traición.\n\nSin embargo, no pueden resistirse a la tentación de los viejos hábitos: las bromas, las travesuras y el apoyo mutuo desde las gradas, hasta que eso las lleva a terminar por fin lo que empezaron hace tantos años. Pero cuando un lucrativo contrato vuelve a enfrentar la carrera de Olivia con la única persona que alguna vez le hizo sentir como en casa, Zara debe luchar por proteger su corazón, que acaba de abrirse de nuevo.",
+    "pages": 322,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Deporte",
+      "Familia",
+      "Coming Out"
+    ],
+    "identidades": [
+      "Lesbiana",
+      "Gay"
+    ],
+    "characters": [
+      "Entrenadora",
+      "Jugadora profesional de baloncesto",
+      "Trabajadora social"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxoqf1v53wg",
+        "nombre": "Olivia Clark",
+        "profesiones": [
+          "Jugadora profesional de baloncesto"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxoqf1v5z8b",
+        "nombre": "Zara. No se identifica su apellido en el texto accesible",
+        "profesiones": [
+          "Trabajadora social"
+        ],
+        "identidades": [
+          "Gay",
+          "Lesbiana"
+        ],
+        "edad": 28
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Childhood Friends",
+      "Friends to Lovers",
+      "Found Family"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Reino Unido"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Reino Unido",
+        "region": "Gales",
+        "ciudad": "Cardiff",
+        "localidad": null,
+        "lugares": [
+          "Cardiff Bay",
+          "Apartamento de Olivia",
+          "Vivienda de Zara",
+          "Instalaciones de Cardiff Bay Blizzards",
+          "Pabellón deportivo de los Comets",
+          "Centro de atención infantil donde trabaja Zara",
+          "Casa de Lucy",
+          "Casa de Margo",
+          "Tony",
+          "Centro de ciclismo inclusivo",
+          "Cafeterías",
+          "Distintos espacios de entrenamiento"
+        ]
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Nottingham",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Cafetería",
+      "Ciudad"
+    ],
+    "idioma_original": null,
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": "Saga",
+    "adaptacion": null,
+    "sagaName": "Courting Blizzards",
+    "sagaNum": 4,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797341155798_rosc1",
+    "title": "Midnight Coffee",
+    "authors": [
+      "Sahara Athena Lane"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61PduhZDbdL._SL1000_.jpg",
+    "synopsis": "Bajo las luces de neón y el cielo del desierto, Sahe solo quería un café, pero, en cambio, se encontró con una mujer que le hizo olvidar cómo respirar. «Midnight Coffee» es una tierna y provocativa historia de amor lésbico sobre la confianza, la sanación, la química y una ternura insoportable.",
+    "pages": 459,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Familia"
+    ],
+    "identidades": [
+      "Femme",
+      "Sexual con Layla",
+      "Butch",
+      "Mantiene relaciones"
+    ],
+    "characters": [
+      "Niñera",
+      "Fotógrafa"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxoqh5klgyn",
+        "nombre": "Shae Rivera",
+        "profesiones": [
+          "Fotógrafa"
+        ],
+        "identidades": [
+          "Femme",
+          "Sexual con Layla"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmxoqh5klq0o",
+        "nombre": "Layla Quinn Devereux",
+        "profesiones": [],
+        "identidades": [
+          "Butch",
+          "Mantiene relaciones"
+        ],
+        "edad": 32
+      }
+    ],
+    "dinamicas": [
+      "Butch × Femme"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "Found Family",
+      "Hurt/Comfort",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Texas",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Las Vegas",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Paso",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "San Antonio",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Austin",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Denver",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Portland",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "New Orleans",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Cedar Park",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Montauk",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Santa Fe",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 4,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797341231754_hlher",
+    "title": "The Weight of the Fall",
+    "authors": [
+      "Sabrina Blaum"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81099t6-YrL._SL1500_.jpg",
+    "synopsis": "Hace veintisiete años, Francesca Greco se alejó de la única persona sin la que no podía vivir. Se forjó una vida, un imperio y una reputación basados en la disciplina, el control y en no mirar nunca atrás.\n\nPero entonces Valentina Varnelli aparece en su puerta sangrando, perseguida e imposible de rechazar. Su reencuentro es un caos de viejas heridas y viejos patrones, mientras la rabia, el arrepentimiento y el deseo vuelven a cobrar vida con fuerza.\n\nA medida que los enemigos de Valentina se acercan, deben decidir si esto supone su implosión definitiva o su última oportunidad para reescribir el final que en su día las destruyó a ambas.\n\n«El peso de la caída» es la continuación de «Forjada en el engaño», pero puede leerse de forma independiente.",
+    "pages": 346,
+    "isbn": "9783690062312",
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Thriller",
+      "Drama",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "Crimen",
+      "Familia"
+    ],
+    "identidades": [
+      "Lesbiana"
+    ],
+    "characters": [
+      "Empresaria",
+      "Dirigente",
+      "Fundadora",
+      "Devolverlas a sus propietarios legítimos",
+      "Responsable",
+      "Clandestinas"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxoqjjyrbxx",
+        "nombre": "Francesca Greco",
+        "profesiones": [
+          "Dirigente",
+          "Fundadora",
+          "Devolverlas a sus propietarios legítimos"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": 55
+      },
+      {
+        "id": "pmxoqjjyrnqh",
+        "nombre": "Valentina Varnelli",
+        "profesiones": [
+          "Dirigente",
+          "Responsable",
+          "Clandestinas"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": 55
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Childhood Friends",
+      "Friends to Lovers",
+      "Second Chance Romance",
+      "Found Family",
+      "Hurt/Comfort",
+      "Slow Burn",
+      "Secret Relationship",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [
+      "+40"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": null,
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Mundo criminal",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 2,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
