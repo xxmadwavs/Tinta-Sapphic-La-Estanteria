@@ -150584,44 +150584,55 @@
       "FayeAtom"
     ],
     "genres": [
-      "Contemporánea",
       "Romance",
+      "Contemporánea",
       "Drama",
-      "Comedia Romántica"
+      "New Adult"
     ],
     "subgenres": [
-      "Universidad",
-      "Queer",
       "Familia",
       "Autodescubrimiento",
-      "Segunda Oportunidad",
       "Small Town"
     ],
     "identidades": [
+      "Masc",
       "Femme",
-      "Masc"
+      "Ice Queen",
+      "Sunshine"
     ],
     "characters": [
+      "Oficios / Mecánica",
+      "Ejecutiva / Directiva",
+      "Millonaria / Billonaria",
       "Estudiante",
-      "Oficios / Mecánica"
+      "Contable / Financiera"
     ],
     "protagonistas": [
       {
         "id": "pmvtyg03ji98",
         "nombre": "Mintra",
         "profesiones": [
-          "Oficios / Mecánica"
+          "Oficios / Mecánica",
+          "Ejecutiva / Directiva",
+          "Millonaria / Billonaria"
         ],
-        "identidades": [],
+        "identidades": [
+          "Masc",
+          "Ice Queen"
+        ],
         "edad": 24
       },
       {
         "id": "pmvtyg03jieg",
         "nombre": "Phakhwan",
         "profesiones": [
-          "Estudiante"
+          "Estudiante",
+          "Contable / Financiera"
         ],
-        "identidades": [],
+        "identidades": [
+          "Femme",
+          "Sunshine"
+        ],
         "edad": 21
       }
     ],
@@ -150629,17 +150640,19 @@
       "Masc × Femme",
       "Boss × Employee",
       "Jefa × Subordinada",
+      "Mentora × Aprendiz",
       "Ice Queen × Sunshine",
-      "Fría × Cálida"
+      "Fría × Cálida",
+      "Rich × Poor",
+      "Top × Bottom"
     ],
     "tropes": [
+      "Strangers to Lovers",
       "Workplace Romance",
-      "Slow Burn",
-      "Jealousy Trope",
-      "Hurt/Comfort",
-      "Second Chance Romance",
       "Rich / Poor Romance",
-      "Opposites Attract"
+      "Jealousy Trope",
+      "Opposites Attract",
+      "Hurt/Comfort"
     ],
     "edad": [
       "New Adult (18–24)"
@@ -150650,26 +150663,61 @@
     "ubicaciones": [
       {
         "pais": "Tailandia",
-        "region": null,
+        "region": "Bangkok",
         "ciudad": "Bangkok",
+        "localidad": "Sukhumvit",
+        "lugares": [
+          "Taller AKKR CHOTI AUTO",
+          "Habitación privada de Mintra en la segunda planta del taller",
+          "Almacén de piezas del taller",
+          "Residencia de estudiantes de Phakhwan",
+          "Restaurante de som tam y comida de Isan",
+          "Terminal de autobuses de Mo Chit",
+          "Casa de la familia Akkrachotipokin"
+        ]
+      },
+      {
+        "pais": "Tailandia",
+        "region": "Chiang Mai",
+        "ciudad": "Mae Rim",
         "localidad": null,
-        "lugares": []
+        "lugares": [
+          "Mae Chan's Kitchen",
+          "Casa de madera de la familia de Mae Chan",
+          "Habitaciones de los trabajadores",
+          "Trastero",
+          "Mercado nocturno",
+          "Bosque y colina detrás de la casa",
+          "Sucursal Mintra Garage de Mae Rim"
+        ]
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
     "entornos": [
+      "Empresa",
+      "Ciudad",
       "Restaurante",
-      "Ciudad"
+      "Pueblo pequeño"
     ],
-    "idioma_original": "Español",
+    "idioma_original": null,
     "pais_origen": [
       "Tailandia"
     ],
     "ambientacion": [],
-    "content_warnings": [],
-    "spicy": 3,
+    "content_warnings": [
+      "Abuso de Poder",
+      "Acoso / Hostigamiento",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Clasismo",
+      "Consentimiento Dudoso (Dub-Con)",
+      "Contenido Adulto (R18)",
+      "Stalking",
+      "Vergüenza Sexual (Slut Shaming)"
+    ],
+    "spicy": 5,
     "rapidez_romance": 4,
     "formato": null,
     "adaptacion": "Tiene serie",
@@ -173513,5 +173561,180 @@
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": []
+  },
+  {
+    "id": "b_1797635010585_luwub",
+    "title": "Love above the cloud",
+    "authors": [
+      "VANILLASIGN"
+    ],
+    "year": 2026,
+    "cover": "https://cdn-local.mebmarket.com/meb/server1/487660/Thumbnail/book_detail_large.gif?3",
+    "synopsis": "—Estás preciosa con este vestido —dijo Varithorn, recorriendo con el dedo el tirante del vestido de Lalita—. Sus ojos, negros como el azabache, brillaban de satisfacción—. Pero me gusta más cuando te lo quitas.\n\nVarithorn Nimmansindh, la propietaria del imperio tecnológico más poderoso de Asia. Le gustaba tenerlo todo bajo su control, ya fuera su negocio de cien mil millones, la política de alto nivel o las personas que la rodeaban.\n\nLalita Tharntechakul, la mujer que se había convertido en su nueva asesora jurídica.\n\n«Gracias por el cumplido, señorita Cir». Lalita le devolvió la sonrisa sin apartar la mirada. Se quedó mirando fijamente esos ojos oscuros, tan insondables como el océano.\n\n«Todos los asistentes a la fiesta no paraban de hablar de ti», susurró Varithorn, con su voz suave y melosa, llena de seducción. «Pero nunca sabrán lo apasionada que eres en la cama».\n\nAquella voz era como un hechizo que atraía a Lalita hacia ella, aunque su instinto le advertía de que no confiara en todo lo que se escondía tras la sonrisa de Varithorn.\n\nDetrás de toda esa riqueza y poder, existía un código secreto llamado Edelweiss. Y Lalita estaba segura de que Varithorn sabía algo al respecto, o incluso de que podría estar directamente implicada.\n\nPero cuando los suaves labios de aquella mujer rozaron ligeramente los suyos, todas las advertencias casi se desvanecieron.\n\n«¿Te puedes quedar esta noche?», preguntó Varithorn, en un tono que dejaba claro que no aceptaría un «no» por respuesta.\n\nBajo el traje caro y el reloj de lujo\n\nse esconde un secreto que, si se revelara, lo cambiaría todo.\n\nEn un mundo en el que todo el mundo lleva una máscara,\n\nel amor podría ser el juego más peligroso de todos.\n\n. . . . . . .\n\nAdvertencia: escenas explícitas, peleas, armas, sangre, traición, enfrentamientos verbales",
+    "pages": 651,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Thriller",
+      "Contemporánea",
+      "Misterio",
+      "Acción",
+      "Drama"
+    ],
+    "subgenres": [
+      "Crimen",
+      "GL Thai 🇹🇭"
+    ],
+    "identidades": [
+      "Femme",
+      "Control"
+    ],
+    "characters": [
+      "CEO",
+      "Millonaria / Billonaria",
+      "Empresaria",
+      "Agente secreta / Espía",
+      "Militar",
+      "Abogada",
+      "Estudiante"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmq2kkcp6nqt",
+        "nombre": "Warithorn Nimmanasin (Seer)",
+        "profesiones": [
+          "CEO",
+          "Millonaria / Billonaria",
+          "Empresaria"
+        ],
+        "identidades": [
+          "Femme",
+          "Control"
+        ],
+        "edad": 32
+      },
+      {
+        "id": "pmm01h97hnxn",
+        "nombre": "Charinthip Tetrakarnwasin (Rin)",
+        "profesiones": [
+          "Agente secreta / Espía",
+          "Militar",
+          "Abogada",
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Boss × Employee",
+      "Jefa × Subordinada",
+      "Detective × Sospechosa",
+      "Top × Bottom"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "Workplace Romance",
+      "Forbidden Love",
+      "Secret Relationship",
+      "Jealousy Trope",
+      "Hurt/Comfort"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Tailandia"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Tailandia",
+        "region": "Bangkok",
+        "ciudad": "Bangkok",
+        "localidad": null,
+        "lugares": [
+          "Sede de Stratus Group (despachos de la planta 69 y sala de servidores del sótano)",
+          "Ático de Warithorn",
+          "Piso franco de Lalita",
+          "Restaurante The Sky Palace del Grand World Hotel",
+          "Hotel de la fiesta de negocios",
+          "Almacén de los servidores antiguos",
+          "Edificio abandonado usado como centro de mando",
+          "Hospital",
+          "Casa familiar de Charinthip en las afueras",
+          "Restaurantes a orillas del río Chao Phraya"
+        ]
+      },
+      {
+        "pais": "Francia",
+        "region": null,
+        "ciudad": "París",
+        "localidad": null,
+        "lugares": [
+          "Suite de hotel con vistas a la Torre Eiffel",
+          "Montmartre"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Ciudad universitaria sin nombre",
+        "localidad": null,
+        "lugares": [
+          "Facultad de Derecho",
+          "Cafetería cercana a la facultad",
+          "Apartamento de estudiante de Charinthip"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": "2025",
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Oficina",
+      "Ciudad",
+      "Universidad"
+    ],
+    "idioma_original": null,
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Acoso Sexual",
+      "Alcohol",
+      "Contenido Adulto (R18)",
+      "Drogado sin Consentimiento",
+      "Manipulación Psicológica",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "PTSD / Trauma",
+      "Secuestro / Cautiverio",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#6f8fb5"
   }
 ]
