@@ -155305,7 +155305,7 @@
     ],
     "year": 2026,
     "cover": "https://m.media-amazon.com/images/I/816s7UsLW6L._SL1500_.jpg",
-    "synopsis": "A sus cuarenta años, Kulnida, conocida como la profesora Pla, ha dedicado su vida a mantener a su familia y a criar a su hija pequeña. Cuando las dificultades económicas la llevan a aceptar un trabajo inesperado como editora de Phakthima —o Por—, una autora de éxito que vive recluida, nunca imagina que una sola decisión cambiará su vida para siempre.\nPara Phakthima, que hace tiempo que perdió la pasión por escribir, conocer a Kulnida reaviva no solo su creatividad, sino también un corazón que creía que nunca volvería a amar.\nA medida que las dos mujeres se van acercando, ¿podrán superar las sombras del pasado y descubrir que nunca es demasiado tarde para una segunda oportunidad en el amor?",
+    "synopsis": "Kulnida, una profesora de lengua tailandesa de cuarenta y dos años, vive ahogada por las deudas y por las exigencias de su familia. Buscando unas clases particulares que le permitan llegar a fin de mes, acaba por error en una entrevista de trabajo y termina contratada como editora personal de Phakthima, una novelista famosa que lleva tres años sin escribir.\n\nLo que empieza como un empleo de fin de semana se convierte en comidas compartidas, correcciones a medianoche y una cercanía que ninguna de las dos esperaba. Mientras Phakthima recupera las ganas de escribir, Kulnida tendrá que enfrentarse a los rumores de la escuela, a una hija que la juzga y a un hermano que solo la busca por dinero.",
     "pages": 464,
     "isbn": "9786168399170",
     "wattpad": null,
@@ -155316,25 +155316,30 @@
       "Drama"
     ],
     "subgenres": [
-      "GL Thai 🇹🇭",
-      "Queer",
       "Familia",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "GL Thai 🇹🇭"
     ],
     "identidades": [
-      "Femme"
+      "Femme",
+      "Lesbiana",
+      "Introvertida"
     ],
     "characters": [
-      "Profesora",
       "Escritora",
-      "Empresaria"
+      "Empresaria",
+      "Profesora",
+      "Editora",
+      "Madre Soltera"
     ],
     "protagonistas": [
       {
         "id": "pmvtxz7jxphs",
         "nombre": "Pla (Kulnida Parnchan)",
         "profesiones": [
-          "Profesora"
+          "Profesora",
+          "Editora",
+          "Madre Soltera"
         ],
         "identidades": [
           "Femme"
@@ -155345,10 +155350,13 @@
         "id": "pmvtxz7jx3g7",
         "nombre": "Por (Phakthima Naksanit)",
         "profesiones": [
-          "Escritora"
+          "Escritora",
+          "Empresaria"
         ],
         "identidades": [
-          "Femme"
+          "Femme",
+          "Lesbiana",
+          "Introvertida"
         ],
         "edad": 45
       }
@@ -155357,20 +155365,22 @@
       "Femme × Femme",
       "Boss × Employee",
       "Jefa × Subordinada",
-      "Fría × Cálida",
       "Rich × Poor",
-      "Ice Queen × Softie"
+      "Fría × Cálida",
+      "Protectora × Delicada",
+      "Veterana × Novata"
     ],
     "tropes": [
-      "Forced Proximity",
-      "Found Family",
-      "Hurt/Comfort",
-      "Opposites Attract",
-      "Rich / Poor Romance",
-      "Slow Burn",
       "Workplace Romance",
       "Strangers to Lovers",
-      "Age Gap"
+      "Rich / Poor Romance",
+      "Forced Proximity",
+      "Roommates",
+      "Lesbian Awakening",
+      "Jealousy Trope",
+      "Hurt/Comfort",
+      "Found Family",
+      "Sex Toys / Juguetes Sexuales"
     ],
     "edad": [
       "+40"
@@ -155381,41 +155391,58 @@
     "ubicaciones": [
       {
         "pais": "Tailandia",
-        "region": "Tailandia central",
+        "region": "Bangkok",
         "ciudad": "Bangkok",
         "localidad": null,
         "lugares": [
-          "Escuela pública",
-          "Casa de Phakthima",
+          "Casa de Phakthima en el distrito de Ratchada",
+          "Escuela pública de secundaria donde enseña Kulnida",
           "Habitación alquilada de Kulnida",
-          "Estudio de escritura",
-          "Oficina de la editorial",
-          "Universidad",
-          "Complejo turístico",
-          "Cafetería",
-          "Viviendas familiares"
+          "Four Seasons Hotel junto al río Chao Phraya",
+          "Centro comercial Central",
+          "Restaurante Timing (Lat Phrao)",
+          "Feria del libro",
+          "Clínica de spa médico",
+          "Bar en Ari"
+        ]
+      },
+      {
+        "pais": "Tailandia",
+        "region": "Trat",
+        "ciudad": "Koh Chang",
+        "localidad": null,
+        "lugares": [
+          "Kacha Resort",
+          "Cafetería del complejo"
+        ]
+      },
+      {
+        "pais": "Tailandia",
+        "region": "Trat",
+        "ciudad": "Trat",
+        "localidad": "Distrito de Khao Saming",
+        "lugares": [
+          "Casa de la madre de Kulnida",
+          "Restaurante tailandés del centro de Trat"
+        ]
+      },
+      {
+        "pais": "Tailandia",
+        "region": "Samut Prakan",
+        "ciudad": "Samut Prakan",
+        "localidad": "Bang Pu",
+        "lugares": [
+          "Restaurante Rabieng Talay"
         ]
       },
       {
         "pais": "Japón",
-        "region": null,
+        "region": "Yamanashi",
         "ciudad": "Fujikawaguchiko",
         "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Tailandia",
-        "region": null,
-        "ciudad": "Trat",
-        "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Tailandia",
-        "region": "Koh Chang",
-        "ciudad": null,
-        "localidad": null,
-        "lugares": []
+        "lugares": [
+          "Cabaña junto al lago con vistas al monte Fuji"
+        ]
       }
     ],
     "epoca": "Contemporánea",
@@ -155423,28 +155450,40 @@
     "tipo_mundo": "Realista",
     "entornos": [
       "Ciudad",
-      "Oficina",
-      "Universidad",
-      "Cafetería"
+      "Instituto",
+      "Isla"
     ],
-    "idioma_original": "Español",
+    "idioma_original": null,
     "pais_origen": [
       "Tailandia"
     ],
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Acoso Sexual",
+      "Alcohol",
+      "Bullying",
+      "Clasismo",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Enfermedad Terminal",
+      "Infidelidad",
+      "Manipulación Psicológica",
+      "Muerte de un Ser Querido"
+    ],
     "spicy": 5,
-    "rapidez_romance": 4,
+    "rapidez_romance": 3,
     "formato": null,
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
     "sagaName": null,
     "sagaNum": null,
     "source": "radar",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -180822,6 +180861,481 @@
     "spicy": 3,
     "rapidez_romance": 3,
     "formato": "Único",
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797762672244_4a4iv",
+    "title": "Agua salobre",
+    "authors": [
+      "Kate Ashford"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71ja4linlaL._SL1500_.jpg",
+    "synopsis": "Cora Lassiter sabe que el mar puede quitarte todo lo que te ha dado. Lo que no está dispuesta a permitir es que también le arrebate el Miss Adeline, el barco que lleva generaciones en su familia y que ahora es su única forma de ganarse la vida.\nLena Halvorsen lleva nueve años trabajando de un lugar a otro, sin echar raíces y sin permitirse demasiados vínculos. Su nuevo encargo la lleva hasta Port Ansel, un pequeño pueblo pesquero de Carolina del Sur, donde deberá pasar el verano a bordo del Miss Adeline recopilando datos sobre las capturas accesorias.\nA veces proteger aquello que amas significa aprender a dejarlo ir y otras, descubrir que el lugar al que siempre has querido volver no es un sitio, sino una persona.",
+    "pages": 144,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Small Town"
+    ],
+    "identidades": [],
+    "characters": [
+      "Científica",
+      "Bióloga especializada en investigación de esturiones",
+      "Conservación de poblaciones acuáticas"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxvpgbqz87c",
+        "nombre": "Cora Gene Mabry Lassiter",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmxvpgbqzvii",
+        "nombre": "Lena Halvorsen",
+        "profesiones": [
+          "Bióloga especializada en investigación de esturiones",
+          "Conservación de poblaciones acuáticas"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [],
+    "tropes": [
+      "Strangers to Lovers",
+      "Forced Proximity",
+      "Workplace Romance"
+    ],
+    "edad": [],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Carolina del Sur",
+        "ciudad": "Port Ansel",
+        "localidad": null,
+        "lugares": [
+          "Canal de Pinder",
+          "Río Tamsey",
+          "Estrecho de Merrow",
+          "Lonja de Gaskins",
+          "Embarcación Miss Adeline",
+          "Casita situada al final del muelle",
+          "Casa de Walt Lassiter",
+          "Cobertizo de las redes",
+          "Bar Dunmore's",
+          "Tienda Pickett's",
+          "Cooperativa de Crédito del Condado de Merrow",
+          "Iglesia de Port Ansel",
+          "Ayuntamiento de Port Ansel"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Pueblo pequeño",
+      "Campo",
+      "Viaje",
+      "Ciudad"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Alcohol"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 4,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797762730377_j1hg6",
+    "title": "Tormenta en la oficina",
+    "authors": [
+      "Esther Durand"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71hgJPbRujL._SL1500_.jpg",
+    "synopsis": "Durante cuatro años, Emma Wheeler ha sido la sombra paciente que ha trabajado bajo las órdenes de Maddison Ward. Eficiente, brillante y con una paciencia infinita, Emma ha aguantado el paso firme y el carácter inflexible de su jefa con un único propósito: asegurar el futuro de su hermano menor tras la pérdida de sus padres. Pero ahora, con la meta cumplida y el alma agotada, ha tomado la decisión de presentar su dimisión para recuperar su identidad fuera de las cuatro paredes de la oficina.\n\nMaddison Ward, la vicepresidenta del holding, una mujer brillante, arrogante y envuelta en una coraza de control, no concibe un imperio sin Emma a su lado. Acostumbrada a que todo funcione bajo sus reglas, choca contra un muro inquebrantable cuando su secretaria se niega a ceder. Sin otra alternativa, pactan una tregua: Emma permanecerá el mes de diciembre para entrenar a su reemplazo y cerrar su etapa en la compañía.\n\nLo que ninguna de las dos calculó fue que el mes más frío y festivo del año en Chicago encendería una mecha imposible de apagar. A medida que la cuenta atrás hacia el final de año avanza, Maddison tendrá que aprender a ceder el control y arriesgar el corazón, mientras Emma descubrirá que arriesgarlo todo por la mujer más inflexible de Chicago es el único billete hacia la vida que siempre soñó.",
+    "pages": 285,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Comedia Romántica",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Familia",
+      "Autodescubrimiento"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Asistente / Secretaria",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxvphllg90p",
+        "nombre": "Maddison Ward",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 45
+      },
+      {
+        "id": "pmxvphllh5a3",
+        "nombre": "Emma Wheeler",
+        "profesiones": [
+          "Asistente / Secretaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Jefa × Subordinada",
+      "Fría × Cálida",
+      "Grumpy × Sunshine"
+    ],
+    "tropes": [
+      "Workplace Romance",
+      "Forced Proximity",
+      "Opposites Attract",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "+40"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Illinois",
+        "ciudad": "Chicago",
+        "localidad": null,
+        "lugares": [
+          "Despacho de Maddison",
+          "Puesto de trabajo de Emma",
+          "Ático de Maddison",
+          "Apartamento de Emma",
+          "Casa familiar de los Wheeler",
+          "Casa de Arthur Ward",
+          "Edificio de Ward Enterprises",
+          "Daley Plaza y su mercadillo alemán",
+          "Escultura de Picasso",
+          "Estadio de los Chicago Bulls",
+          "Aeropuerto internacional O'Hare",
+          "Cooperativa de crédito y establecimientos comerciales. Nueva York: región de los Catskills",
+          "Resort de montaña donde se celebra la firma empresarial",
+          "Instalaciones del grupo Halvorsen",
+          "Carretera hacia Albany"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Albany (llegan al aeropuerto de Albany durante el viaje empresarial hacia los Catskills",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "cap. 15)",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Chicago: Ward Enterprises",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Millennium Park",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Michigan Avenue",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Oak Street",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "LaSalle Street",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Wacker Drive",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Lake Shore Drive",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "United Center",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Rudolph's",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Loop",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Empresa",
+      "Ciudad",
+      "Viaje",
+      "Restaurante"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": [
+      "España"
+    ],
+    "ambientacion": [],
+    "content_warnings": [
+      "Abandono",
+      "Abuso Emocional / Gaslighting",
+      "Alcohol",
+      "Conflictos Familiares",
+      "Muerte de un Ser Querido",
+      "Contenido Adulto"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 4,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1797762814588_xos7x",
+    "title": "Condéname",
+    "authors": [
+      "Carol Búho"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/713Ss2eIVoL._SL1500_.jpg",
+    "synopsis": "Catalina Reyes tiene una deuda millonaria, un laboratorio en ruinas y nadie en la comunidad científica la toma en serio.\n\nSelene Blackwell dirige un imperio farmacéutico y colecciona exactamente ese tipo de desesperación.\n\nLo que nadie te advierte sobre vender el alma es que no ocurre en un instante dramático. Ocurre despacio, en decisiones que parecen razonables, en concesiones que parecen pequeñas, en una fascinación que confundes con admiración hasta que ya es demasiado tarde para distinguirla del deseo.\n\nUna historia sobre lo que estás dispuesta a sacrificar cuando alguien te ofrece justo lo que siempre quisiste.",
+    "pages": 486,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Drama",
+      "Thriller",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "Dark Romance",
+      "Autodescubrimiento",
+      "Familia",
+      "Crimen"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Investigadora",
+      "CEO"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmxvpjl69fyw",
+        "nombre": "Catalina Reyes",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 30
+      },
+      {
+        "id": "pmxvpjl6914q",
+        "nombre": "Selene Blackwell",
+        "profesiones": [
+          "CEO"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 58
+      }
+    ],
+    "dinamicas": [
+      "Boss × Employee",
+      "Jefa × Subordinada",
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Age Gap",
+      "Workplace Romance",
+      "Forbidden Love",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "25–39",
+      "+40"
+    ],
+    "pais_cultura": [
+      "México"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "México",
+        "region": "Ciudad de México y Chiapas",
+        "ciudad": "Ciudad de México",
+        "localidad": null,
+        "lugares": [
+          "San Isidro de la Sierra",
+          "Isla privada en el Caribe",
+          "Lago Lemán",
+          "Complejo de investigación ECLIPSE",
+          "Laboratorios de Blackwell Global Health",
+          "Instalaciones de MORPHOS",
+          "Aeropuerto de Van Nuys",
+          "Restaurante Pujol"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Empresa",
+      "Oficina",
+      "Ciudad",
+      "Viaje",
+      "Hospital",
+      "Restaurante",
+      "Isla"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Abuso de Poder",
+      "Abuso Emocional / Gaslighting",
+      "Acoso / Hostigamiento",
+      "Alcohol",
+      "Conflictos Familiares",
+      "Contenido Adulto",
+      "Consentimiento Dudoso (Dub-Con)",
+      "Drogas / Consumo de Sustancias",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Manipulación Psicológica",
+      "Infidelidad",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 4,
+    "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
