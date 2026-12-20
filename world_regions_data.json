@@ -33,7 +33,10 @@
       "lon": 99.1,
       "x": 774.9,
       "y": 200.2,
-      "aliases": []
+      "aliases": [
+        "Tak Province",
+        "Provincia de Tak"
+      ]
     },
     {
       "id": "th-suphan-buri",
@@ -1575,43 +1578,265 @@
         "Condado de Grays Harbor",
         "Grays Harbor County"
       ]
+    },
+    {
+      "id": "ar-patagonia",
+      "nombre": "Patagonia argentina",
+      "pais": "Argentina",
+      "pais_iso": "AR",
+      "tipo": "región geográfica",
+      "lat": -45.0,
+      "lon": -69.0,
+      "x": 325.2,
+      "y": 401.9,
+      "aliases": [
+        "Patagonia"
+      ]
+    },
+    {
+      "id": "es-aragon",
+      "nombre": "Aragón",
+      "pais": "España",
+      "pais_iso": "ES",
+      "tipo": "comunidad",
+      "lat": 41.5,
+      "lon": -0.9,
+      "x": 497.6,
+      "y": 119.4,
+      "aliases": [
+        "Aragon"
+      ]
+    },
+    {
+      "id": "es-castilla-y-leon",
+      "nombre": "Castilla y León",
+      "pais": "España",
+      "pais_iso": "ES",
+      "tipo": "comunidad",
+      "lat": 41.75,
+      "lon": -4.8,
+      "x": 487.6,
+      "y": 118.6,
+      "aliases": [
+        "Castilla y Leon"
+      ]
+    },
+    {
+      "id": "es-huesca",
+      "nombre": "Huesca",
+      "pais": "España",
+      "pais_iso": "ES",
+      "tipo": "provincia",
+      "lat": 42.2,
+      "lon": -0.1,
+      "x": 499.7,
+      "y": 117.1,
+      "aliases": [
+        "Provincia de Huesca"
+      ]
+    },
+    {
+      "id": "es-salamanca-provincia",
+      "nombre": "Salamanca",
+      "pais": "España",
+      "pais_iso": "ES",
+      "tipo": "provincia",
+      "lat": 40.8,
+      "lon": -6.0,
+      "x": 484.4,
+      "y": 121.7,
+      "aliases": [
+        "Provincia de Salamanca"
+      ]
+    },
+    {
+      "id": "us-wisconsin",
+      "nombre": "Wisconsin",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "tipo": "estado",
+      "lat": 44.6,
+      "lon": -89.9,
+      "x": 271.8,
+      "y": 109.4,
+      "aliases": []
+    },
+    {
+      "id": "fr-isla-de-francia",
+      "nombre": "Isla de Francia",
+      "pais": "Francia",
+      "pais_iso": "FR",
+      "tipo": "región",
+      "lat": 48.7,
+      "lon": 2.5,
+      "x": 506.1,
+      "y": 96.3,
+      "aliases": [
+        "Île-de-France",
+        "Ile-de-France"
+      ]
+    },
+    {
+      "id": "gr-islas-jonicas",
+      "nombre": "Islas Jónicas",
+      "pais": "Grecia",
+      "pais_iso": "GR",
+      "tipo": "región",
+      "lat": 38.5,
+      "lon": 20.6,
+      "x": 553.7,
+      "y": 129.1,
+      "aliases": [
+        "Islas Jonicas",
+        "Ionian Islands"
+      ]
+    },
+    {
+      "id": "nz-manawatu",
+      "nombre": "Manawatu",
+      "pais": "Nueva Zelanda",
+      "pais_iso": "NZ",
+      "tipo": "región",
+      "lat": -40.3,
+      "lon": 175.7,
+      "x": 955.0,
+      "y": 386.7,
+      "aliases": [
+        "Manawatu-Whanganui",
+        "Manawatū-Whanganui"
+      ]
+    },
+    {
+      "id": "gb-gales",
+      "nombre": "Gales",
+      "pais": "Reino Unido",
+      "pais_iso": "GB",
+      "tipo": "nación constituyente",
+      "lat": 52.3,
+      "lon": -3.7,
+      "x": 490.9,
+      "y": 84.9,
+      "aliases": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "th-bangkok",
+      "nombre": "Bangkok",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "tipo": "región administrativa especial",
+      "lat": 13.75,
+      "lon": 100.55,
+      "x": 780.1,
+      "y": 210.2,
+      "aliases": [
+        "Krung Thep"
+      ]
+    },
+    {
+      "id": "th-ayutthaya",
+      "nombre": "Ayutthaya",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "tipo": "provincia",
+      "lat": 14.35,
+      "lon": 100.56,
+      "x": 779.9,
+      "y": 208.2,
+      "aliases": [
+        "Phra Nakhon Si Ayutthaya"
+      ]
+    },
+    {
+      "id": "th-chiang-mai",
+      "nombre": "Chiang Mai",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "tipo": "provincia",
+      "lat": 18.9,
+      "lon": 98.8,
+      "x": 773.0,
+      "y": 193.3,
+      "aliases": [
+        "Provincia de Chiang Mai"
+      ]
+    },
+    {
+      "id": "th-chiang-rai",
+      "nombre": "Chiang Rai",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "tipo": "provincia",
+      "lat": 19.9,
+      "lon": 99.85,
+      "x": 775.4,
+      "y": 190.1,
+      "aliases": [
+        "Provincia de Chiang Rai"
+      ]
+    },
+    {
+      "id": "th-phuket",
+      "nombre": "Phuket",
+      "pais": "Tailandia",
+      "pais_iso": "TH",
+      "tipo": "provincia",
+      "lat": 7.95,
+      "lon": 98.35,
+      "x": 775.6,
+      "y": 229.1,
+      "aliases": [
+        "Provincia de Phuket"
+      ]
+    },
+    {
+      "id": "it-sicilia",
+      "nombre": "Sicilia",
+      "pais": "Italia",
+      "pais_iso": "IT",
+      "tipo": "región",
+      "lat": 37.6,
+      "lon": 14.15,
+      "x": 537.0,
+      "y": 132.1,
+      "aliases": [
+        "Sicily"
+      ]
+    },
+    {
+      "id": "gr-nisyros",
+      "nombre": "Nisyros",
+      "pais": "Grecia",
+      "pais_iso": "GR",
+      "tipo": "isla",
+      "lat": 36.59,
+      "lon": 27.17,
+      "x": 571.4,
+      "y": 135.4,
+      "aliases": [
+        "Nísiros",
+        "Nisiros"
+      ]
+    },
+    {
+      "id": "ca-manitoba",
+      "nombre": "Manitoba",
+      "pais": "Canadá",
+      "pais_iso": "CA",
+      "tipo": "provincia",
+      "lat": 54.0,
+      "lon": -98.0,
+      "x": 264.5,
+      "y": 79.7,
+      "aliases": []
     }
   ],
   "pendientes_verificacion": [
     {
-      "valor": "Suphan",
-      "pais": "Tailandia",
-      "motivo": "Nombre incompleto en books_data.json (campo ciudad); no se registra como alias de Suphan Buri hasta confirmarlo"
-    },
-    {
-      "valor": "Prachuap Khiri Khan",
-      "pais": "Tailandia",
-      "motivo": "Aparece como ciudad; es nombre de provincia y de su capital. Confirmar cuál se refiere en el libro"
-    },
-    {
-      "valor": "Samut Prakan",
-      "pais": "Tailandia",
-      "motivo": "Aparece como ciudad; es nombre de provincia y de su capital. Confirmar cuál se refiere en el libro"
-    },
-    {
-      "valor": "Nong Khai",
-      "pais": "Tailandia",
-      "motivo": "Aparece como ciudad; es nombre de provincia y de su capital. Confirmar cuál se refiere en el libro"
-    },
-    {
       "valor": "Silom",
       "pais": "Tailandia",
       "motivo": "Barrio de Bangkok, no región"
-    },
-    {
-      "valor": "Cataluña",
-      "pais": "Islandia",
-      "motivo": "Región asignada a Islandia; probable error en books_data.json"
-    },
-    {
-      "valor": "Comunidad de Madrid y Cantabria",
-      "pais": "España",
-      "motivo": "Dos regiones en un solo valor; separar en books_data.json"
     },
     {
       "valor": "Suffolk y Londres",
@@ -1637,16 +1862,6 @@
       "valor": "Shenzhen",
       "pais": "China",
       "motivo": "Es una ciudad (ya registrada): va en el campo ciudad"
-    },
-    {
-      "valor": "Lux tenebrae: Cataluña",
-      "pais": "España",
-      "motivo": "Texto descriptivo en el campo region; corregir"
-    },
-    {
-      "valor": "California, por identificación geográfica de Los Ángeles",
-      "pais": "Estados Unidos",
-      "motivo": "Texto descriptivo en el campo region; corregir"
     },
     {
       "valor": "Caribe",
@@ -1719,11 +1934,6 @@
       "motivo": "Varios valores en uno; separar"
     },
     {
-      "valor": "Île-de-France para la etapa parisina",
-      "pais": "Francia",
-      "motivo": "Texto descriptivo en el campo region; corregir"
-    },
-    {
       "valor": "Italia central",
       "pais": "Italia",
       "motivo": "Zona vaga dentro de Italia"
@@ -1744,14 +1954,69 @@
       "motivo": "Zona vaga dentro de Inglaterra"
     },
     {
-      "valor": "Las regiones fronterizas del norte de Tailandia sirven de inspiración general",
-      "pais": "Tailandia",
-      "motivo": "Texto descriptivo en el campo region; corregir"
+      "valor": "Jiangnan",
+      "pais": "China",
+      "motivo": "Zona geográfica amplia (sur del Yangtsé); no cartografiable con un punto"
     },
     {
-      "valor": "No",
+      "valor": "Comunidad de Madrid y Castilla-La Mancha",
+      "pais": "España",
+      "motivo": "Dos regiones en un solo valor; separar"
+    },
+    {
+      "valor": "California y Arizona",
+      "pais": "Estados Unidos",
+      "motivo": "Dos regiones en un solo valor; separar"
+    },
+    {
+      "valor": "Massachusetts y la región de los Berkshires",
+      "pais": "Estados Unidos",
+      "motivo": "Dos valores en uno; separar"
+    },
+    {
+      "valor": "Medio Oeste estadounidense",
+      "pais": "Estados Unidos",
+      "motivo": "Macrorregión de varios estados; no cartografiable con un punto"
+    },
+    {
+      "valor": "Nueva Jersey y California",
+      "pais": "Estados Unidos",
+      "motivo": "Dos regiones en un solo valor; separar"
+    },
+    {
+      "valor": "Oeste de Nueva York",
+      "pais": "Estados Unidos",
+      "motivo": "Zona vaga dentro del estado de Nueva York"
+    },
+    {
+      "valor": "Bangkok y Phuket",
       "pais": "Tailandia",
-      "motivo": "Texto descriptivo en el campo region; corregir"
+      "motivo": "Dos regiones en un solo valor; separar"
+    },
+    {
+      "valor": "Bangkok y provincia de Nonthaburi",
+      "pais": "Tailandia",
+      "motivo": "Dos valores en uno; separar"
+    },
+    {
+      "valor": "Bangkok y provincia de Prachuap Khiri Khan durante el viaje a Hua Hin",
+      "pais": "Tailandia",
+      "motivo": "Varios valores y texto en uno; separar"
+    },
+    {
+      "valor": "Bangkok y región central de Tailandia",
+      "pais": "Tailandia",
+      "motivo": "Varios valores en uno; dejar «Bangkok»"
+    },
+    {
+      "valor": "Norte de Tailandia",
+      "pais": "Tailandia",
+      "motivo": "Zona vaga dentro de Tailandia"
+    },
+    {
+      "valor": "Tailandia central",
+      "pais": "Tailandia",
+      "motivo": "Zona vaga dentro de Tailandia"
     }
   ],
   "aliases_pais": {
