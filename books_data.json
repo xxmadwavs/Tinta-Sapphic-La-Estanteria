@@ -9145,27 +9145,33 @@
     ],
     "year": 2024,
     "cover": "https://cdn-local.mebmarket.com/meb/server1/315575/Thumbnail/book_detail_large.gif?3",
-    "synopsis": "Salee, una joven ruidosa y enamorada, proclamaba a diario su amor por su jefa, Veetara, usando un megáfono en su instituto de tutoría. Aunque todos pensaban que era una broma, ella la amaba desde niña y creía firmemente en la predicción de una adivina: “¡Tu jefa será tu esposa!”. Veetara, al principio indiferente, pronto empezó a extrañar esas proclamaciones... y puede que el destino le diera la razón a Salee.",
+    "synopsis": "En el instituto de idiomas que dirige Veetara, todo el mundo sabe que Salee, la profesora más escandalosa de la plantilla, le roba los bolígrafos a la jefa y le declara su amor a diario con un megáfono. La oficina se lo toma como una broma más, y Veetara, seria y exigente, solo ve en ella a la ex de su hermano pequeño y un dolor de cabeza constante. Pero Salee guarda un secreto desde sus años de colegio, y una vidente le ha asegurado que su jefa acabará siendo su esposa. Cuando Veetara empieza a echar de menos los gritos que tanto la sacaban de quicio, tendrá que averiguar si todo es un juego o algo mucho más serio.",
     "pages": 606,
     "isbn": null,
-    "wattpad": null,
+    "wattpad": "https://www.wattpad.com/story/381465901-love-me",
     "ship": [],
     "genres": [
       "Romance",
       "Contemporánea",
-      "Comedia Romántica",
-      "Drama"
+      "Comedia Romántica"
     ],
     "subgenres": [
-      "Queer",
+      "Wattpad",
       "Autodescubrimiento",
+      "Coming Out",
       "Familia"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme",
+      "Sunshine",
+      "Caos",
+      "Grumpy",
+      "Control"
+    ],
     "characters": [
+      "Empresaria",
       "Profesora",
-      "Fotógrafa",
-      "Empresaria"
+      "Fotógrafa"
     ],
     "protagonistas": [
       {
@@ -9174,27 +9180,43 @@
         "profesiones": [
           "Empresaria"
         ],
-        "identidades": [],
-        "edad": 28
+        "identidades": [
+          "Femme",
+          "Grumpy",
+          "Control"
+        ],
+        "edad": 29
       },
       {
         "id": "pmvs4tbyrj5w",
         "nombre": "Salee (Ratima Prakobsuk)",
         "profesiones": [
-          "Profesora"
+          "Profesora",
+          "Fotógrafa"
         ],
-        "identidades": [],
+        "identidades": [
+          "Femme",
+          "Sunshine",
+          "Caos"
+        ],
         "edad": 23
       }
     ],
     "dinamicas": [
+      "Femme × Femme",
+      "Boss × Employee",
+      "Jefa × Subordinada",
       "Grumpy × Sunshine",
-      "Jefa × Subordinada"
+      "Caos × Control",
+      "Seria × Divertida"
     ],
     "tropes": [
       "Workplace Romance",
-      "Age Gap",
-      "Unrequited Love"
+      "Unrequited Love",
+      "Lesbian Awakening",
+      "Jealousy Trope",
+      "Secret Relationship",
+      "Opposites Attract"
     ],
     "edad": [
       "25–39",
@@ -9206,16 +9228,33 @@
     "ubicaciones": [
       {
         "pais": "Tailandia",
-        "region": null,
+        "region": "Bangkok",
         "ciudad": "Bangkok",
         "localidad": null,
         "lugares": [
-          "Instituto de inglés",
-          "Oficinas",
-          "Viviendas de las protagonistas",
-          "Casa familiar de Salee",
-          "Escuela secundaria",
-          "Comercios locales"
+          "Instituto de idiomas de Veetara",
+          "Piso de Veetara",
+          "Embarcadero de Khlong San",
+          "Colegio donde estudiaron las protagonistas",
+          "Casa de los padres de Veetara"
+        ]
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": null,
+        "localidad": "Pueblo de la familia de Salee",
+        "lugares": [
+          "Casa tradicional tailandesa de la familia de Salee"
+        ]
+      },
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": null,
+        "localidad": "Embalse de Srinakarin",
+        "lugares": [
+          "Villa de un complejo junto al lago"
         ]
       }
     ],
@@ -9223,15 +9262,26 @@
     "periodo": null,
     "tipo_mundo": "Realista",
     "entornos": [
-      "Instituto",
-      "Ciudad"
+      "Oficina",
+      "Ciudad",
+      "Campo"
     ],
     "idioma_original": "Inglés",
     "pais_origen": [
       "Tailandia"
     ],
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Alcohol",
+      "Conflictos Familiares",
+      "Misoginia",
+      "Clasismo",
+      "Distanciamiento Familiar / Rechazo",
+      "Homofobia",
+      "Acoso / Hostigamiento",
+      "Acoso Sexual",
+      "Contenido Adulto (R18)"
+    ],
     "spicy": 3,
     "rapidez_romance": 3,
     "formato": "Único",
@@ -157227,64 +157277,75 @@
     ],
     "year": 2025,
     "cover": "https://cdn-local.mebmarket.com/meb/server1/342209/Thumbnail/book_detail_large.gif?8",
-    "synopsis": "El amor, el dolor, las artimañas y las puñaladas por la espalda...",
+    "synopsis": "Tras el suicidio de su padre, Maritsada vuelve del extranjero y descubre que lo ha perdido todo: las tierras de la familia y hasta la casa en la que creció pertenecen ahora a Masara Sikharathit, la poderosa dueña de una plantación de té del norte de Tailandia, a quien culpa de la tragedia. Para conservar su hogar, Mar acepta un trato humillante: un año de plazo a cambio de trabajar a su lado y compartir su cama. Pero tras la frialdad de Masara se esconde un rencor que Mar no entiende, y mientras planea su venganza junto a la mayor rival de su acreedora, empieza a descubrir que el odio y el deseo se confunden con demasiada facilidad, y que los secretos de sus padres podrían cambiarlo todo.",
     "pages": 303,
     "isbn": null,
     "wattpad": null,
-    "ship": [],
+    "ship": [
+      "Quest",
+      "Mar"
+    ],
     "genres": [
       "Romance",
       "Drama",
-      "Contemporánea",
-      "Psicológico"
+      "Contemporánea"
     ],
     "subgenres": [
       "GL Thai 🇹🇭",
-      "Queer",
-      "Familia",
-      "Autodescubrimiento"
+      "Familia"
     ],
     "identidades": [
+      "Ice Queen",
       "Femme"
     ],
     "characters": [
       "Empresaria",
-      "Millonaria / Billonaria"
+      "Ejecutiva / Directiva",
+      "Millonaria / Billonaria",
+      "Asistente / Secretaria"
     ],
     "protagonistas": [
       {
         "id": "pmvtyxo2b5hz",
         "nombre": "Masara Sikharathit (Quest)",
         "profesiones": [
-          "Empresaria"
+          "Empresaria",
+          "Ejecutiva / Directiva",
+          "Millonaria / Billonaria"
         ],
-        "identidades": [],
-        "edad": null
+        "identidades": [
+          "Ice Queen"
+        ],
+        "edad": 30
       },
       {
         "id": "pmvtyxo2b164",
         "nombre": "Maritsada Meswermemin (Mar)",
         "profesiones": [
+          "Asistente / Secretaria",
           "Empresaria"
         ],
-        "identidades": [],
-        "edad": null
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 22
       }
     ],
     "dinamicas": [
-      "Femme × Femme",
       "Rich × Poor",
-      "Fría × Cálida",
-      "Caos × Control"
+      "Boss × Employee",
+      "Jefa × Subordinada",
+      "Top × Bottom"
     ],
     "tropes": [
       "Enemies to Lovers",
-      "Forced Proximity",
-      "Hurt/Comfort",
-      "Jealousy Trope",
+      "Revenge Romance",
       "Rich / Poor Romance",
+      "Forced Proximity",
+      "Workplace Romance",
+      "Jealousy Trope",
       "Age Gap",
-      "Revenge Romance"
+      "Hurt/Comfort"
     ],
     "edad": [
       "New Adult (18–24)",
@@ -157299,32 +157360,60 @@
         "region": "Norte de Tailandia",
         "ciudad": null,
         "localidad": null,
-        "lugares": []
+        "lugares": [
+          "Plantación de té Sikharathit con cafetería y mirador",
+          "Mansión Sikharathit",
+          "Casa de la familia Methakhinthar",
+          "Hospital privado",
+          "Templo del velatorio",
+          "Restaurante italiano de un hotel junto al río",
+          "Restaurante-bar con sala VIP",
+          "Centro comercial",
+          "Aeropuerto"
+        ]
       },
       {
         "pais": "China",
         "region": null,
         "ciudad": "Hong Kong",
         "localidad": null,
-        "lugares": []
+        "lugares": [
+          "Hotel junto al puerto Victoria",
+          "Ático de Meilin"
+        ]
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
     "entornos": [
-      "Cafetería",
-      "Campo"
+      "Campo",
+      "Empresa"
     ],
     "idioma_original": null,
     "pais_origen": [
       "Tailandia"
     ],
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Abuso de Poder",
+      "Acoso Sexual",
+      "Consentimiento Dudoso (Dub-Con)",
+      "Contenido Adulto (R18)",
+      "Drogado sin Consentimiento",
+      "Infidelidad",
+      "Juego Patológico",
+      "Manipulación Psicológica",
+      "Matrimonio Forzado",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Relación Tóxica",
+      "Suicidio / Intento de Suicidio",
+      "Violencia sobre Personajes Secundarios"
+    ],
     "spicy": 5,
     "rapidez_romance": 3,
-    "formato": null,
+    "formato": "Único",
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
