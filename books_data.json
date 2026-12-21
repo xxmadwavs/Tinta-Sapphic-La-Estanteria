@@ -159382,32 +159382,43 @@
     "ship": [],
     "genres": [
       "Romance",
+      "Comedia Romántica",
       "Contemporánea",
       "Drama"
     ],
     "subgenres": [
       "GL Thai 🇹🇭",
-      "Queer",
-      "Familia"
+      "Música",
+      "Celebridad",
+      "Familia",
+      "Autodescubrimiento"
     ],
     "identidades": [
-      "Femme"
+      "Femme",
+      "Grumpy",
+      "Lesbiana",
+      "Sunshine"
     ],
     "characters": [
       "Cantante",
-      "Empresaria"
+      "CEO",
+      "Empresaria",
+      "Millonaria / Billonaria"
     ],
     "protagonistas": [
       {
         "id": "pmvwa5f0l32i",
         "nombre": "Wiphavee",
         "profesiones": [
-          "Empresaria"
+          "CEO",
+          "Empresaria",
+          "Millonaria / Billonaria"
         ],
         "identidades": [
-          "Femme"
+          "Femme",
+          "Grumpy"
         ],
-        "edad": null
+        "edad": 39
       },
       {
         "id": "pmvwa5f0lsa4",
@@ -159416,21 +159427,27 @@
           "Cantante"
         ],
         "identidades": [
-          "Femme"
+          "Femme",
+          "Lesbiana",
+          "Sunshine"
         ],
         "edad": 27
       }
     ],
     "dinamicas": [
       "Femme × Femme",
-      "Famosa × Anónima",
-      "Rich × Poor"
+      "Rich × Poor",
+      "Grumpy × Sunshine"
     ],
     "tropes": [
-      "Workplace Romance",
+      "Strangers to Lovers",
+      "Age Gap",
       "Opposites Attract",
+      "Rich / Poor Romance",
       "Forbidden Love",
-      "Only One Bed"
+      "Only One Bed",
+      "Lesbian Awakening",
+      "Jealousy Trope"
     ],
     "edad": [
       "25–39"
@@ -159445,43 +159462,52 @@
         "ciudad": "Bangkok",
         "localidad": null,
         "lugares": [
-          "Residencia familiar de Thitikarn",
-          "Campos de arroz",
+          "Ático de Wiphavee",
           "Sede de Origin Heritage Group",
-          "Eventos culturales",
+          "Mansión Siriworachot",
+          "Restaurante The Origin Heritage",
+          "Feria Lo Mejor de las Cuatro Regiones",
           "Estudios de televisión",
           "Escenarios musicales"
         ]
       },
       {
         "pais": "Tailandia",
-        "region": null,
+        "region": "Provincia de Ayutthaya",
         "ciudad": "Ayutthaya",
         "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Tailandia",
-        "region": null,
-        "ciudad": "Hat Yai",
-        "localidad": null,
-        "lugares": []
+        "lugares": [
+          "Casa de Thitikarn y sus abuelos, con estanque y pabellón",
+          "Campos de arroz",
+          "Segunda sucursal de The Origin Heritage",
+          "Wat Chai y su mercado nocturno",
+          "Estupa de la madre de Thitikarn"
+        ]
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
     "entornos": [
-      "Ciudad"
+      "Ciudad",
+      "Campo"
     ],
     "idioma_original": null,
     "pais_origen": [
       "Tailandia"
     ],
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Abandono",
+      "Acoso Sexual",
+      "Clasismo",
+      "Conflictos Familiares",
+      "Distanciamiento Familiar / Rechazo",
+      "Infidelidad",
+      "Muerte de un Ser Querido"
+    ],
     "spicy": 3,
-    "rapidez_romance": 4,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": "Tiene serie",
     "sagaName": null,
