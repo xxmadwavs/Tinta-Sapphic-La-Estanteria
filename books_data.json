@@ -10224,7 +10224,11 @@
     "spicy": 5,
     "rapidez_romance": 4,
     "formato": "Saga",
-    "adaptacion": "Sin adaptación",
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Be Mine",
+      "estado": "anunciada"
+    },
     "sagaName": "BE MINE",
     "sagaNum": 2,
     "source": "thais",
@@ -10366,7 +10370,11 @@
     "spicy": 5,
     "rapidez_romance": 3,
     "formato": "Saga",
-    "adaptacion": "Sin adaptación",
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Be Mine",
+      "estado": "anunciada"
+    },
     "sagaName": "BE MINE",
     "sagaNum": 1,
     "source": "thais",
@@ -10493,7 +10501,11 @@
     "spicy": 4,
     "rapidez_romance": 3,
     "formato": "Saga",
-    "adaptacion": "Sin adaptación",
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Be Mine",
+      "estado": "anunciada"
+    },
     "sagaName": "BE MINE",
     "sagaNum": 4,
     "source": "thais",
@@ -10629,7 +10641,11 @@
     "spicy": 3,
     "rapidez_romance": 3,
     "formato": "Saga",
-    "adaptacion": "Sin adaptación",
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Be Mine",
+      "estado": "anunciada"
+    },
     "sagaName": "BE MINE",
     "sagaNum": 3,
     "source": "thais",
@@ -22912,7 +22928,21 @@
     "ambientacion": [],
     "spicy": null,
     "formato": "Saga",
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Killing Eve",
+      "estreno": "2018-04-08",
+      "final": "2022-04-10",
+      "dias": [
+        "Domingo"
+      ],
+      "donde": [
+        {
+          "nombre": "Netflix",
+          "url": "https://www.netflix.com"
+        }
+      ]
+    },
     "sagaName": "Killing Eve",
     "sagaNum": 1,
     "source": "spanish",
@@ -26226,7 +26256,21 @@
     "ambientacion": [],
     "spicy": null,
     "formato": "Saga",
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Killing Eve",
+      "estreno": "2018-04-08",
+      "final": "2022-04-10",
+      "dias": [
+        "Domingo"
+      ],
+      "donde": [
+        {
+          "nombre": "Netflix",
+          "url": "https://www.netflix.com"
+        }
+      ]
+    },
     "sagaName": "Killing Eve",
     "sagaNum": 2,
     "source": "other",
@@ -29682,7 +29726,21 @@
     "spicy": 4,
     "rapidez_romance": null,
     "formato": "Saga",
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Killing Eve",
+      "estreno": "2018-04-08",
+      "final": "2022-04-10",
+      "dias": [
+        "Domingo"
+      ],
+      "donde": [
+        {
+          "nombre": "Netflix",
+          "url": "https://www.netflix.com"
+        }
+      ]
+    },
     "sagaName": "Killing Eve",
     "sagaNum": 3,
     "source": "other",
@@ -127713,7 +127771,7 @@
     "pantalla": {
       "titulo": "My Boss: I Love You",
       "estreno": "2026-11-28",
-      "final": "2027-02-13",
+      "final": "2027-01-30",
       "dias": [
         "Sábado"
       ]
@@ -137814,7 +137872,24 @@
     "spicy": 2,
     "rapidez_romance": 3,
     "formato": null,
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "estreno": "2026-09-05",
+      "final": "2026-11-07",
+      "dias": [
+        "Sábado"
+      ],
+      "donde": [
+        {
+          "nombre": "OneD",
+          "url": "https://www.one31.net"
+        },
+        {
+          "nombre": "GagaOOLala",
+          "url": "https://www.gagaoolala.com/en/videos/8842/juliet-and-juliet-2026"
+        }
+      ]
+    },
     "sagaName": null,
     "sagaNum": null,
     "source": "thais",
@@ -139285,7 +139360,17 @@
     "spicy": 3,
     "rapidez_romance": null,
     "formato": "Dúo",
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Khom Khlang 2",
+      "estado": "anunciada",
+      "donde": [
+        {
+          "nombre": "WeTV",
+          "url": "https://wetv.vip"
+        }
+      ]
+    },
     "sagaName": "Formidable Eyes",
     "sagaNum": 2,
     "source": "thais",
@@ -148318,7 +148403,14 @@
     "spicy": 2,
     "rapidez_romance": 4,
     "formato": null,
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "estreno": "2026-11-07",
+      "final": "2027-01-09",
+      "dias": [
+        "Sábado"
+      ]
+    },
     "sagaName": null,
     "sagaNum": null,
     "source": "thais",
@@ -151867,7 +151959,24 @@
     "spicy": 3,
     "rapidez_romance": 4,
     "formato": null,
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "estreno": "2026-11-06",
+      "final": "2026-12-25",
+      "dias": [
+        "Viernes"
+      ],
+      "donde": [
+        {
+          "nombre": "iQIYI",
+          "url": "https://www.iq.com/play/1b2n28jkcb4?sh_pltf=4&lang=en_us"
+        },
+        {
+          "nombre": "CH3+",
+          "url": "https://ch3plus.com/drama/1841"
+        }
+      ]
+    },
     "sagaName": null,
     "sagaNum": null,
     "source": "thais",
@@ -155463,7 +155572,10 @@
     "spicy": 3,
     "rapidez_romance": 4,
     "formato": null,
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "estado": "anunciada"
+    },
     "sagaName": null,
     "sagaNum": null,
     "source": "radar",
@@ -158314,7 +158426,11 @@
     "spicy": 5,
     "rapidez_romance": 3,
     "formato": "Único",
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Beyond You",
+      "estado": "anunciada"
+    },
     "sagaName": null,
     "sagaNum": null,
     "source": "radar",
@@ -160804,7 +160920,11 @@
     "spicy": 3,
     "rapidez_romance": 3,
     "formato": "Saga",
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Tok Truan",
+      "estado": "anunciada"
+    },
     "sagaName": "Formidable Eyes",
     "sagaNum": 3,
     "source": "radar",
@@ -176880,7 +177000,16 @@
     "spicy": 3,
     "rapidez_romance": 4,
     "formato": "Saga",
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "estado": "anunciada",
+      "donde": [
+        {
+          "nombre": "WeTV",
+          "url": "https://wetv.vip"
+        }
+      ]
+    },
     "sagaName": "Four Vipers",
     "sagaNum": 1,
     "source": "radar",
@@ -177775,6 +177904,10 @@
     "rapidez_romance": 3,
     "formato": null,
     "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "My Beautiful Enemy",
+      "estado": "anunciada"
+    },
     "sagaName": null,
     "sagaNum": null,
     "source": "thais",
@@ -178414,7 +178547,16 @@
     "spicy": 5,
     "rapidez_romance": 3,
     "formato": null,
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "estado": "anunciada",
+      "donde": [
+        {
+          "nombre": "WeTV",
+          "url": "https://wetv.vip"
+        }
+      ]
+    },
     "sagaName": null,
     "sagaNum": null,
     "source": "radar",
@@ -179584,7 +179726,11 @@
     "spicy": 3,
     "rapidez_romance": 1,
     "formato": "Único",
-    "adaptacion": null,
+    "adaptacion": "Tiene serie",
+    "pantalla": {
+      "titulo": "Yes Maybe No",
+      "estado": "anunciada"
+    },
     "sagaName": null,
     "sagaNum": null,
     "source": "radar",
