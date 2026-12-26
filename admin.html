@@ -182,6 +182,12 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
 .import-label{padding:4px 12px;border-radius:20px;border:1px solid var(--border2);cursor:pointer;font-size:11.5px;font-family:'Instrument Sans',sans-serif;font-weight:500;background:transparent;color:var(--text);transition:all .15s;white-space:nowrap}
 .import-label:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent2)}
 
+.cp-estado{font-size:11.5px;color:var(--muted);text-align:right;line-height:1.3}
+.cp-estado.mal{color:var(--rose);font-weight:600}
+.cp-aviso{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;border-left:3px solid var(--accent);padding:.6rem 0 .6rem 1rem;margin-bottom:1.1rem;font-size:13.5px;color:var(--text)}
+.cp-aviso span{flex:1 1 260px}
+.cp-aviso small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+@media(max-width:700px){.cp-estado{display:none}.cp-estado.mal{display:block;position:fixed;left:8px;right:8px;bottom:8px;z-index:998;background:var(--surface2);padding:8px 12px;text-align:center}}
 .toast{position:fixed;bottom:2rem;right:2rem;padding:10px 22px;border-radius:20px;font-size:13px;font-weight:600;z-index:999;transform:translateY(80px);opacity:0;transition:all .25s;pointer-events:none}
 .toast.show{transform:translateY(0);opacity:1}
 .toast.success{background:var(--teal);color:var(--bg)}
@@ -661,6 +667,7 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
   <div class="topbar-actions">
     <label class="import-label" for="importFile">⬆ Importar JSON</label>
     <input type="file" id="importFile" accept=".json" onchange="importJSON(this)">
+    <span class="cp-estado" id="cpEstado" role="status"></span>
     <button class="btn teal small" onclick="exportJSON()">⬇ Exportar JSON</button>
     <button class="btn small" onclick="adminLogout()">Salir</button>
     <button class="btn primary small" onclick="openAddModal()">+ Añadir libro</button>
@@ -668,6 +675,7 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
 </nav>
 
 <div class="container" id="mainContainer" style="display:none">
+  <div id="cpAvisos"></div>
   <h1 class="page-title">Panel de <em>administración</em></h1>
   <p class="page-sub">Los libros se guardan en JSON. Los votos y usuarios van a Supabase. Exporta siempre una copia de seguridad.</p>
 
@@ -1505,7 +1513,7 @@ Filadelfia"></textarea></div>
     </div><!-- /modal-body -->
 
     <div class="modal-footer">
-      <button class="btn" onclick="closeModal()">Cancelar</button>
+      <button class="btn" onclick="cpFichaDescartar()">Cancelar</button>
       <button class="btn primary" id="saveBtn" onclick="saveBook()">Guardar libro</button>
     </div>
 
@@ -1805,6 +1813,7 @@ function showMainUI() {
   document.getElementById('mainTopbar').style.display='flex';
   document.getElementById('mainContainer').style.display='';
   setAdminFilter('all');
+  cpArranque();
 }
 
 async function adminLogout(){await sb.auth.signOut();location.reload();}
@@ -1817,9 +1826,146 @@ function loadBooksFromStorage() {
   updateStats();
 }
 
-function saveBooks() {
-  // Books live in memory only - export to JSON to persist
+/* ── COPIA AUTOMÁTICA ──
+   Los libros viven en memoria hasta que se exporta el JSON. Para no perder nada si la pestaña se cuelga o se cierra,
+   cada cambio se copia en este navegador (IndexedDB) y la ficha abierta se guarda mientras se escribe.
+   · Cada carga de la página (o cada importación) usa su propia copia, así que nunca pisa la de otra sesión o pestaña.
+   · No sustituye a exportar: la copia solo existe en este navegador. */
+let cpId=cpNuevoId(), cpCambios=0, cpTimer=null, cpUltima=0, cpFallo=false, cpDbP=null;
+let cpBase=null, cpFichaTimer=null;
+const CP_ESPERA=3000; // las tandas (ISBN, lomos) escriben como mucho cada 3 s; un cambio suelto, al momento
+function cpNuevoId(){ return Date.now()+'_'+Math.random().toString(36).slice(2,7); }
+function cpTxtCambios(n){ return n+(n===1?' cambio':' cambios'); }
+function cpEsc(t){ return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function cpCuando(t){ return new Date(t).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}); }
+function cpDb(){
+  return cpDbP||(cpDbP=new Promise((ok,ko)=>{
+    const r=indexedDB.open('ts_admin_copias',1);
+    r.onupgradeneeded=()=>['meta','libros','fichas'].forEach(n=>r.result.createObjectStore(n));
+    r.onsuccess=()=>ok(r.result); r.onerror=()=>ko(r.error);
+  }));
 }
+// Ejecuta fn con los almacenes en una sola transacción: o se guarda todo o nada
+async function cpTx(modo,fn){
+  const db=await cpDb();
+  return new Promise((ok,ko)=>{
+    const tx=db.transaction(['meta','libros','fichas'],modo); let out;
+    tx.oncomplete=()=>ok(out&&out.result!==undefined?out.result:undefined);
+    tx.onerror=tx.onabort=()=>ko(tx.error);
+    out=fn(n=>tx.objectStore(n));
+  });
+}
+async function cpTodo(nombre){
+  const claves=await cpTx('readonly',a=>a(nombre).getAllKeys()), datos=await cpTx('readonly',a=>a(nombre).getAll());
+  return claves.map((k,i)=>({...datos[i],id:k})).sort((a,b)=>b.t-a.t);
+}
+function cpPinta(){
+  const el=document.getElementById('cpEstado'); if(!el) return;
+  el.classList.toggle('mal',cpFallo);
+  el.textContent=cpFallo?'Sin copia automática: exporta a menudo':cpCambios?cpTxtCambios(cpCambios)+' sin exportar'+(cpUltima?' · copia '+new Date(cpUltima).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'}):''):'';
+}
+function saveBooks(yaMismo){
+  cpCambios++; cpPinta();
+  if(yaMismo) return cpEscribe();
+  if(cpTimer) return;
+  const falta=cpUltima+CP_ESPERA-Date.now();
+  if(falta<=0) cpEscribe(); else cpTimer=setTimeout(cpEscribe,falta);
+}
+async function cpEscribe(){
+  clearTimeout(cpTimer); cpTimer=null; cpUltima=Date.now();
+  const id=cpId, lista=books, cambios=cpCambios; // se fijan aquí: al importar, books pasa a ser otra lista
+  try{
+    await cpTx('readwrite',a=>{ a('libros').put(lista,id); a('meta').put({t:Date.now(),n:lista.length,cambios},id); });
+    cpFallo=false;
+  }catch(e){ cpFallo=true; console.warn('[copia]',e); }
+  cpPinta();
+  return !cpFallo;
+}
+function cpBorra(id){ return cpTx('readwrite',a=>{ a('libros').delete(id); a('meta').delete(id); }).catch(()=>{}); }
+function cpExportado(){ clearTimeout(cpTimer); cpTimer=null; cpCambios=0; cpBorra(cpId); cpPinta(); }
+// Al importar: la copia de lo que había (si tenía cambios) se queda guardada y se empieza otra
+function cpNuevaSesion(){
+  const habia=cpCambios; if(cpTimer) cpEscribe();
+  cpId=cpNuevoId(); cpCambios=0; cpUltima=0; cpPinta(); if(habia) setTimeout(cpAvisos,400);
+}
+
+/* Ficha abierta */
+function cpCampos(){ return [...document.querySelectorAll('#bookModal input[id^="f"]:not([type=file]),#bookModal textarea[id],#bookModal select[id^="f"]')]; }
+function cpFichaEstado(){
+  const campos={}; cpCampos().forEach(e=>campos[e.id]=e.type==='checkbox'?e.checked:e.value);
+  return {campos,sel,authors,editions,ubicDraft,protDraft,pantDias,pantDonde};
+}
+function cpHuella(){ return JSON.stringify(cpFichaEstado(),(k,v)=>k==='open'?undefined:v); } // abrir o plegar no es un cambio
+function cpFichaAbierta(){ clearTimeout(cpFichaTimer); cpBase=cpHuella(); }
+function cpFichaSucia(){ return cpBase!==null&&document.getElementById('bookModal').classList.contains('open')&&cpHuella()!==cpBase; }
+function cpFichaCopia(){
+  clearTimeout(cpFichaTimer);
+  if(!cpFichaSucia()) return Promise.resolve(false);
+  const id=cpFichaId, d={t:Date.now(),editingId,titulo:document.getElementById('fTitle').value.trim(),estado:cpFichaEstado()};
+  return cpTx('readwrite',a=>{ a('fichas').put(d,id); }).then(()=>true).catch(e=>{ cpFallo=true; cpPinta(); console.warn('[copia ficha]',e); return false; });
+}
+let cpFichaId=cpNuevoId();
+function cpFichaBorra(id){ return cpTx('readwrite',a=>{ a('fichas').delete(id); }).catch(()=>{}); }
+// La copia de la ficha se borra solo cuando el libro ya está en la copia general
+function cpFichaGuardada(escrito){ const id=cpFichaId; clearTimeout(cpFichaTimer); cpBase=null; cpFichaId=cpNuevoId(); Promise.resolve(escrito).then(ok=>{ if(ok!==false) cpFichaBorra(id); }); }
+function cpFichaDescartar(){ // botón Cancelar: aquí sí se tira lo escrito
+  if(cpFichaSucia()&&!confirm('Hay cambios sin guardar en esta ficha. ¿Descartarlos?')) return;
+  cpFichaGuardada(); closeModal();
+}
+// ✕, Escape o clic fuera: si había algo escrito no se pierde, queda para retomarlo
+function cpAlCerrarFicha(){
+  if(cpFichaSucia()) cpFichaCopia().then(ok=>{ if(ok){ cpAvisos(); showToast('Ficha sin guardar: la tienes arriba para retomarla','warn'); } });
+  cpBase=null; cpFichaId=cpNuevoId();
+}
+
+/* Avisos de recuperación */
+async function cpArranque(){
+  try{ await cpAvisos(); }catch(e){ cpFallo=true; cpPinta(); console.warn('[copia]',e); }
+}
+async function cpAvisos(){
+  const box=document.getElementById('cpAvisos'); if(!box) return;
+  const metas=(await cpTodo('meta')).filter(m=>m.id!==cpId), fichas=(await cpTodo('fichas')).filter(f=>f.id!==cpFichaId);
+  metas.splice(3).forEach(m=>cpBorra(m.id)); fichas.splice(5).forEach(f=>cpFichaBorra(f.id)); // solo las más recientes
+  box.innerHTML=metas.map(m=>`<div class="cp-aviso"><span>Hay trabajo sin exportar del ${cpCuando(m.t)}<small>${cpTxtCambios(m.cambios)} · ${m.n} libros</small></span>
+      <button class="btn primary small" onclick="cpRecuperar('${m.id}')">Recuperar</button><button class="btn small" onclick="cpDescartar('${m.id}')">Descartar</button></div>`).join('')
+    +fichas.map(f=>`<div class="cp-aviso"><span>Ficha a medias: ${cpEsc(f.titulo||'sin título')}<small>${f.editingId?'Editando un libro':'Libro nuevo'} · ${cpCuando(f.t)}</small></span>
+      <button class="btn primary small" onclick="cpRetomar('${f.id}')">Seguir con ella</button><button class="btn small" onclick="cpFichaBorra('${f.id}').then(cpAvisos)">Descartar</button></div>`).join('');
+}
+async function cpRecuperar(id){
+  if(cpCambios&&!confirm('Tienes '+cpTxtCambios(cpCambios)+' sin exportar ahora mismo. Se guardará una copia y verás la que recuperas. ¿Seguir?')) return;
+  const datos=await cpTx('readonly',a=>a('libros').get(id)), meta=await cpTx('readonly',a=>a('meta').get(id));
+  if(!Array.isArray(datos)||!meta){ showToast('No se ha podido leer esa copia','error'); return; }
+  cpNuevaSesion();
+  books=datos; radarAplicarLlegadas();
+  cpCambios=meta.cambios; await cpEscribe(); if(!cpFallo) await cpBorra(id); // la vieja solo se borra cuando la nueva ya está escrita
+  renderBookList(); updateStats(); cpAvisos();
+  showToast(books.length+' libros recuperados ✓ — recuerda exportar el JSON');
+}
+async function cpDescartar(id){
+  if(!confirm('¿Descartar esa copia? No se podrá recuperar.')) return;
+  await cpBorra(id); cpAvisos();
+}
+async function cpRetomar(id){
+  if(!books.length){ showToast('Primero recupera tu trabajo o importa el JSON; después sigue con la ficha','error'); return; }
+  const f=await cpTx('readonly',a=>a('fichas').get(id)); if(!f){ cpAvisos(); return; }
+  const existe=f.editingId&&books.some(b=>b.id===f.editingId);
+  if(f.editingId&&!existe&&!confirm('Ese libro ya no está en el catálogo cargado. ¿Abrir la ficha como libro nuevo?')) return;
+  if(existe) openEditModal(f.editingId); else openAddModal();
+  const e=f.estado;
+  sel=e.sel; authors=e.authors; editions=e.editions; ubicDraft=e.ubicDraft; protDraft=e.protDraft; pantDias=e.pantDias; pantDonde=e.pantDonde;
+  setSource(sel.source);
+  cpCampos().forEach(c=>{ if(!(c.id in e.campos)) return; if(c.type==='checkbox'){ c.checked=e.campos[c.id]; c.dispatchEvent(new Event('change')); } else c.value=e.campos[c.id]; });
+  updateSagaSection(); previewCover(e.campos.fCover||''); checkDuplicate(e.campos.fTitle||'');
+  renderRecChips(); renderAuthorPills(); renderAllChips(); renderUbicaciones(); renderProtagonistas(); renderEditions(); renderPantDonde(); renderPantallaRow(); updateFoldSummaries();
+  cpFichaId=id; cpAvisos(); // sigue escribiendo sobre la misma copia
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  const m=document.getElementById('bookModal');
+  const prog=()=>{ clearTimeout(cpFichaTimer); cpFichaTimer=setTimeout(cpFichaCopia,800); };
+  ['input','change','click'].forEach(ev=>m.addEventListener(ev,prog));
+});
+document.addEventListener('visibilitychange',()=>{ if(document.hidden){ cpFichaCopia(); if(cpTimer) cpEscribe(); } });
+window.addEventListener('beforeunload',e=>{ if(cpCambios||cpFichaSucia()){ e.preventDefault(); e.returnValue=''; } });
 
 let adminRatingsMap = {};
 let adminTop10Source = 'other';
@@ -2104,6 +2250,7 @@ function openAddModal() {
     const ai=document.getElementById('authorInput');
     if(ai) ai.value='';
   },100);
+  cpFichaAbierta();
 }
 
 function openEditModal(id) {
@@ -2195,6 +2342,7 @@ function openEditModal(id) {
   document.body.style.overflow='hidden';
   applyDefaultFolds(false);
   updateFoldSummaries();
+  cpFichaAbierta();
 }
 
 /* ── Chips con los valores ya usados en otros libros (Canal / Mis Recomendaciones) ──
@@ -2274,6 +2422,9 @@ function clearForm() {
 function normTitle(s){
   return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9\s]/gi,'').toLowerCase().trim();
 }
+// Los títulos del catálogo se normalizan una sola vez (antes, los 1.800 en cada letra que se escribía)
+const _normTitles=new Map();
+function normTitleCache(t){ let n=_normTitles.get(t); if(n===undefined){ n=normTitle(t); _normTitles.set(t,n); } return n; }
 function checkDuplicate(val){
   const warn  = document.getElementById('dupWarning');
   const ok    = document.getElementById('dupOk');
@@ -2283,12 +2434,12 @@ function checkDuplicate(val){
 
   const matches = books.filter(b=>{
     if(editingId && b.id===editingId) return false; // skip self when editing
-    const bt=normTitle(b.title);
+    const bt=normTitleCache(b.title);
     // exact match or one contains the other (min 4 chars) or high overlap
     return bt===query
       || (query.length>=4 && bt.includes(query))
       || (query.length>=4 && query.includes(bt))
-      || levenshtein(bt,query)<=2;
+      || (Math.abs(bt.length-query.length)<=2 && levenshtein(bt,query)<=2); // si la longitud difiere en más de 2, la distancia también
   });
 
   if(matches.length){
@@ -2313,7 +2464,7 @@ function levenshtein(a,b){
   return dp[a.length][b.length];
 }
 
-function closeModal(){document.getElementById('bookModal').classList.remove('open');document.body.style.overflow='';hideAuthorSuggestions(true);}
+function closeModal(){cpAlCerrarFicha();document.getElementById('bookModal').classList.remove('open');document.body.style.overflow='';hideAuthorSuggestions(true);}
 
 /* ── JUMP NAV ── */
 function openFold(id){
@@ -3098,6 +3249,7 @@ function saveBook() {
     books.push(bookData);
   }
 
+  cpFichaGuardada(saveBooks(true));
   closeModal();
   renderBookList();
   updateStats();
@@ -3107,6 +3259,7 @@ function saveBook() {
 function deleteBook(id){
   if(!confirm('¿Borrar este libro del catálogo?')) return;
   books=books.filter(b=>b.id!==id);
+  saveBooks();
   renderBookList();
   updateStats();
   showToast('Libro eliminado — recuerda exportar el JSON');
@@ -3120,12 +3273,14 @@ function exportJSON(){
   a.href=URL.createObjectURL(blob);
   a.download='books_data.json';
   a.click();
+  cpExportado();
   showToast('JSON exportado ✓ — súbelo junto al index.html');
 }
 
 async function importJSON(input){
   const file=input.files[0];
   if(!file) return;
+  if(cpCambios&&!confirm('Tienes '+cpTxtCambios(cpCambios)+' sin exportar. Si importas otro archivo dejarás de verlos aquí (se guarda una copia que podrás recuperar). ¿Importar?')){ input.value=''; return; }
   let data;
   try{
     const text=await file.text();
@@ -3150,6 +3305,7 @@ async function importJSON(input){
     return b;
   });
 
+  cpNuevaSesion();
   books=data;
   const llegados=radarAplicarLlegadas();
   renderBookList();
@@ -5252,6 +5408,7 @@ function removeFromSafi(id){
   b.safi_categories=[];
   renderSafiAdmin();
   updateStats();
+  saveBooks();
   showToast('Quitado de las SafiClub');
 }
 
@@ -5299,6 +5456,7 @@ function removeFromThai(id){
   b.thai_categories=[];
   renderThaiAdmin();
   updateStats();
+  saveBooks();
   showToast('Quitado del Thai Club');
 }
 
@@ -5327,6 +5485,7 @@ function removeFromCanal(id){
   if(!b) return;
   b.canal_rec=false; b.canal_month=null;
   renderCanalAdmin(); updateStats();
+  saveBooks();
   showToast('Quitado de Recomendaciones del Canal');
 }
 
@@ -5355,6 +5514,7 @@ function removeFromMyrec(id){
   if(!b) return;
   b.my_rec=false; b.my_rec_categories=[];
   renderMyrecAdmin(); updateStats();
+  saveBooks();
   showToast('Quitado de Mis Recomendaciones');
 }
 
@@ -5507,7 +5667,7 @@ async function tagReportResolver(i,quitar){
   const err=await sbCambia(sb.from('tag_reports').delete().eq('book_id',f.book_id).eq('tag_type',f.tag_type).eq('tag_value',f.tag_value));
   if(err){ showToast((quitar?'Etiqueta quitada del libro, pero no se han borrado las propuestas: ':'No se han borrado las propuestas: ')+err,'error'); }
   else showToast(quitar?`«${val}» quitada de «${b?b.title:''}» ✓ — exporta el JSON para guardarlo`:'Propuestas borradas ✓');
-  if(quitar){ try{ renderBookList(); updateStats(); }catch(e){} }
+  if(quitar){ if(b) saveBooks(); try{ renderBookList(); updateStats(); }catch(e){} }
   tagReportsData=tagReportsData.filter(r=>!(r.book_id===f.book_id&&r.tag_type===f.tag_type&&r.tag_value===f.tag_value)||err);
   renderTagReports();
 }
@@ -6499,6 +6659,7 @@ function ixApply(b,c){
   if(free.length===1) free[0].isbn=c.isbn;
   else b.editions.push({lang:c.lang,store:'',url:'',isbn:c.isbn});
   b.isbn=isbnPrincipal(b.editions,b.isbn||null);
+  saveBooks();
 }
 
 async function ixRunBatch(){
@@ -6559,7 +6720,7 @@ function ixAddAuto(b,c){
 function ixAutoCountRefresh(){ document.getElementById('ixAutoCount').textContent=document.getElementById('ixAuto').children.length; }
 function ixUndoBook(id,row){
   const b=books.find(x=>x.id===id), snap=ixUndo.get(id); if(!b||!snap) return;
-  const s=JSON.parse(snap); b.isbn=s.isbn; b.editions=s.editions; ixUndo.delete(id);
+  const s=JSON.parse(snap); b.isbn=s.isbn; b.editions=s.editions; ixUndo.delete(id); saveBooks();
   ixMark(id,'descartado'); row.remove(); renderBookList(); ixRefreshCount();
   ixAutoCountRefresh();
   if(!document.getElementById('ixAuto').children.length) document.getElementById('ixAutoWrap').style.display='none';
@@ -6651,7 +6812,7 @@ async function lcRun(){
   const worker=async()=>{
     while(!lcStop&&i<queue.length){
       const b=queue[i++];
-      try{ b.spine_color=await lcColorForBook(b,useProxy); ok++;
+      try{ b.spine_color=await lcColorForBook(b,useProxy); ok++; saveBooks();
         const sw=document.createElement('span'); sw.style.background=b.spine_color; sw.title=b.title+' · '+b.spine_color; prev.appendChild(sw);
         if(prev.children.length>120) prev.firstChild.remove();
       }catch(e){ ko++;
