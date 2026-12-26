@@ -18507,35 +18507,117 @@
     "synopsis": "Erica Ryan regresa a casa desde Londres tras un desastroso viaje de negocios. Abby Hayes, de espíritu libre, vuela a Nueva York para visitar a su madre antes de emprender de nuevo el vuelo. Ambas acaban en Gander, Canadá, cuando su vuelo es desviado a causa del 11 de septiembre. Durante noventa y seis horas comparten una montaña rusa de emociones y se sienten atraídas la una por la otra. ¿Sobrevivirá su incipiente conexión a la vida cotidiana cuando regresen a casa?",
     "pages": 272,
     "isbn": "9781932859843",
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Drama",
-      "Romance"
+      "Romance",
+      "Contemporánea"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Familia",
+      "Queer",
+      "Crimen"
+    ],
     "identidades": [
       "Grumpy",
       "Sunshine",
       "Femme"
     ],
-    "characters": [],
+    "characters": [
+      "Científica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rlajy3qd",
+        "nombre": "Erica Ryan",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 32
+      },
+      {
+        "id": "pmy4rlajyy76",
+        "nombre": "Abby Hayes",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
     "dinamicas": [
       "Grumpy × Sunshine",
-      "Femme × Femme"
+      "Femme × Femme",
+      "Fría × Cálida"
     ],
     "tropes": [
-      "Forced Proximity"
+      "Forced Proximity",
+      "One Night Stand → More",
+      "Only One Bed",
+      "Opposites Attract",
+      "Strangers to Lovers",
+      "Hurt/Comfort"
     ],
-    "edad": [],
+    "edad": [
+      "25–39"
+    ],
     "pais_cultura": [
       "Canadá"
     ],
+    "ubicaciones": [
+      {
+        "pais": "Canadá",
+        "region": "Terranova y Labrador",
+        "ciudad": "Gander",
+        "localidad": null,
+        "lugares": [
+          "Aeropuerto Internacional de Gander",
+          "Club de Leones de Gander",
+          "Casa de Tim",
+          "Sótano de la casa de los MacDougal",
+          "Habitación compartida",
+          "Instituto de Gander",
+          "Hotel Gander",
+          "Tomcats Bar and Grill",
+          "Zona Cero (World Trade Center)",
+          "Laboratorios farmacéuticos de Nueva York",
+          "Hotel donde se aloja Erica durante su trabajo de investigación"
+        ]
+      }
+    ],
+    "epoca": "Principios de los 2000",
+    "periodo": "2001",
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Viaje",
+      "Ciudad",
+      "Campo",
+      "Oficina",
+      "Empresa",
+      "Instituto"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
-    "spicy": 1,
+    "content_warnings": [
+      "Alcohol",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Terrorismo"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
     "formato": "Único",
     "adaptacion": "Sin adaptación",
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -18546,15 +18628,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
-    "spine_color": "#ed1142",
-    "ubicaciones": null
+    "spine_color": "#ed1142"
   },
   {
     "id": "b_1777673052155_olyjo",
@@ -21135,37 +21216,107 @@
     "authors": [
       "Malinda Lo"
     ],
-    "year": 2009,
+    "year": 2010,
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1286563960i/6472451.jpg",
     "synopsis": "La Cenicienta contada de nuevo\n\nTras la muerte de su padre, Ash queda a merced de su cruel madrastra y solo encuentra consuelo en los cuentos de hadas que le narraba su madre. Cuando conoce a Sidhean, un hada oscura y peligrosa, cree que su sueño de escapar podría hacerse realidad.\n\nPero entonces aparece Kaisa, la Cazadora del Rey, y con ella un vínculo que despierta en Ash el deseo de vivir y de amar. Ahora deberá elegir entre la promesa de un mundo de fantasía… o el amor verdadero.",
     "pages": 264,
-    "isbn": "9780316040099",
+    "isbn": "9780316040105",
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Fantasía",
       "Fantasía Urbana",
       "Romance",
-      "YA"
+      "YA",
+      "Drama"
     ],
     "subgenres": [
-      "Bisexual"
+      "Bisexual",
+      "Autodescubrimiento",
+      "Magia",
+      "Familia",
+      "Deporte",
+      "Coming of Age"
     ],
     "identidades": [
-      "Bisexual"
+      "Bisexual",
+      "Femme",
+      "Lesbiana"
     ],
-    "characters": [],
+    "characters": [
+      "Empleada",
+      "Cazadora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s4md87fx",
+        "nombre": "Aisling, conocida como Ash",
+        "profesiones": [
+          "Empleada"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 17
+      },
+      {
+        "id": "pmy4s4md8k3g",
+        "nombre": "Kaisa",
+        "profesiones": [
+          "Cazadora"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": null
+      }
+    ],
     "dinamicas": [],
     "tropes": [
-      "Love Triangle"
+      "Love Triangle",
+      "Strangers to Lovers"
     ],
-    "edad": [],
-    "pais_cultura": [],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Mundo fantástico"
+    ],
+    "ubicaciones": [],
+    "epoca": "Histórica",
+    "periodo": null,
+    "tipo_mundo": "Fantasía",
+    "entornos": [
+      "Campo",
+      "Palacio",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
-    "spicy": 1,
+    "content_warnings": [
+      "Abuso Emocional / Gaslighting",
+      "Abuso Infantil",
+      "Conflictos Familiares",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Maltrato Físico",
+      "Manipulación Psicológica",
+      "Secuestro / Cautiverio",
+      "Trauma Mental",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 0,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -21176,15 +21327,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
-    "spine_color": "#060707",
-    "ubicaciones": null
+    "spine_color": "#060707"
   },
   {
     "id": "b_1777801674135_vzf9m",
@@ -26010,7 +26160,7 @@
   },
   {
     "id": "b_1778011410242_p9ql5",
-    "title": "The Boss of Her",
+    "title": "The Boss of Her (El jefe de ella: Novelas románticas de oficina)",
     "authors": [
       "Julie Cannon",
       "Aurora Rey",
@@ -26020,27 +26170,182 @@
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1520356314i/39027065.jpg",
     "synopsis": "Tres novelas románticas de oficinas, tres escritoras talentosas, tres historias irresistibles.\n\nEn For Your Eyes Only de Julie Cannon, la ejecutiva Riley Stephenson descubre que su nueva empleada es la stripper de la que se enamoró en secreto.\n\nEn Abogado Principal de Aurora Rey, Elisa González ve cómo su tranquila carrera cambia cuando debe trabajar con Parker Jones, la poderosa abogada que siempre fue su amor platónico.\n\nEn Opportunity of a Lifetime de M. Ullrich, la entusiasta asistente Luca Garner choca con su jefa, la distante Stephanie Austin… hasta que la atracción derrite el hielo.",
     "pages": 258,
-    "isbn": "9781635551457",
+    "isbn": "9781635551358",
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Comedia Romántica"
     ],
-    "subgenres": [],
-    "identidades": [],
+    "subgenres": [
+      "Familia",
+      "Autodescubrimiento",
+      "Deporte",
+      "Música",
+      "Navidad"
+    ],
+    "identidades": [
+      "Femme",
+      "Masc",
+      "Butch"
+    ],
     "characters": [
-      "Abogada"
+      "Abogada",
+      "Bailarina",
+      "Escort / Trabajadora sexual",
+      "Contable / Financiera"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmy4s7pyoh8g",
+        "nombre": "Elisa González",
+        "profesiones": [
+          "Abogada"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmy4s7pyoaj7",
+        "nombre": "Parker Jones",
+        "profesiones": [
+          "Abogada"
+        ],
+        "identidades": [
+          "Masc"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmy4s7pyoea9",
+        "nombre": "Riley Stephenson",
+        "profesiones": [
+          "Contable / Financiera"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 50
+      },
+      {
+        "id": "pmy4s7pyo3kw",
+        "nombre": "Dana Mason",
+        "profesiones": [
+          "Contable / Financiera"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": 24
+      },
+      {
+        "id": "pmy4s7pyotd9",
+        "nombre": "Luca Garner",
+        "profesiones": [
+          "Contable / Financiera"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 26
+      },
+      {
+        "id": "pmy4s7pyoy95",
+        "nombre": "Stephanie Austin",
+        "profesiones": [
+          "Contable / Financiera"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 37
+      }
+    ],
+    "dinamicas": [
+      "Boss × Employee",
+      "Masc × Femme",
+      "Butch × Femme",
+      "Femme × Femme"
+    ],
     "tropes": [
       "Age Gap",
-      "Workplace Romance"
+      "Workplace Romance",
+      "Strangers to Lovers",
+      "Opposites Attract"
+    ],
+    "edad": [
+      "25–39",
+      "+40",
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Lead Counsel: Luisiana",
+        "ciudad": "Lead Counsel",
+        "localidad": null,
+        "lugares": [
+          "Lead Counsel: Tulane University",
+          "Bufete Blanchard & Breaux",
+          "Estudio de yoga de Elisa",
+          "Casa de la madre de Parker",
+          "Apartamento temporal de Parker",
+          "Restaurante Marcello's",
+          "Tranvía de Nueva Orleans",
+          "Domicilio familiar de Parker. For Your Eyes Only: Allied Performance",
+          "Domicilio de Ann",
+          "Habitaciones de hotel donde Dana realiza actuaciones privadas",
+          "Oficinas y salas de reuniones de Allied",
+          "Tienda de dulces donde trabajó Dana",
+          "Gimnasio y pistas de baloncesto. La oportunidad de su vida: LGR Financial",
+          "Despacho de Stephanie",
+          "Mesa de trabajo de Luca",
+          "Campus corporativo de Princeton",
+          "Bar lésbico Dollhouse en Morristown",
+          "Casa familiar de Stephanie",
+          "Domicilio de Luca",
+          "Bar y pista de baile de la boda del epílogo"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Empresa",
+      "Ciudad",
+      "Restaurante",
+      "Viaje"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": [
+      "Estados Unidos"
     ],
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Alcohol",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Contenido Adulto (R18)",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -26049,11 +26354,16 @@
         "isbn": "9781635551457"
       }
     ],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
-    "spine_color": "#dad0d3",
-    "ubicaciones": null
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#dad0d3"
   },
   {
     "id": "b_1778011436220_i24pa",
@@ -26968,45 +27278,162 @@
     "synopsis": "Serena Vanderen, presidenta de V.A.M.P. Global, lleva una doble vida: publicista de día, asesina y científica de noche al servicio de un poderoso cliente farmacéutico. Desde que perdió a su novia hace treinta años, ha enterrado su dolor tras una fachada de control… hasta que Katerina Davenport aparece en una de sus galas.\n\nLa atracción entre ambas es inmediata, pero el deseo trae consigo riesgos: secretos mortales, una verdad imposible de ocultar y el peligro de enamorarse de un vampiro. ¿Podrá Katerina aceptar lo que Serena es, o su amor quedará condenado a la oscuridad?",
     "pages": 508,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Paranormal",
+      "Acción",
+      "Drama",
+      "Contemporánea"
     ],
     "subgenres": [
       "BDSM",
       "Erótica",
-      "Bisexual"
+      "Bisexual",
+      "Queer",
+      "Sobrenatural",
+      "Autodescubrimiento",
+      "Crimen",
+      "Familia",
+      "Celebridad"
     ],
     "identidades": [
-      "Bisexual"
+      "Bisexual",
+      "Femme",
+      "Lesbiana"
     ],
     "characters": [
-      "Vampira"
+      "Vampira",
+      "CEO",
+      "Modelo"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s5uzp9c7",
+        "nombre": "Serena Vanderen",
+        "profesiones": [
+          "CEO"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 800
+      },
+      {
+        "id": "pmy4s5uzp7i7",
+        "nombre": "Katerina Davenport",
+        "profesiones": [
+          "Modelo"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 29
+      }
     ],
     "dinamicas": [
       "Boss × Employee",
-      "Jefa × Subordinada"
+      "Jefa × Subordinada",
+      "Femme × Femme",
+      "Vampira × Humana"
     ],
     "tropes": [
-      "Second Chance Romance"
+      "Second Chance Romance",
+      "Lesbian Awakening",
+      "Hurt/Comfort",
+      "Forced Proximity",
+      "Sex Toys / Juguetes Sexuales",
+      "Only One Bed",
+      "Workplace Romance"
+    ],
+    "edad": [
+      "Inmortal (+100)",
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Nueva York",
+        "ciudad": "Nueva York",
+        "localidad": null,
+        "lugares": [
+          "Ático de Serena en Manhattan",
+          "Estudio fotográfico de Katerina en la calle 27",
+          "Restaurante Gaspard's en Spring Street",
+          "Laboratorio de investigación de V.A.M.P",
+          "Sede de Asteria",
+          "Hotel Langston en Pasadena",
+          "Casa de los padres de Katerina en Old Greenwich",
+          "Apartamentos de Serena",
+          "Distintos restaurantes"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista con elementos sobrenaturales",
+    "entornos": [
+      "Empresa",
+      "Ciudad",
+      "Viaje",
+      "Hospital",
+      "Mundo criminal",
+      "Restaurante"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
     ],
     "ambientacion": [],
+    "content_warnings": [
+      "Abandono",
+      "Abuso de Poder",
+      "Abuso Emocional / Gaslighting",
+      "Abuso Sexual",
+      "Acoso / Hostigamiento",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Drogado sin Consentimiento",
+      "Drogas / Consumo de Sustancias",
+      "Enfermedad Terminal",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Manipulación Psicológica",
+      "Maltrato Físico",
+      "Secuestro / Cautiverio",
+      "Sin Consentimiento (Non-Con)",
+      "Trauma Mental",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
     "spicy": 5,
+    "rapidez_romance": 4,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "V.A.M.P.",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#170201",
-    "ubicaciones": null
+    "spine_color": "#170201"
   },
   {
     "id": "b_1778225055873_c7i0u",
@@ -27019,35 +27446,148 @@
     "synopsis": "Un secreto familiar sacude los cimientos de Katerina Davenport y amenaza con destruir todo lo que creía real. Enamorarse de Serena Vanderen, una vampiresa de 800 años, fue lo sencillo; lo difícil es sobrevivir a las consecuencias del mundo vampírico y a la lucha interna por no perder su esencia.\n\nMientras las ansias de sangre ponen a prueba a Katerina, Serena deberá protegerla de sí misma y de la implacable familia Hapsbergen. ¿Podrá evitar que la mujer que ama se convierta en una asesina imparable?\n\nBorn, el segundo libro de la serie V.A.M.P., continúa el romance apasionado y la batalla de Serena y Katerina por el amor y la familia.",
     "pages": 348,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Paranormal",
+      "Acción",
+      "Drama",
+      "Misterio",
+      "Contemporánea"
     ],
     "subgenres": [
       "BDSM",
-      "Erótica"
+      "Erótica",
+      "Sobrenatural",
+      "Familia",
+      "Crimen",
+      "Autodescubrimiento",
+      "Queer"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
-      "Vampira"
+      "Vampira",
+      "CEO",
+      "Fotógrafa"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmy4s68gtz5n",
+        "nombre": "Serena Vanderen",
+        "profesiones": [
+          "CEO"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 800
+      },
+      {
+        "id": "pmy4s68gtz2a",
+        "nombre": "Katerina Davenport",
+        "profesiones": [
+          "Fotógrafa"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Vampira × Humana"
+    ],
     "tropes": [
-      "Second Chance Romance"
+      "Second Chance Romance",
+      "Hurt/Comfort",
+      "Sex Toys / Juguetes Sexuales",
+      "Workplace Romance"
     ],
+    "edad": [
+      "Inmortal (+100)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Connecticut",
+        "ciudad": "Westport",
+        "localidad": null,
+        "lugares": [
+          "Mansión Vanderen en Westport",
+          "Ático de Serena en Nueva York",
+          "Sede de V.A.M.P. Global",
+          "Laboratorio de V.A.M.P",
+          "Instalaciones de Asteria",
+          "Casa de Drew",
+          "Cynthia en Old Greenwich",
+          "Galería Dall",
+          "Sótano oculto de la galería",
+          "Invernadero de la mansión",
+          "Mausoleo familiar",
+          "Habitación del pánico",
+          "Casa de huéspedes de la propiedad",
+          "Restaurante Augie's en la Sexta Avenida",
+          "Hotel de Brooke en la Quinta Avenida",
+          "Armería del Sexagésimo Noveno Regimiento"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista con elementos sobrenaturales",
+    "entornos": [
+      "Empresa",
+      "Oficina",
+      "Ciudad",
+      "Campo",
+      "Viaje",
+      "Restaurante"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
+    "content_warnings": [
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Enfermedad Terminal",
+      "Maltrato Físico",
+      "Maltrato / Muerte de Animal",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Trauma Mental",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
     "spicy": 5,
+    "rapidez_romance": null,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "V.A.M.P.",
     "sagaNum": 2,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
-    "spine_color": "#100705",
-    "ubicaciones": null
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#100705"
   },
   {
     "id": "b_1778225103994_rdekw",
@@ -27060,35 +27600,145 @@
     "synopsis": "Un legado en peligro. Una familia secreta. Un destino imposible de ignorar.\n\nKaterina jamás pensó en ser la heroína de un linaje vampírico, pero con el regreso de su madre y la amenaza del clan Hapsbergen, deberá reclamar su lugar como líder de la Familia Elder Dallenbach o arriesgarse a perderlo todo.\n\nY cuando Serena cae en manos de sus enemigos mortales, Katerina tendrá que dominar su nueva fuerza a contrarreloj… o arriesgarse a perder al amor de su vida.",
     "pages": 290,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Paranormal",
+      "Drama"
     ],
     "subgenres": [
       "BDSM",
-      "Erótica"
+      "Erótica",
+      "Familia",
+      "Autodescubrimiento",
+      "Crimen",
+      "Magia"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
-      "Vampira"
+      "Vampira",
+      "Empresaria",
+      "Fotógrafa"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmy4rr39rl11",
+        "nombre": "Serena Vanderen",
+        "profesiones": [
+          "Empresaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmy4rr39rf1u",
+        "nombre": "Katerina Dallenbach",
+        "profesiones": [
+          "Fotógrafa"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Veterana × Novata",
+      "Protectora × Delicada"
+    ],
     "tropes": [
-      "Second Chance Romance"
+      "Second Chance Romance",
+      "Soulmates",
+      "Sex Toys / Juguetes Sexuales"
     ],
+    "edad": [],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Connecticut",
+        "ciudad": "Westport",
+        "localidad": null,
+        "lugares": [
+          "Mansión de Serena en Westport",
+          "Biblioteca de la mansión",
+          "Habitaciones privadas de Serena",
+          "Casa de invitados",
+          "Invernadero",
+          "Salón de baile",
+          "Casa de los padres de Katerina en Old Greenwich",
+          "Instalaciones de Zenniger en Shadexvale",
+          "Campus empresarial",
+          "Laboratorios de investigación",
+          "Salas de fabricación clínica y comercial",
+          "Instalaciones médicas y habitaciones de pacientes",
+          "Granja donde se encuentra Rosa",
+          "Caverna de Pensilvania utilizada",
+          "Prisión de cristal donde retienen a Serena y María",
+          "Casa de los Davenport",
+          "Laboratorios de investigación de Serena",
+          "Instalaciones de Asteria",
+          "Casa y castillo histórico de los Dallenbach en Viena"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista con elementos sobrenaturales",
+    "entornos": [
+      "Ciudad",
+      "Empresa",
+      "Oficina",
+      "Hospital",
+      "Campo"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
     "ambientacion": [],
-    "spicy": 5,
+    "content_warnings": [
+      "Abuso de Poder",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Enfermedad Terminal",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Maltrato Físico",
+      "Secuestro / Cautiverio",
+      "Sobredosis",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 4,
+    "rapidez_romance": null,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "V.A.M.P.",
     "sagaNum": 3,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
-    "spine_color": "#060303",
-    "ubicaciones": null
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#060303"
   },
   {
     "id": "b_1778225150051_fzf8p",
@@ -27101,35 +27751,153 @@
     "synopsis": "Con su boda en suspenso, un puesto en el consejo aún por reclamar y un ejército de vampiros en su puerta, ¿podrá Katerina cumplir su misión de encontrar algo antiguo, salvar a su futura esposa de la muerte y superar sus miedos a convertirse en una líder vampírica?\n\nEl desamor pasa factura y vivir para la eternidad lo lleva consigo para siempre. ¿Podrá Serena ver cómo el amor de su vida se enfrenta a la muerte a diario, luchar contra una malvada amenaza vampírica y aprender a dejar atrás sus preocupaciones pasadas para centrarse en un futuro juntos que puede o no ser?",
     "pages": 390,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Acción",
+      "Drama",
+      "Paranormal",
+      "Contemporánea",
+      "Misterio"
     ],
     "subgenres": [
       "BDSM",
-      "Erótica"
+      "Erótica",
+      "Sobrenatural",
+      "Familia",
+      "Crimen",
+      "Autodescubrimiento",
+      "Queer"
     ],
-    "identidades": [],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
-      "Vampira"
+      "Vampira",
+      "CEO",
+      "Fotógrafa"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmy4s6huyuw2",
+        "nombre": "Serena Vanderen",
+        "profesiones": [
+          "CEO"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 800
+      },
+      {
+        "id": "pmy4s6huy7uo",
+        "nombre": "Katerina Davenport",
+        "profesiones": [
+          "Fotógrafa"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Vampira × Humana"
+    ],
     "tropes": [
-      "Second Chance Romance"
+      "Second Chance Romance",
+      "Hurt/Comfort",
+      "Conexión Mental / Bond",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [
+      "Inmortal (+100)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Connecticut",
+        "ciudad": "Westport",
+        "localidad": null,
+        "lugares": [
+          "Mansión Vanderen en Westport",
+          "Propiedad y residencia familiar en Greenwich",
+          "Instalaciones de V.A.M.P. Global",
+          "Laboratorios farmacéuticos de Nueva Jersey",
+          "Apartamento y ático de Serena en Nueva York",
+          "Biblioteca de la mansión",
+          "Invernadero",
+          "Casa de huéspedes",
+          "Mausoleo familiar",
+          "Centro de entrenamiento vampírico",
+          "Instalaciones de los Hapsbergen",
+          "Cuevas de piedra caliza de Triestellum",
+          "Aeropuerto de Triestellum",
+          "Isla de Hapsbergen",
+          "Prisión de la isla",
+          "Propiedad junto a la playa donde se celebra la boda",
+          "Bungalow de Brooke"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista con elementos sobrenaturales",
+    "entornos": [
+      "Empresa",
+      "Oficina",
+      "Ciudad",
+      "Campo",
+      "Viaje",
+      "Isla",
+      "Mundo criminal"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
     ],
     "ambientacion": [],
-    "spicy": 5,
+    "content_warnings": [
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Enfermedad Terminal",
+      "Guerra / Conflicto Armado",
+      "Maltrato Físico",
+      "Manipulación Psicológica",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Secuestro / Cautiverio",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 3,
+    "rapidez_romance": null,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "V.A.M.P.",
     "sagaNum": 4,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
-    "spine_color": "#8e0302",
-    "ubicaciones": null
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#8e0302"
   },
   {
     "id": "b_1778225196546_mfz0t",
@@ -31730,7 +32498,7 @@
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1680123068i/124923138.jpg",
     "synopsis": "Sloane Patterson es la sensación del fútbol estadounidense cuya llegada al Reino Unido causa un gran revuelo. Tiene el juego, la fama, el físico y la prometida. Pero las apariencias engañan.\n\nCuando la vida de Sloane empieza a desmoronarse, Ella Carmichael, la nueva empleada del Salchester Rovers, la ayuda a rehacer su vida. Pero a medida que las líneas entre sus vidas profesionales y personales se difuminan, las tensiones afloran. Ahora, el objetivo de Sloane de ayudar al equipo a ganar la liga y la FA Cup tiene un añadido importante: ganarse el corazón de Ella.",
     "pages": 374,
-    "isbn": "9781912019052",
+    "isbn": "3569667358",
     "wattpad": null,
     "ship": [],
     "genres": [
@@ -31745,16 +32513,19 @@
       "Celebridad",
       "Familia",
       "Feminismo",
-      "Autodescubrimiento"
+      "Autodescubrimiento",
+      "Música"
     ],
     "identidades": [
       "Femme",
       "Queer",
-      "Lesbiana"
+      "Lesbiana",
+      "Butch"
     ],
     "characters": [
       "Deportista",
-      "Famosa"
+      "Famosa",
+      "Entrenadora"
     ],
     "protagonistas": [
       {
@@ -31763,14 +32534,20 @@
         "profesiones": [
           "Deportista"
         ],
-        "identidades": [],
-        "edad": null
+        "identidades": [
+          "Butch"
+        ],
+        "edad": 28
       },
       {
         "id": "pmvzbw2ixicc",
         "nombre": "Ella Carmichael",
-        "profesiones": [],
-        "identidades": [],
+        "profesiones": [
+          "Entrenadora"
+        ],
+        "identidades": [
+          "Femme"
+        ],
         "edad": null
       }
     ],
@@ -31783,7 +32560,9 @@
       "Workplace Romance",
       "Slow Burn",
       "Secret Relationship",
-      "Opposites Attract"
+      "Opposites Attract",
+      "Friends to Lovers",
+      "Strangers to Lovers"
     ],
     "edad": [
       "25–39"
@@ -31806,48 +32585,67 @@
           "Ella",
           "Shot Of The Day",
           "Kilminster United",
-          "Wembley"
+          "Wembley",
+          "Aeropuerto de Lancashire",
+          "Instalaciones de entrenamiento de Salchester Rovers",
+          "Estadio de Salchester Rovers",
+          "Oficinas del club",
+          "Vestuarios",
+          "Gimnasio",
+          "Salas de tratamiento",
+          "Sala de cine y análisis de partidos",
+          "Cafetería Shot Of The Day",
+          "Restaurante coreano con sala privada de karaoke",
+          "Hotel del equipo en Frankfurt",
+          "Estadio del Eintracht Frankfurt",
+          "Centro comercial Selfridges",
+          "Cementerio donde está enterrada la madre de Ella",
+          "Casa de Cathy",
+          "Casa de la familia de Ella",
+          "Campo de entrenamiento y estadio de Salchester"
         ]
-      },
-      {
-        "pais": "Reino Unido",
-        "region": null,
-        "ciudad": "Londres (visita profesional de Ella y final de la FA Cup en Wembley)",
-        "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Alemania",
-        "region": null,
-        "ciudad": "Fráncfort",
-        "localidad": null,
-        "lugares": []
       }
     ],
     "epoca": "Contemporánea",
     "periodo": null,
     "tipo_mundo": "Realista",
     "entornos": [
-      "Ciudad"
+      "Ciudad",
+      "Empresa",
+      "Oficina",
+      "Viaje",
+      "Restaurante",
+      "Cafetería"
     ],
     "idioma_original": "Inglés",
     "pais_origen": [
       "Reino Unido"
     ],
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Alcohol",
+      "Acoso Sexual",
+      "Conflictos Familiares",
+      "Distanciamiento Familiar / Rechazo",
+      "Homofobia",
+      "Infidelidad",
+      "Muerte de un Ser Querido",
+      "Contenido Adulto (R18)"
+    ],
     "spicy": 4,
-    "rapidez_romance": 2,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -32246,7 +33044,9 @@
       "Autodescubrimiento",
       "Familia",
       "Coming Out",
-      "Feminismo"
+      "Feminismo",
+      "Erótica",
+      "Universidad"
     ],
     "identidades": [
       "Bisexual",
@@ -32280,6 +33080,28 @@
           "Femme"
         ],
         "edad": 33
+      },
+      {
+        "id": "pmy4s6tgra1g",
+        "nombre": "Millie Banks",
+        "profesiones": [
+          "Fisioterapeuta"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmy4s6tgrtkj",
+        "nombre": "Charlotte Albright",
+        "profesiones": [
+          "Abogada"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
       }
     ],
     "dinamicas": [
@@ -32289,7 +33111,10 @@
       "Friends to Lovers",
       "Slow Burn",
       "Bi Awakening",
-      "Opposites Attract"
+      "Opposites Attract",
+      "Coming Out tardío",
+      "Unrequited Love",
+      "Jealousy Trope"
     ],
     "edad": [
       "25–39"
@@ -32315,7 +33140,14 @@
           "Jolly Farmers",
           "Marston Meadows",
           "East Oxford",
-          "Prados y caminos junto al río de Oxford y el North Oxford Tennis Club"
+          "Prados y caminos junto al río de Oxford y el North Oxford Tennis Club",
+          "Clínica de fisioterapia de Beaumont Street",
+          "North Oxford Tennis Club",
+          "Banco Tolkien",
+          "Río Cherwell",
+          "Casa de Charlotte",
+          "Alojamiento universitario",
+          "Jardines y terrenos de Worcester College donde se celebra el evento de Bentley"
         ]
       }
     ],
@@ -32324,26 +33156,44 @@
     "tipo_mundo": "Realista",
     "entornos": [
       "Universidad",
-      "Ciudad"
+      "Ciudad",
+      "Oficina",
+      "Empresa",
+      "Hospital"
     ],
-    "idioma_original": "Español",
+    "idioma_original": "Inglés",
     "pais_origen": [
       "Reino Unido"
     ],
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Abuso de Poder",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Clasismo",
+      "Conflictos Familiares",
+      "Distanciamiento Familiar / Rechazo",
+      "Homofobia",
+      "Infertilidad / Pérdida Gestacional",
+      "Maltrato Físico",
+      "Misoginia",
+      "Parto / Complicaciones",
+      "Trauma Mental"
+    ],
     "spicy": 4,
     "rapidez_romance": 3,
     "formato": "Saga",
     "adaptacion": null,
-    "sagaName": "Oxford Romance",
+    "sagaName": "Oxford Romance Book",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
     "thaiclub": false,
     "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
@@ -36094,26 +36944,93 @@
     "synopsis": "La doctora Greta Fischer, estricta y reservada, ha construido su carrera dejando los sentimientos fuera del hospital. Pero todo cambia cuando reaparece Annika Kleinmann, su ex y nueva jefa de residentes.\n\nObligadas a trabajar juntas tras una ruptura dolorosa, la tensión entre ellas resurge con fuerza. Mientras lidian con guardias, urgencias y emociones no resueltas, deben decidir si vale la pena arriesgarse a una segunda oportunidad… aunque no todas acaben bien.",
     "pages": 186,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
+    "subgenres": [
+      "Segunda Oportunidad"
+    ],
+    "identidades": [
+      "Butch",
+      "Femme"
+    ],
+    "characters": [
+      "Doctora / Médica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rydk4xal",
+        "nombre": "Greta Fischer",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmy4rydk4lsn",
+        "nombre": "Annika Kleinmann",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Butch × Femme",
+      "Jefa × Subordinada"
+    ],
+    "tropes": [
+      "Second Chance Romance",
+      "Workplace Romance"
+    ],
+    "edad": [],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Hospital",
+      "Ciudad",
+      "Cafetería"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Enfermedad Terminal",
+      "Muerte de un Ser Querido",
+      "Alcohol"
+    ],
+    "spicy": 2,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
-    "spine_color": "#244f54",
-    "ubicaciones": null
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#244f54"
   },
   {
     "id": "b_1778316766311_4sigs",
@@ -37563,71 +38480,269 @@
     "id": "b_1778318177232_j4f8l",
     "title": "Lecciones de Romance",
     "authors": [
-      "Mónica Benítez"
+      "Mónica Benítez",
+      "A. S. Kelly"
     ],
     "year": 2025,
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1741341677i/228864527.jpg",
     "synopsis": "Violet O'Connor lo tiene todo: va genial en los estudios, brilla en el equipo de rugby y su vida social parece perfecta… salvo por un detalle: los chicos no le provocan nada. Ha salido con algunos, pero nunca siente esa chispa que todos describen.\n\nLily Doyle, en cambio, vive en un torbellino. Sus estudios van mal, le cuesta concentrarse y su vida social gira en torno a su banda y citas sin futuro. Es libre, odia las etiquetas y aún más a las chicas que no saben lo que quieren.\n\nY Violet, aunque guapísima y encantadora, parece ser justo eso: una indecisa. Lily no quiere ser el experimento de nadie. Pero cada vez que Violet la toca, la besa o le dice que no deja de pensar en ella… su corazón la contradice.",
     "pages": 390,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Juvenil",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Coming of Age",
+      "Universidad",
+      "Deporte",
+      "Música",
+      "Familia"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Deportista",
+      "Estudiante",
+      "Música",
+      "Camarera"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rzz30i4o",
+        "nombre": "Violet O’Connor",
+        "profesiones": [
+          "Deportista",
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 19
+      },
+      {
+        "id": "pmy4rzz31ali",
+        "nombre": "Lily Doyle",
+        "profesiones": [
+          "Música",
+          "Camarera",
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Fría × Cálida"
+    ],
+    "tropes": [
+      "Lesbian Awakening",
+      "Opposites Attract",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [
+      {
+        "pais": "Irlanda",
+        "region": "Leinster",
+        "ciudad": "Dublín",
+        "localidad": null,
+        "lugares": [
+          "Temple Bar",
+          "Trinity College y su entorno universitario",
+          "Biblioteca universitaria",
+          "Campus y campo de rugby",
+          "Pub familiar de Lily",
+          "Barrio creativo de la ciudad",
+          "Río y puente de la ciudad",
+          "Viviendas familiares y apartamentos de las protagonistas"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Universidad",
+      "Oficina",
+      "Cafetería",
+      "Ciudad",
+      "Restaurante",
+      "Viaje"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "España"
+    ],
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Contenido Adulto (R18)",
+      "Homofobia",
+      "Lesbofobia",
+      "Acoso / Hostigamiento",
+      "Conflictos Familiares"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
-    "pais_origen": [
-      "España"
-    ],
-    "spine_color": "#88b7d5",
-    "ubicaciones": null
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#88b7d5"
   },
   {
     "id": "b_1778318207191_s2pp7",
     "title": "Octubre",
     "authors": [
-      "Mónica Benítez"
+      "Yasmina Soto"
     ],
     "year": 2025,
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1739882872i/228126395.jpg",
     "synopsis": "Cuando Julia, una exitosa directora de banco en Gran Canaria, acepta a regañadientes el intercambio de casa que organiza su hermano Bruno, no imagina que esa decisión cambiará su vida para siempre. Atrapada en el dolor del pasado y encerrada tras muros emocionales construidos durante veinte años, Julia se ha convertido en una mujer metódica que vive por y para su trabajo.\n\nOlaya llega a la isla buscando inspiración para su arte y un escape temporal de su vida en Asturias. Lo que no espera es encontrarse compartiendo casa con la hermana de una mujer enigmática y compleja que despierta en ella sentimientos que creía olvidados.\n\nMientras Olaya pinta la vida con colores vibrantes y vive cada momento con intensidad, Julia lucha contra los fantasmas de su pasado y el miedo a volver a amar.",
     "pages": 195,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Autodescubrimiento"
+    ],
     "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
+    "characters": [
+      "Ejecutiva / Directiva",
+      "Artista"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4ryrbhzan",
+        "nombre": "Julia Bethencourt",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [],
+        "edad": 40
+      },
+      {
+        "id": "pmy4ryrbh9jc",
+        "nombre": "Olaya",
+        "profesiones": [
+          "Artista"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Fría × Cálida",
+      "Seria × Divertida"
+    ],
+    "tropes": [
+      "Forced Proximity",
+      "Strangers to Lovers",
+      "Opposites Attract"
+    ],
+    "edad": [
+      "+40"
+    ],
+    "pais_cultura": [
+      "España"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "España",
+        "region": "Canarias",
+        "ciudad": "Meloneras",
+        "localidad": null,
+        "lugares": [
+          "Vivienda de Julia",
+          "Terraza y piscina de la vivienda",
+          "Estudio artístico de Olaya en las afueras de Oviedo",
+          "Galería de arte de Oviedo",
+          "Paseo marítimo entre el faro de Maspalomas y Meloneras",
+          "Faro de Maspalomas",
+          "Sucursal bancaria de Julia",
+          "Sucursal principal del banco",
+          "Cafeterías",
+          "Restaurantes",
+          "Aeropuerto de Gran Canaria",
+          "Aeropuerto de Asturias",
+          "Cementerio donde está enterrada Dunia"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad",
+      "Isla",
+      "Oficina",
+      "Empresa",
+      "Estudio artístico",
+      "Cafetería",
+      "Restaurante",
+      "Viaje"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": [
+      "España"
+    ],
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Alcohol",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Abuso Emocional / Gaslighting"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
-    "pais_origen": [
-      "España"
-    ],
-    "spine_color": "#f2b26d",
-    "ubicaciones": null
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#f2b26d"
   },
   {
     "id": "b_1778318239167_6u5te",
@@ -40608,31 +41723,116 @@
     "synopsis": "La profesora Carmen Vega lo tiene todo: prestigio, respeto y una carrera impecable. Su vida está cuidadosamente controlada… hasta que llega Lilith Montero.\n\nInteligente, provocadora y fascinante, Lilith despierta en Carmen emociones que creía olvidadas. Un encuentro fuera del campus rompe la distancia entre ellas y las arrastra a un romance prohibido.\n\nPero en la universidad, los rumores vuelan, y una mirada indiscreta puede arruinarlo todo. Mientras el deseo crece, también lo hace el riesgo.\n\n¿Podrá su amor sobrevivir cuando lo pone todo en juego?",
     "pages": 174,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Universidad",
+      "Autodescubrimiento",
+      "Feminismo",
+      "Coming of Age",
+      "Familia",
+      "Música"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Profesora",
+      "Investigadora",
+      "Escritora",
+      "Estudiante"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s0sqlnsw",
+        "nombre": "Lilith Montero",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 24
+      },
+      {
+        "id": "pmy4s0sqlkdt",
+        "nombre": "Carmen Vega",
+        "profesiones": [
+          "Profesora",
+          "Investigadora",
+          "Escritora"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 36
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Mentora × Aprendiz",
+      "Fría × Cálida"
+    ],
     "tropes": [
-      "Age Gap"
+      "Age Gap",
+      "Forbidden Love",
+      "Student × Teacher",
+      "Secret Relationship",
+      "Lesbian Awakening"
+    ],
+    "edad": [
+      "New Adult (18–24)",
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Universidad",
+      "Oficina",
+      "Cafetería",
+      "Ciudad",
+      "Restaurante",
+      "Viaje"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": [
+      "España"
     ],
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Abuso de Poder",
+      "Contenido Adulto (R18)",
+      "Conflictos Familiares"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "spanish",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
-    "pais_origen": [
-      "España"
-    ],
-    "spine_color": "#d92719",
-    "ubicaciones": null
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#d92719"
   },
   {
     "id": "b_1778321589241_ax3rr",
@@ -40691,24 +41891,121 @@
     "synopsis": "El Emperador necesita nigromantes. La Novena Casa necesita una espadachina. Gideon tiene una espada, revistas subidas de tono y cero ganas de lidiar con esqueletos.\n\nTras una vida entre cadáveres y órdenes, está lista para huir. Pero Harrowhark, su archienemiga y prodigiosa nigromante, tiene otros planes: necesita a Gideon para superar una prueba letal del Emperador. Si fracasan, la Novena desaparecerá.\n\nY en un mundo donde los muertos no siempre descansan, algunas alianzas son más peligrosas que los enemigos.",
     "pages": null,
     "isbn": "9788418037009",
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Ciencia Ficción",
       "Fantasía",
       "Fantasía Urbana",
-      "Horror"
+      "Horror",
+      "Acción",
+      "Aventura",
+      "Misterio",
+      "Thriller"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
+    "subgenres": [
+      "Magia",
+      "Crimen",
+      "Autodescubrimiento",
+      "Familia",
+      "Coming of Age"
+    ],
+    "identidades": [
+      "Lesbiana"
+    ],
+    "characters": [
+      "Militar",
+      "Empleada",
+      "Bruja"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s0e5zuzx",
+        "nombre": "Gideon Nav",
+        "profesiones": [
+          "Militar",
+          "Empleada"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": 18
+      },
+      {
+        "id": "pmy4s0e5znat",
+        "nombre": "Harrowhark Nonagesimus",
+        "profesiones": [
+          "Bruja"
+        ],
+        "identidades": [
+          "Lesbiana"
+        ],
+        "edad": 17
+      }
+    ],
     "dinamicas": [],
-    "tropes": [],
+    "tropes": [
+      "Enemies to Lovers"
+    ],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Mundo fantástico"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Mundo fantástico",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Novena Casa",
+          "Primera Casa",
+          "Instalaciones subterráneas de la Morada Canaán",
+          "Morgue",
+          "Laboratorios",
+          "Habitaciones de las distintas casas",
+          "Instalaciones de la Segunda Casa",
+          "Espacio interestelar",
+          "Lanzaderas y naves espaciales",
+          "Planeta Dominicus y su sistema"
+        ]
+      }
+    ],
+    "epoca": "Futurista",
+    "periodo": null,
+    "tipo_mundo": "Ciencia ficción",
+    "entornos": [
+      "Palacio",
+      "Viaje"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Nueva Zelanda"
+    ],
     "ambientacion": [],
-    "spicy": 1,
+    "content_warnings": [
+      "Abuso de Poder",
+      "Alcohol",
+      "Conflictos Familiares",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Maltrato Físico",
+      "Secuestro / Cautiverio",
+      "Suicidio / Intento de Suicidio",
+      "Trauma Mental",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 0,
+    "rapidez_romance": 0,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "La Tumba Sellada",
     "sagaNum": 1,
     "source": "spanish",
+    "traduccion": null,
     "editions": [
       {
         "lang": "ES",
@@ -40719,11 +42016,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
-    "pais_origen": [
-      "Nueva Zelanda"
-    ],
-    "spine_color": "#0a0908",
-    "ubicaciones": null
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#0a0908"
   },
   {
     "id": "b_1778321741614_ma242",
@@ -52386,21 +53686,131 @@
     "synopsis": "Drew Sterling odia los cambios. Desde que su padre se fue, solo ha confiado en su madre… hasta que Laine Loveum regresó a la ciudad y se convirtió en su mejor amiga. Pero cuando Laine es enviada a una escuela católica, todo cambia, y Drew debe decidir si luchar por la chica de la que se enamoró o dejarla ir.\n\nLaine siempre ha sabido adaptarse, siguiendo el ritmo caótico de su familia. Pero al volver a Georgia, encuentra en Drew una conexión que nunca había sentido. Confundida por sus sentimientos y presionada por su madre y su fe, Laine se enfrenta a una elección: seguir el camino perfecto que otros trazaron para ella o aceptar quién es realmente, aunque eso lo cambie todo.",
     "pages": 187,
     "isbn": "9798349395444",
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "New Adult"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Coming Out",
+      "Familia",
+      "Queer"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Artista",
+      "Estudiante"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s26vqn17",
+        "nombre": "Drew Sterling",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmy4s26vq12e",
+        "nombre": "Laine Loveum",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Grumpy × Sunshine"
+    ],
+    "tropes": [
+      "Friends to Lovers",
+      "Forbidden Love",
+      "Hurt/Comfort",
+      "Lesbian Awakening",
+      "Secret Relationship",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Georgia",
+        "ciudad": "East Angels",
+        "localidad": null,
+        "lugares": [
+          "East Angels High School",
+          "Holy Trinity Catholic School",
+          "Casa de Drew Sterling",
+          "Casa de Laine Loveum",
+          "Parque infantil con columpios",
+          "Lago",
+          "Cabaña familiar en las montañas",
+          "Senderos de montaña",
+          "Heladería Starry Scoops",
+          "Galería de arte comunitaria",
+          "Cafetería local",
+          "Instituto anterior de Laine en California",
+          "Casa de la familia Loveum en Georgia"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Instituto",
+      "Pueblo pequeño",
+      "Ciudad",
+      "Viaje",
+      "Cafetería"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Abandono",
+      "Abuso Emocional / Gaslighting",
+      "Conflictos Familiares",
+      "Distanciamiento Familiar / Rechazo",
+      "Drogas / Consumo de Sustancias",
+      "Homofobia",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Queerofobia / LGTBfobia",
+      "Religión",
+      "Trauma Mental"
+    ],
+    "spicy": 1,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -52411,12 +53821,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#ce7151",
-    "ubicaciones": null
+    "spine_color": "#ce7151"
   },
   {
     "id": "b_1778922251676_cjtk2",
@@ -52429,32 +53841,135 @@
     "synopsis": "Rachel Huston, profesora de instituto y recién divorciada, dirige una obra de Halloween mientras intenta reconstruir su vida. Reservada y herida, no esperaba volver a sentir nada... hasta que aparece Millie Rogers.\n\nMillie, una estudiante de 18 años, es intensa, provocadora y fanática del Halloween. Se presenta al casting de La familia Addams sin saber que su nueva profesora y directora de la obra es la misma mujer con la que tuvo una cita ardiente días antes.\n\nCuando se reencuentran en el instituto, ambas saben que están cruzando una línea peligrosa. Pero es Halloween... ¿y qué sería de esta fiesta sin un poco de juego con fuego?A",
     "pages": 144,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Small Town",
+      "Autodescubrimiento",
+      "Familia"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Estudiante",
+      "Profesora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s1r5t4ja",
+        "nombre": "Millie Rogers",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 18
+      },
+      {
+        "id": "pmy4s1r5tu56",
+        "nombre": "Rachel Huston",
+        "profesiones": [
+          "Profesora"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 38
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Mentora × Aprendiz"
+    ],
     "tropes": [
-      "Age Gap"
+      "Age Gap",
+      "Forbidden Love",
+      "Secret Relationship",
+      "Student × Teacher",
+      "Strangers to Lovers"
     ],
+    "edad": [
+      "Young Adult (15–18)",
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "East Angels",
+        "localidad": null,
+        "lugares": [
+          "East Angels High School",
+          "Auditorio del instituto",
+          "Club de teatro",
+          "Casa de Rachel",
+          "Casa de Millie y sus padres",
+          "Autocine local",
+          "Lago",
+          "Parque",
+          "Calle principal de East Angels",
+          "Cafetería",
+          "Tienda de comestibles",
+          "Gasolinera",
+          "Hospital local",
+          "Casa del alcalde Adam Reacher"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Instituto",
+      "Pueblo pequeño",
+      "Hospital",
+      "Cafetería",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
-    "spicy": 1,
+    "content_warnings": [
+      "Abuso de Poder",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Contenido Adulto (R18)",
+      "Conflictos Familiares",
+      "Depresión",
+      "Drogas / Consumo de Sustancias",
+      "Ideación Suicida"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#392d2a",
-    "ubicaciones": null
+    "spine_color": "#392d2a"
   },
   {
     "id": "b_1778922314073_5zap4",
@@ -52893,21 +54408,76 @@
     "authors": [
       "Sabrina Blaum"
     ],
-    "year": 2025,
+    "year": 2023,
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1759364095i/242297071.jpg",
     "synopsis": "La sinceridad guía la vida de Claudia Khoury. Por eso, cuando descubre que su aventura es la esposa de su nueva jefa, se queda sin palabras.\n\nElizabeth Lancaster lo tenía todo planeado, hasta que Claudia aparece y desordena su mundo con verdades incómodas.\n\nTras un choque emocional que lo cambia todo, ambas deberán decidir si están dispuestas a dejar espacio en sus vidas para lo que sienten... o seguir adelante por separado.",
     "pages": 362,
-    "isbn": "9781961771017",
+    "isbn": "9783690060370",
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Bisexual",
+      "Coming Out",
+      "Familia",
+      "Queer",
+      "Feminismo"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Abogada",
+      "Asesora jurídica",
+      "Especialista legal",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rlolava6",
+        "nombre": "Claudia Khoury",
+        "profesiones": [
+          "Asesora jurídica",
+          "Especialista legal"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      },
+      {
+        "id": "pmy4rlolaymv",
+        "nombre": "Elizabeth Lancaster",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 46
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Jefa × Subordinada",
+      "Seria × Divertida",
+      "Fría × Cálida"
+    ],
     "tropes": [
       "Friends to Lovers",
-      "Age Gap"
+      "Age Gap",
+      "Coming Out tardío",
+      "Lesbian Awakening",
+      "Opposites Attract",
+      "Rich / Poor Romance",
+      "Sex Toys / Juguetes Sexuales",
+      "Strangers to Lovers",
+      "Workplace Romance"
     ],
     "edad": [
       "25–39",
@@ -52916,13 +54486,68 @@
     "pais_cultura": [
       "Estados Unidos"
     ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Texas",
+        "ciudad": "Dallas",
+        "localidad": null,
+        "lugares": [
+          "Casa familiar de Claudia",
+          "Domicilio de Elizabeth",
+          "Apartamento de Claudia",
+          "Apartamento de Tom Pittin",
+          "Guardería Little Feet",
+          "Oficinas de Helping Hands",
+          "Despacho de Elizabeth",
+          "Cafetería Dark Embers",
+          "Restaurantes y cafeterías donde se reúnen Claudia y Elizabeth",
+          "Parque cercano al apartamento de Claudia",
+          "Sendero",
+          "Lugar de celebración de la cena benéfica de Navidad",
+          "Hotel donde Elizabeth se aloja durante sus viajes de trabajo",
+          "Domicilio de los padres de Claudia",
+          "Dormitorio compartido"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Empresa",
+      "Ciudad",
+      "Restaurante",
+      "Viaje",
+      "Cafetería"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Alemania"
+    ],
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Abuso Emocional / Gaslighting",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Distanciamiento Familiar / Rechazo",
+      "Homofobia",
+      "Infidelidad",
+      "Muerte de un Ser Querido",
+      "Maltrato / Muerte de Animal",
+      "Parto / Complicaciones"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -52933,15 +54558,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#aecbd7",
-    "pais_origen": [
-      "Alemania"
-    ],
-    "ubicaciones": null
+    "spine_color": "#aecbd7"
   },
   {
     "id": "b_1778922477892_p691y",
@@ -53129,37 +54753,142 @@
     "synopsis": "Una historia de amor entre mujeres con diferencia de edad, sobre cómo los corazones más dulces pueden esconderse tras los muros más altos.\n\nKristi, azafata de 44 años, ha vivido demasiado dolor y prefiere mantenerse en constante movimiento para no sentir. Entre vuelos y su voluntariado en un refugio de perros en Costa Rica, cree tener una vida plena... hasta que un vuelo la cruza con Fenna.\n\nFenna, joven cirujana pediátrica, cree en el amor y en la pasión, apoyada por su gran familia y su sabia abuela nicaragüense. Pero ¿podrá su fe en lo bueno derribar las barreras que Kristi ha levantado toda su vida?\n\nUna novela sáfica sobre el amor, los animales y la ternura heredada de las abuelas.",
     "pages": 272,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
+    "subgenres": [
+      "Familia",
+      "Autodescubrimiento",
+      "Erótica",
+      "Coming Out",
+      "Queer",
+      "Deporte",
+      "Segunda Oportunidad"
+    ],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
-      "Doctora / Médica"
+      "Doctora / Médica",
+      "Auxiliar de vuelo",
+      "Tripulante de cabina",
+      "Cirujana"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmy4rjex2sfq",
+        "nombre": "Kristi",
+        "profesiones": [
+          "Auxiliar de vuelo",
+          "Tripulante de cabina"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 44
+      },
+      {
+        "id": "pmy4rjex2k3r",
+        "nombre": "Fenna",
+        "profesiones": [
+          "Cirujana"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 32
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Feroz × Tierna",
+      "Fría × Cálida"
+    ],
     "tropes": [
-      "Age Gap"
+      "Age Gap",
+      "One Night Stand → More",
+      "Strangers to Lovers",
+      "Forced Proximity",
+      "Hurt/Comfort",
+      "Opposites Attract"
+    ],
+    "edad": [
+      "+40",
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Colorado",
+        "ciudad": "Denver",
+        "localidad": null,
+        "lugares": [
+          "Refugio de animales de Costa Rica",
+          "Hospital de Denver",
+          "Hospital y clínicas de Costa Rica",
+          "Hoteles de Alajuela",
+          "Apartamento de Fenna",
+          "Casa de Yaya",
+          "Vivienda de Kristi",
+          "Instalaciones del refugio",
+          "Valparaíso y su puerto",
+          "Nuevo hogar de las protagonistas en Erie"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Hospital",
+      "Campo",
+      "Ciudad",
+      "Viaje",
+      "Isla"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Reino Unido"
     ],
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Abandono",
+      "Abuso Emocional / Gaslighting",
+      "Alcohol",
+      "Enfermedad Terminal",
+      "Homofobia",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Parto / Complicaciones",
+      "Contenido Adulto (R18)",
+      "Trauma Mental"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 4,
     "formato": "Saga",
     "adaptacion": null,
     "sagaName": "The Healing Hearts",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Reino Unido"
-    ],
-    "spine_color": "#f9e4ba",
-    "ubicaciones": null
+    "spine_color": "#f9e4ba"
   },
   {
     "id": "b_1778922690624_s0s8k",
@@ -53837,42 +55566,137 @@
     "authors": [
       "Rachel Hawkins"
     ],
-    "year": 2019,
+    "year": 2020,
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1543361518i/41734205.jpg",
     "synopsis": "Millie Quint está destrozada tras descubrir que su casi novia ha besado a otra. Para huir del drama, solicita becas para internados… lo más lejos posible de Houston.\n\nSu suerte cambia cuando la aceptan en un exclusivo colegio en las verdes Tierras Altas de Escocia. Todo allí es nuevo y mágico, excepto por un pequeño detalle: su compañera de cuarto, Flora, es una princesa. Literalmente.\n\nAl principio no se soportan, pero pronto entre ellas surge algo más que amistad. Millie sabe que los cuentos de hadas no siempre se hacen realidad… ¿o tal vez sí?",
     "pages": 274,
-    "isbn": null,
+    "isbn": "9781524738266",
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Juvenil",
+      "Drama",
+      "Comedia Romántica"
     ],
-    "subgenres": [],
-    "identidades": [],
+    "subgenres": [
+      "Coming of Age",
+      "Familia",
+      "Celebridad",
+      "Autodescubrimiento",
+      "Bisexual",
+      "Feminismo",
+      "Universidad",
+      "Queer",
+      "Erótica"
+    ],
+    "identidades": [
+      "Femme"
+    ],
     "characters": [
-      "Realeza"
+      "Realeza",
+      "Estudiante"
     ],
-    "dinamicas": [],
+    "protagonistas": [
+      {
+        "id": "pmy4rizunojl",
+        "nombre": "Millie Quint",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 17
+      },
+      {
+        "id": "pmy4rizunx0s",
+        "nombre": "Flora Baird",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 17
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Realeza × Plebeya"
+    ],
     "tropes": [
-      "Enemies to Lovers"
+      "Enemies to Lovers",
+      "Forced Proximity",
+      "Opposites Attract",
+      "Roommates",
+      "Strangers to Lovers",
+      "Rich / Poor Romance",
+      "Workplace Romance"
+    ],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Reino Unido"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Reino Unido",
+        "region": "Tierras Altas de Escocia",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Isla de Skye",
+          "Palacio real escocés",
+          "Castillo de Lord Henry",
+          "Jardines y terrenos de Gregorstoun",
+          "Pub local",
+          "Capilla del internado",
+          "Lavadero",
+          "Invernadero de Skye"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Instituto",
+      "Palacio",
+      "Ciudad",
+      "Campo",
+      "Isla"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
     ],
     "ambientacion": [],
-    "spicy": null,
-    "formato": null,
+    "content_warnings": [
+      "Violencia sobre Personajes Secundarios",
+      "Acoso / Hostigamiento"
+    ],
+    "spicy": 0,
+    "rapidez_romance": 3,
+    "formato": "Saga",
     "adaptacion": null,
-    "sagaName": null,
-    "sagaNum": null,
-    "source": "spanish",
+    "sagaName": "Royals",
+    "sagaNum": 2,
+    "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
-    "spine_color": "#7bb6dc",
-    "ubicaciones": null
+    "spine_color": "#7bb6dc"
   },
   {
     "id": "b_1778923700329_4eygr",
@@ -58163,30 +59987,127 @@
     "synopsis": "Adriana Abarca, la mejor organizadora de bodas de San Francisco, domina las historias de amor ajenas, pero no la suya. Todo cambia cuando conoce a Jordan Blake, una dama de honor segura de sí misma que choca con su forma de trabajar.\n\nEntre discusiones y crisis compartidas, surge una conexión inesperada. Mientras Adriana empieza a cuestionar su forma de sentir y a descubrir que no está rota, ambas deberán decidir si están dispuestas a construir un amor real, aunque no siga el guion tradicional.",
     "pages": 212,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Familia",
+      "Coming Out",
+      "Queer"
+    ],
+    "identidades": [
+      "Femme",
+      "Asexual",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Marketing / Ventas",
+      "Organizadora de eventos"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s2mnun24",
+        "nombre": "Adriana María Abarca",
+        "profesiones": [
+          "Organizadora de eventos"
+        ],
+        "identidades": [
+          "Femme",
+          "Asexual",
+          "Lesbiana"
+        ],
+        "edad": 31
+      },
+      {
+        "id": "pmy4s2mnu419",
+        "nombre": "Jordan Blake",
+        "profesiones": [
+          "Marketing / Ventas"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
     "dinamicas": [],
-    "tropes": [],
+    "tropes": [
+      "Friends to Lovers",
+      "Strangers to Lovers",
+      "Hurt/Comfort",
+      "Opposites Attract"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "California",
+        "ciudad": "San Francisco",
+        "localidad": null,
+        "lugares": [
+          "Barrio de Mission",
+          "Viñedos de la región de Sonoma",
+          "Granero utilizado",
+          "Oficina de Ever After Events",
+          "Apartamento de Adriana",
+          "Apartamento de Jordan",
+          "Casa de Elena Abarca",
+          "Supermercado",
+          "Cafetería italiana",
+          "Librería-cafetería del Castro",
+          "Invernadero botánico",
+          "Jardín de Elena",
+          "Restaurantes y espacios de celebración de San Francisco"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Empresa",
+      "Ciudad",
+      "Restaurante",
+      "Viaje",
+      "Cafetería",
+      "Librería"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Alcohol"
+    ],
+    "spicy": 1,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#d4afc8",
-    "ubicaciones": null
+    "spine_color": "#d4afc8"
   },
   {
     "id": "b_1779389353290_3a698",
@@ -58810,39 +60731,180 @@
   },
   {
     "id": "b_1779389491601_3yd6l",
-    "title": "Queen Of My Heart",
+    "title": "The Queen Of My Heart",
     "authors": [
       "A. Goswami"
     ],
     "year": 2023,
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1673568189i/76726752.jpg",
     "synopsis": "Alice Holmes nunca ha tenido un hogar.\nHuérfana desde que sus padres fueron asesinados, ha crecido en el sistema de acogida. Todo cambia cuando el multimillonario cineasta David Hammer decide adoptarla.\n\nPero su hija Diana —reina del instituto, capitana de animadoras y belleza imponente— no está nada contenta con la llegada de Alice.\n\nTras un tenso primer encuentro, Alice planea evitarla durante todo el curso. Pero al hacerse amiga de Kimberly, la enemiga declarada de Diana, todo se complica. Aun así, Alice no puede dejar de sentir curiosidad por la chica que esconde mucho tras su fachada helada.\n\n¿Podrá Alice ver más allá de la máscara de Diana? ¿Es posible que dos hermanas adoptivas… lleguen a ser algo más?",
-    "pages": 355,
+    "pages": 300,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "YA"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
+    "subgenres": [
+      "Coming of Age",
+      "Coming Out",
+      "Familia",
+      "Queer",
+      "Autodescubrimiento",
+      "Bullying"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Estudiante",
+      "Actriz"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4ro5sxx0i",
+        "nombre": "Alice Holmes",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 17
+      },
+      {
+        "id": "pmy4ro5sxayh",
+        "nombre": "Diana Hammer",
+        "profesiones": [
+          "Estudiante",
+          "Actriz"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 18
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Introvertida × Extrovertida",
+      "Feroz × Tierna",
+      "Protectora × Delicada"
+    ],
+    "tropes": [
+      "Enemies to Lovers",
+      "Forced Proximity",
+      "Found Family",
+      "Friends to Lovers",
+      "Hurt/Comfort",
+      "Jealousy Trope",
+      "Opposites Attract",
+      "Secret Relationship",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "California",
+        "ciudad": "Malibú",
+        "localidad": null,
+        "lugares": [
+          "Mansión Hammer en Malibú",
+          "Habitaciones de Alice",
+          "Patio interior con el árbol de dedalera",
+          "Piscina y jardines de la mansión",
+          "Instituto de Malibú",
+          "Aulas y cafetería del instituto",
+          "Auditorio y club de teatro",
+          "Instalaciones y vestuarios del instituto",
+          "Fiesta en la mansión Hammer",
+          "Teatro Chino",
+          "Alfombra roja del estreno cinematográfico",
+          "Playa y costa del Pacífico",
+          "Casa de Ellie en Bay Park",
+          "Antigua vivienda de acogida de Alice y Ellie",
+          "Casa de la tía Meredith",
+          "Vivienda de David Hammer",
+          "Apartamento de dos dormitorios en la calle 85 Oeste",
+          "Tisch School of the Arts de la Universidad de Nueva York"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": "2022",
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Instituto",
+      "Universidad",
+      "Ciudad",
+      "Viaje",
+      "Cafetería"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Abandono",
+      "Abuso de Poder",
+      "Abuso Emocional / Gaslighting",
+      "Abuso Infantil",
+      "Abuso Sexual",
+      "Adulto con Menor (relación)",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Autolesión",
+      "Bullying",
+      "Conflictos Familiares",
+      "Consentimiento Dudoso (Dub-Con)",
+      "Contenido Adulto (R18)",
+      "Depresión",
+      "Distanciamiento Familiar / Rechazo",
+      "Drogas / Consumo de Sustancias",
+      "Homofobia",
+      "Ideación Suicida",
+      "Infidelidad",
+      "Lesbofobia",
+      "Maltrato Físico",
+      "Manipulación Psicológica",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Misoginia",
+      "PTSD / Trauma",
+      "Queerofobia / LGTBfobia",
+      "Suicidio / Intento de Suicidio",
+      "Trauma Mental",
+      "Violencia Doméstica",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#dcb394",
-    "ubicaciones": null
+    "spine_color": "#dcb394"
   },
   {
     "id": "b_1779389541361_5weui",
@@ -59479,32 +61541,153 @@
     "synopsis": "Mia Stevens lo tenía todo: era una de las mejores tenistas del mundo con solo 20 años, dos Grand Slams, fama mundial y contratos millonarios. Pero su mundo se derrumba tras la muerte de su madre y entrenadora, la legendaria Lily Stevens. Hundida en una espiral de derrotas, escándalos y depresión, Mia solo encuentra consuelo en su tóxica relación con Alexa, hija de un senador.\n\nOlivia Stone, excompañera de dobles y algo más de Lily, abandonó el tenis tras una dolorosa ruptura y vive retirada en un pueblo costero. Pero cuando Mia es suspendida por dopaje, Olivia decide intervenir.\n\nEl reencuentro despierta una atracción inesperada entre ambas. Veintiún años de diferencia, un pasado compartido con Lily, y el peso del deseo complican lo que nunca debería haber empezado.",
     "pages": 212,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Deporte",
+      "Familia",
+      "Queer",
+      "Coming Out",
+      "Celebridad",
+      "Small Town",
+      "Crimen"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Entrenadora",
+      "Deportista"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s3egd8gv",
+        "nombre": "Olivia Stone",
+        "profesiones": [
+          "Entrenadora"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 41
+      },
+      {
+        "id": "pmy4s3egd2bh",
+        "nombre": "Mia Stevens",
+        "profesiones": [
+          "Deportista"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 20
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Mentora × Aprendiz"
+    ],
     "tropes": [
-      "Age Gap"
+      "Age Gap",
+      "May-December Romance",
+      "Forbidden Love",
+      "Strangers to Lovers",
+      "Hurt/Comfort",
+      "Jealousy Trope"
     ],
+    "edad": [
+      "+40",
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Nueva Jersey",
+        "ciudad": "Sea Bright",
+        "localidad": null,
+        "lugares": [
+          "Londres: habitación del hotel de Mia",
+          "London Eye",
+          "Río Támesis",
+          "Tower Bridge",
+          "Apartamento donde se celebra la fiesta",
+          "Sala de la fiesta y baño",
+          "Sea Bright: restaurante Set and Match",
+          "Casa de playa de Olivia",
+          "Casa de playa de Mia",
+          "Playa",
+          "Paseo marítimo",
+          "Muelle",
+          "Arroyo",
+          "Club de playa Pirate and Grill",
+          "Piscina",
+          "Pistas de tenis",
+          "Casas de residentes y parque acuático",
+          "Nueva York: hotel Millennium y pista de tenis donde entrenan Olivia y Mia"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad",
+      "Restaurante",
+      "Viaje"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
-    "spicy": 2,
+    "content_warnings": [
+      "Acoso / Hostigamiento",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Depresión",
+      "Distanciamiento Familiar / Rechazo",
+      "Drogado sin Consentimiento",
+      "Drogas / Consumo de Sustancias",
+      "Ideación Suicida",
+      "Manipulación Psicológica",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Outing (revelar orientación sin consentimiento)",
+      "Pornografía de Venganza",
+      "Queerofobia / LGTBfobia",
+      "Relación Tóxica",
+      "Trauma Mental"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
     "formato": "Dúo",
     "adaptacion": null,
     "sagaName": "Olivia and Mia",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#450903",
-    "ubicaciones": null
+    "spine_color": "#450903"
   },
   {
     "id": "b_1779391639970_ban8f",
@@ -59517,32 +61700,155 @@
     "synopsis": "En Beyond Reasons, la historia de Mia y Olivia continúa justo donde terminó Beyond Boundaries.\n\nCon la filtración del vídeo sexual de Olivia y la madre de Mia, la suspensión de Mia en el tenis aún vigente y la aparición de Keira Watson, una rival tan feroz como atractiva, todo parece estar en contra de ellas. Y cuando un oscuro secreto del pasado de Olivia amenaza con destruir lo que queda, su relación pende de un hilo.\n\nPero a veces, incluso cuando todo indica que debes alejarte, descubres que el amor verdadero no sigue la lógica... sino que va más allá de la razón.",
     "pages": 178,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama",
+      "Thriller"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Deporte",
+      "Familia",
+      "Crimen",
+      "Queer",
+      "Música"
+    ],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Entrenadora",
+      "Deportista"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s305afap",
+        "nombre": "Olivia Stone",
+        "profesiones": [
+          "Entrenadora"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 41
+      },
+      {
+        "id": "pmy4s305as0z",
+        "nombre": "Mia Stevens",
+        "profesiones": [
+          "Deportista"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 20
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Mentora × Aprendiz",
+      "Veterana × Novata"
+    ],
     "tropes": [
-      "Age Gap"
+      "Age Gap",
+      "May-December Romance",
+      "Hurt/Comfort",
+      "Jealousy Trope",
+      "Love Triangle",
+      "Second Chance Romance"
     ],
+    "edad": [
+      "+40",
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Nueva York",
+        "ciudad": "Nueva York",
+        "localidad": null,
+        "lugares": [
+          "Hilton de Nueva York",
+          "Sexta Avenida",
+          "Bowery y su terraza",
+          "Sede del Tribunal de Arbitraje Deportivo (TAS/CAS)",
+          "Villa de Scarsdale con pista de tenis privada",
+          "Centro Nacional de Tenis Billie Jean King",
+          "Pista central del US Open",
+          "Restaurantes y discotecas de Nueva York",
+          "Calle Houston",
+          "Viviendas sociales próximas al lugar del intento de secuestro",
+          "Antigua residencia de Olivia en Sea Bright",
+          "Playa de Sea Bright"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad",
+      "Cafetería",
+      "Restaurante",
+      "Viaje"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Abandono",
+      "Abuso Emocional / Gaslighting",
+      "Abuso Sexual",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Autolesión",
+      "Conflictos Familiares",
+      "Consentimiento Dudoso (Dub-Con)",
+      "Contenido Adulto (R18)",
+      "Depresión",
+      "Distanciamiento Familiar / Rechazo",
+      "Drogas / Consumo de Sustancias",
+      "Enfermedad Terminal",
+      "Homofobia",
+      "Lesbofobia",
+      "Manipulación Psicológica",
+      "Maltrato Físico",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Pornografía de Venganza",
+      "Secuestro / Cautiverio",
+      "Sin Consentimiento (Non-Con)",
+      "Suicidio / Intento de Suicidio",
+      "Trauma Mental",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 3,
+    "rapidez_romance": null,
     "formato": "Dúo",
     "adaptacion": null,
-    "sagaName": "Olivia and Mia",
+    "sagaName": "The Olivia and Mia Series",
     "sagaNum": 2,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#fdbc84",
-    "ubicaciones": null
+    "spine_color": "#fdbc84"
   },
   {
     "id": "b_1779391671302_nkake",
@@ -59555,23 +61861,129 @@
     "synopsis": "Ava Greenfell, madre soltera y trabajadora a tiempo completo, intenta mantener el equilibrio mientras lidia con un nuevo y desconcertante sentimiento: está enamorada de su mejor amiga, Skylar.\n\nDurante trece años, Skylar Call ha amado a Ava en silencio, convencida de que su amor no tiene futuro. Pero cuando Ava sale del armario y empieza a explorar su sexualidad, todo cambia… especialmente después de una noche y una propuesta inesperada.\n\nCruzar la línea podría arruinar su amistad para siempre.\n¿O será justo lo que ambas necesitaban para descubrir algo más?",
     "pages": 171,
     "isbn": "9798991718936",
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Bisexual",
+      "Coming Out",
+      "Familia",
+      "Feminismo",
+      "Queer"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Asistente / Secretaria"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rm9fwjgn",
+        "nombre": "Ava Greenfell",
+        "profesiones": [
+          "Asistente / Secretaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      },
+      {
+        "id": "pmy4rm9fw0iq",
+        "nombre": "Skylar Call",
+        "profesiones": [
+          "Asistente / Secretaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
     "tropes": [
-      "Friends to Lovers"
+      "Friends to Lovers",
+      "Bi Awakening",
+      "Coming Out tardío",
+      "Friends with Benefits",
+      "Found Family",
+      "Hurt/Comfort",
+      "Sex Toys / Juguetes Sexuales",
+      "Unrequited Love",
+      "Workplace Romance"
     ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Utah",
+        "ciudad": "Salt Lake City",
+        "localidad": null,
+        "lugares": [
+          "Despacho del Sr. Jolley",
+          "Cubículos y oficinas del equipo legal",
+          "Apartamento de Ava",
+          "Apartamento de Skylar",
+          "Casa de los padres de Ava en Draper",
+          "Casa de los padres de Skylar",
+          "Guardería de Zoe",
+          "Colegio de Gus",
+          "Iglesia mormona a la que acuden Shea y los niños",
+          "Cafetería y restaurantes de Salt Lake City",
+          "Vivienda adosada de tres habitaciones en Sandy donde conviven durante el epílogo"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Empresa",
+      "Ciudad",
+      "Restaurante",
+      "Cafetería"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
-    "spicy": null,
-    "formato": null,
+    "content_warnings": [
+      "Abuso Emocional / Gaslighting",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Distanciamiento Familiar / Rechazo",
+      "Gordofobia / Fobia Corporal",
+      "Homofobia",
+      "Infidelidad",
+      "Maltrato Físico",
+      "Manipulación Psicológica",
+      "Misoginia",
+      "Outing (revelar orientación sin consentimiento)",
+      "Trauma Religioso"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": "Saga",
     "adaptacion": null,
-    "sagaName": null,
-    "sagaNum": null,
+    "sagaName": "Los estantes rotos",
+    "sagaNum": 4,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -59582,12 +61994,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#fbcbb8",
-    "ubicaciones": null
+    "spine_color": "#fbcbb8"
   },
   {
     "id": "b_1779391698188_vws6x",
@@ -60160,7 +62574,7 @@
   },
   {
     "id": "b_1779392009729_f4cjy",
-    "title": "Lesbians In Space: Where No Man Has Gone Before",
+    "title": "Lesbians in Space: Where No Man Has Gone Before",
     "authors": [
       "J.S. Fields",
       "Heather Tracy",
@@ -60171,23 +62585,102 @@
     "synopsis": "Mantequilla y chocolate. Queso y vino. Sexo y rock n’ roll. La historia está llena de grandes maridajes… prepárate para el próximo: lesbianas y el espacio.\n\nAcompaña a intrépidas exploradoras en su viaje a los confines de la galaxia: planetas extraños, estaciones espaciales, alienígenas fascinantes y aventuras interestelares. Entre naves, contrabandistas, reinas galácticas y dioses caprichosos, estas historias combinan lo mejor de la ciencia ficción y la space opera con una mirada sáfica única.",
     "pages": 345,
     "isbn": "9781960247421",
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Ciencia Ficción",
+      "Aventura",
+      "Drama",
+      "Comedia Romántica"
     ],
-    "subgenres": [],
+    "subgenres": [
+      "Queer",
+      "Autodescubrimiento",
+      "Deporte",
+      "Magia",
+      "Música",
+      "Familia",
+      "Celebridad",
+      "Crimen",
+      "Erótica",
+      "Trans",
+      "No Binarie",
+      "Sobrenatural",
+      "Universidad"
+    ],
     "identidades": [],
-    "characters": [],
+    "characters": [
+      "Artista",
+      "Cantante",
+      "Investigadora",
+      "Científica",
+      "Cazadora",
+      "Militar"
+    ],
+    "protagonistas": [],
     "dinamicas": [],
-    "tropes": [],
+    "tropes": [
+      "Strangers to Lovers",
+      "Second Chance Romance",
+      "Forced Proximity",
+      "Opposites Attract",
+      "Stranded Together",
+      "Workplace Romance",
+      "Hurt/Comfort"
+    ],
+    "edad": [],
+    "pais_cultura": [
+      "Mundo fantástico"
+    ],
+    "ubicaciones": [],
+    "epoca": "Futurista",
+    "periodo": null,
+    "tipo_mundo": "Ciencia ficción",
+    "entornos": [
+      "Viaje",
+      "Ciudad",
+      "Campo",
+      "Empresa",
+      "Universidad",
+      "Hospital",
+      "Isla",
+      "Mundo criminal"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
+    "content_warnings": [
+      "Abuso de Poder",
+      "Abuso Emocional / Gaslighting",
+      "Abuso Sexual",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Depresión",
+      "Distanciamiento Familiar / Rechazo",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Maltrato Físico",
+      "Manipulación Psicológica",
+      "PTSD / Trauma",
+      "Secuestro / Cautiverio",
+      "Suicidio / Intento de Suicidio",
+      "Trauma Mental",
+      "Violencia sobre Personajes Secundarios"
+    ],
     "spicy": null,
+    "rapidez_romance": null,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -60198,16 +62691,18 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#33286c",
-    "ubicaciones": null
+    "spine_color": "#33286c"
   },
   {
     "id": "b_1779392038542_3o6sg",
-    "title": "Le Poids du Silence: Phenix Sports Club",
+    "title": "Le Poids du Silence",
     "authors": [
       "Alice Lipsey"
     ],
@@ -60216,30 +62711,139 @@
     "synopsis": "Avery Parker fue una leyenda de la gimnasia estadounidense, hasta que su cuerpo se rindió y los abusos que sufrió la obligaron al silencio. Rota, desapareció del circuito… hasta que Suki Nakamura, antigua campeona y directora de un club en Tokio, le ofrece tiempo, respeto y una segunda oportunidad.\n\nEntre cerezos en flor y aparatos de madera pulida, Avery descubre un nuevo lenguaje: lentitud, ternura y reaprendizaje. Y, poco a poco, surge un vínculo frágil e intenso que podría convertirse en un amor capaz de salvar vidas.",
     "pages": 241,
     "isbn": "9782492201400",
+    "wattpad": null,
     "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Drama",
+      "Contemporánea"
     ],
     "subgenres": [
-      "Deporte"
+      "Deporte",
+      "Queer",
+      "Crimen",
+      "Coming Out",
+      "Autodescubrimiento",
+      "Celebridad",
+      "Feminismo"
     ],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
-    "edad": [],
-    "pais_cultura": [],
+    "identidades": [
+      "Femme",
+      "Lesbiana"
+    ],
+    "characters": [
+      "Deportista",
+      "Entrenadora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s424def0",
+        "nombre": "Avery Parker",
+        "profesiones": [
+          "Deportista"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": 24
+      },
+      {
+        "id": "pmy4s424dm69",
+        "nombre": "Suki Takeda",
+        "profesiones": [
+          "Entrenadora"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Strangers to Lovers",
+      "Hurt/Comfort"
+    ],
+    "edad": [
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [
+      "Japón"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Japón",
+        "region": "Prefectura de Osaka",
+        "ciudad": "Osaka",
+        "localidad": null,
+        "lugares": [
+          "Barcelona: instalaciones de la competición internacional de gimnasia",
+          "Atlanta: centro de entrenamiento del TeamUSA",
+          "Domicilio de Avery",
+          "Parque Piedmont",
+          "Centro de rehabilitación Hopewell en Wisteria Lane NE",
+          "Restaurante Willow & Raye en Midtown",
+          "Estudio televisivo USPN en Fairmont Street y sedes de medios de comunicación",
+          "Osaka: aeropuerto internacional de Kansai",
+          "Puente Sky Gate",
+          "Domicilio de Suki y su jardín japonés",
+          "Phenix Sports Club",
+          "Castillo de Osaka",
+          "Jardines Nishinomaru",
+          "Puente Gokurakubashi",
+          "Calles comerciales y recreativas de Osaka",
+          "Jardines con cerezos en flor",
+          "Templo budista Shitennō-ji",
+          "Salón de té japonés y oficinas del bufete Field & Simons en el edificio Osaka Kokusai"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad",
+      "Viaje",
+      "Oficina",
+      "Restaurante",
+      "Empresa"
+    ],
+    "idioma_original": "Francés",
     "pais_origen": [
       "Francia"
     ],
     "ambientacion": [],
-    "content_warnings": [],
-    "spicy": null,
-    "formato": null,
+    "content_warnings": [
+      "Abuso de Poder",
+      "Abuso Emocional / Gaslighting",
+      "Abuso Infantil",
+      "Abuso Sexual",
+      "Acoso Sexual",
+      "Adulto con Menor (relación)",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Depresión",
+      "Lesbofobia",
+      "Maltrato Físico",
+      "Manipulación Psicológica",
+      "Sin Consentimiento (Non-Con)",
+      "Trauma Mental",
+      "Violación",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": "Saga",
     "adaptacion": null,
-    "sagaName": null,
+    "sagaName": "Phenix Sports Club",
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "FR",
@@ -60250,12 +62854,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#b194ac",
-    "ubicaciones": null
+    "spine_color": "#b194ac"
   },
   {
     "id": "b_1779392066124_rwse6",
@@ -60268,40 +62874,141 @@
     "synopsis": "Adéntrate en un mundo donde los villanos reinan, su oscuridad es irresistible y sus pasiones indomables.\n\nEstas no son las historias que recuerdas\n\nEstas son las que nunca olvidarás.\n\n\nDos reinas. Un vínculo mortal.\n\nNyxara, la feroz Reina Dragón, protege su bosque con fuego implacable. Vaela, la astuta Bruja del Mar, teje tratos mortales con consecuencias devastadoras. Capturada y traicionada, Vaela se convierte en prisionera de Nyxara, un peón en un juego de venganza contra un rey que pretende destruirlas a ambas.\n\nPero a medida que el odio se convierte en deseo y la pasión se enciende, su vínculo podría salvar su mundo... o destruirlo.\n\nWicked Depths es una fantasía oscura y sáfica de amor prohibido, tratos peligrosos y poder monstruoso.",
     "pages": 211,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Aventura",
+      "Drama"
     ],
     "subgenres": [
       "Dark Romance",
-      "Erótica"
+      "Erótica",
+      "Magia",
+      "Sobrenatural"
     ],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Cambiaformas",
+      "Realeza",
+      "Reina Dragón",
+      "Soberana del reino",
+      "Bruja"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rn2mmlwp",
+        "nombre": "Nyxara",
+        "profesiones": [
+          "Reina Dragón",
+          "Soberana del reino"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 17
+      },
+      {
+        "id": "pmy4rn2mncwj",
+        "nombre": "Vaela",
+        "profesiones": [
+          "Bruja"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Switch × Switch",
+      "Dominante × Sumisa",
+      "Fría × Cálida",
+      "Caos × Control"
+    ],
     "tropes": [
-      "Enemies to Lovers"
+      "Enemies to Lovers",
+      "Forced Proximity",
+      "Hurt/Comfort",
+      "Opposites Attract",
+      "Strangers to Lovers",
+      "Jealousy Trope"
+    ],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Mundo fantástico"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Mundo fantástico",
+        "region": "Varellith",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Cámara de guerra de Varethorne",
+          "Sala del trono",
+          "Habitaciones de Nyxara",
+          "Celda donde mantienen inicialmente prisionera a Vaela",
+          "Campamento del rey humano Aldric",
+          "Acantilados orientales",
+          "Fronteras de Varellith",
+          "Río y sus guardianes",
+          "Cámara submarina de las medusas Luma y Neridia",
+          "Bosque y territorios afectados",
+          "Campo de batalla",
+          "Ciudad en ruinas donde Nyxara recuerda la muerte del primer rey"
+        ]
+      }
+    ],
+    "epoca": "Medieval",
+    "periodo": null,
+    "tipo_mundo": "Fantasía",
+    "entornos": [
+      "Palacio",
+      "Campo",
+      "Viaje"
+    ],
+    "idioma_original": null,
+    "pais_origen": [
+      "Estados Unidos"
     ],
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Abuso de Poder",
+      "Contenido Adulto (R18)",
+      "Guerra / Conflicto Armado",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Secuestro / Cautiverio",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
-    "spine_color": "#170e2d",
-    "ubicaciones": null
+    "spine_color": "#170e2d"
   },
   {
     "id": "b_1779392354784_m0a5i",
@@ -61030,23 +63737,138 @@
     "synopsis": "Entre Nicola Albright KC y Geeta Sachdeva nunca hubo química… al menos no de la buena. Su rivalidad dejó cicatrices y un historial de tensiones que todos en Oxford conocen demasiado bien: la arrogante abogada estrella frente a la madre más querida del círculo social.\n\nPero los años y un divorcio después, el destino las coloca a escasos metros de distancia en el apacible pueblo de Iffley. Lo que empieza como una tregua incómoda pronto revela que la línea entre enemistad y complicidad es mucho más fina de lo que creían.\n\nCon hijas que las adoran a destiempo, viejas heridas que aún escuecen y una atracción que se niega a ser ignorada, Nicola y Geeta deberán decidir si están dispuestas a derribar los muros que levantaron… o a perder la oportunidad de descubrir lo que podría haber estado siempre allí.",
     "pages": 379,
     "isbn": "9798282460025",
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Coming Out",
+      "Familia",
+      "Queer",
+      "Interracial",
+      "Feminismo"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Abogada",
+      "Asistente / Secretaria"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rrqbd9bn",
+        "nombre": "Geeta Sachdeva",
+        "profesiones": [
+          "Asistente / Secretaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 56
+      },
+      {
+        "id": "pmy4rrqbdns8",
+        "nombre": "Nicola Albright",
+        "profesiones": [
+          "Abogada"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 70
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Fría × Cálida",
+      "Grumpy × Sunshine",
+      "Feroz × Tierna",
+      "Seria × Divertida"
+    ],
     "tropes": [
-      "Enemies to Lovers"
+      "Enemies to Lovers",
+      "Hurt/Comfort",
+      "Jealousy Trope",
+      "Lesbian Awakening",
+      "Coming Out tardío",
+      "Opposites Attract",
+      "One Night Stand → More",
+      "Secret Relationship"
+    ],
+    "edad": [
+      "+40"
+    ],
+    "pais_cultura": [
+      "Reino Unido"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Reino Unido",
+        "region": "Inglaterra",
+        "ciudad": "Oxford",
+        "localidad": null,
+        "lugares": [
+          "Casa de Geeta",
+          "Casa de Nicola",
+          "Tribunales de Oxford",
+          "Museo Ashmolean",
+          "Jardín Botánico de Oxford",
+          "G&D's Ice Cream Shop",
+          "Hinksey Park y su lago",
+          "Río Cherwell",
+          "Praderas y caminos junto al río",
+          "Cementerio junto a la iglesia donde Geeta se sienta a llorar",
+          "Pub The Turf",
+          "Pub Jolly Farmers",
+          "Pub The Prince of Wales",
+          "Jardines y patios de los colleges de Oxford",
+          "Hotel situado en el límite de Iffley Village y Oxford"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad",
+      "Oficina",
+      "Empresa",
+      "Universidad",
+      "Cafetería",
+      "Restaurante"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Reino Unido"
     ],
     "ambientacion": [],
+    "content_warnings": [
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Distanciamiento Familiar / Rechazo",
+      "Homofobia",
+      "Infertilidad / Pérdida Gestacional",
+      "Lesbofobia",
+      "Misoginia",
+      "Outing (revelar orientación sin consentimiento)",
+      "Parto / Complicaciones",
+      "Queerofobia / LGTBfobia"
+    ],
     "spicy": 4,
+    "rapidez_romance": 3,
     "formato": "Trilogía",
     "adaptacion": null,
-    "sagaName": "Oxford Romance",
+    "sagaName": "Oxford Romance Book",
     "sagaNum": 3,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -61057,15 +63879,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Reino Unido"
-    ],
-    "spine_color": "#8dd6da",
-    "ubicaciones": null
+    "spine_color": "#8dd6da"
   },
   {
     "id": "b_1779393030103_7n00e",
@@ -61294,21 +64115,130 @@
     "synopsis": "Imogen Scott siempre ha sido la mejor aliada: nunca falta a las reuniones de la Pride Alliance, conoce el discurso queer mejor que nadie y apoya incondicionalmente a sus amigas. Pero cuando visita a Lili, su mejor amiga en la universidad, descubre que Lili ha contado a todo el mundo que ellas dos salieron juntas.\n\nDe pronto, Imogen se encuentra atrapada en una mentira que pone en duda todo lo que creía saber de sí misma. Y mientras pasa más tiempo con Tessa, la encantadora y desordenada mejor amiga de Lili, empieza a preguntarse si su supuesta “verdad” —ser completamente heterosexual— ha sido tan real como pensaba.\n\nCon humor, ternura y perspicacia, Becky Albertalli explora la amistad, la identidad y los giros inesperados del primer amor.",
     "pages": 432,
     "isbn": "9780063045897",
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Comedia Romántica",
+      "Contemporánea",
+      "YA"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Bisexual",
+      "Coming of Age",
+      "Universidad",
+      "Coming Out",
+      "Queer",
+      "Small Town"
+    ],
+    "identidades": [
+      "Femme",
+      "Butch"
+    ],
+    "characters": [
+      "Empleada",
+      "Estudiante"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rxng3bpz",
+        "nombre": "Imogen Scott",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 18
+      },
+      {
+        "id": "pmy4rxng3c95",
+        "nombre": "Tessa Minsky",
+        "profesiones": [
+          "Estudiante"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": 18
+      }
+    ],
+    "dinamicas": [
+      "Butch × Femme"
+    ],
+    "tropes": [
+      "Bi Awakening",
+      "Friends to Lovers",
+      "Strangers to Lovers"
+    ],
+    "edad": [
+      "Young Adult (15–18)"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Nueva York",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Blackwell College (campus universitario)",
+          "Rosewood Hall (residencia universitaria donde se alojan Lili",
+          "Habitación de Lili",
+          "Habitación de Tessa",
+          "Rainbow Manor (casa queer donde viven personas y se organizan actividades comunitarias)",
+          "Winterfield (espacio de restauración y reunión del campus)",
+          "Túneles subterráneos que conectan edificios universitarios",
+          "Cafetería y comedor universitarios",
+          "Restaurante llamado Diner",
+          "Hand-Me-Down Closet (tienda de segunda mano situada en un centro comercial próximo al campus)",
+          "Penn Yan High School",
+          "Casa familiar de Imogen",
+          "Casa de Lili",
+          "Casa de Gretchen",
+          "Seneca Farms (heladería donde Imogen y Lili trabajaron durante un verano)",
+          "Birkett Mills (lugar donde se encuentra la plancha utilizada para elaborar el famoso panqueque gigante de Penn Yan)",
+          "Yates County Fair (feria del condado mencionada en recuerdos)",
+          "Pride Alliance (grupo queer del instituto de Imogen). Watkins Glen"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": "2022",
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Universidad",
+      "Instituto",
+      "Ciudad",
+      "Cafetería",
+      "Restaurante",
+      "Pueblo pequeño"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
-    "spicy": 1,
+    "content_warnings": [
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Acoso / Hostigamiento",
+      "Bifobia",
+      "Bullying",
+      "Homofobia",
+      "Queerofobia / LGTBfobia"
+    ],
+    "spicy": 0,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -61319,15 +64249,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
-    "spine_color": "#ea90ac",
-    "ubicaciones": null
+    "spine_color": "#ea90ac"
   },
   {
     "id": "b_1779393433604_e9rzs",
@@ -62535,42 +65464,155 @@
     "id": "b_1779462513247_go404",
     "title": "Captive in the Underworld",
     "authors": [
-      "Eden Emory"
+      "Lianyu Tan"
     ],
     "year": 2021,
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1603870306i/55812571.jpg",
     "synopsis": "En la tierra de los muertos, la palabra de la reina Hades es absoluta. Lo que desea, lo obtiene. Y lo que ahora ansía es a la diosa de la primavera.\n\nPerséfone, asfixiada por la estricta vigilancia y el control de Deméter, jamás ha conocido la verdadera libertad. Su madre ha rechazado cada pretendiente y sofocado cada anhelo. Pero cuando Hades la arrastra al inframundo, Perséfone se enfrenta a un destino aún más sombrío: la eternidad bajo el poder de una soberana implacable.\n\nIgnorando lágrimas y súplicas, Hades exige obediencia... en todos los sentidos. Y, sin embargo, algo peligroso comienza a florecer en el corazón de Perséfone: un deseo prohibido, tan oscuro como irresistible.\n\nElla sueña con volver a sentir el sol sobre su piel.\nHades está decidida a retenerla para siempre.",
     "pages": 316,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Fantasía",
       "Fantasía Urbana",
-      "Romance"
+      "Romance",
+      "Drama",
+      "Acción"
     ],
     "subgenres": [
       "Dark Romance",
-      "Erótica"
+      "Erótica",
+      "Mitología",
+      "Sobrenatural",
+      "Familia",
+      "Autodescubrimiento",
+      "Magia",
+      "BDSM",
+      "Queer"
     ],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
-    "tropes": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Diosa"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s781rpep",
+        "nombre": "Perséfone",
+        "profesiones": [
+          "Diosa"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 12
+      },
+      {
+        "id": "pmy4s781rzr6",
+        "nombre": "Hades",
+        "profesiones": [
+          "Diosa"
+        ],
+        "identidades": [],
+        "edad": 21
+      }
+    ],
+    "dinamicas": [
+      "Dark × Light"
+    ],
+    "tropes": [
+      "Arranged Marriage",
+      "Forced Proximity",
+      "Unrequited Love",
+      "Sex Toys / Juguetes Sexuales"
+    ],
+    "edad": [
+      "Young Adult (15–18)",
+      "New Adult (18–24)"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [
+      {
+        "pais": "Grecia",
+        "region": "Inframundo",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Palacio de Hades",
+          "Habitaciones de Perséfone",
+          "Salón del trono",
+          "Biblioteca del Inframundo",
+          "Río Estigia",
+          "Río Phlegethon",
+          "Río Lete",
+          "Arboleda de Perséfone",
+          "Gran sauce del Inframundo",
+          "Casa de baños",
+          "Establos",
+          "Templo dedicado a Gaia donde se celebra la boda",
+          "Residencia de Deméter en la superficie",
+          "Sótano de la casa de Deméter donde Perséfone estuvo encerrada durante su infancia",
+          "Palacio de Zeus",
+          "Lugar de celebración de los dioses"
+        ]
+      }
+    ],
+    "epoca": "Antigua",
+    "periodo": null,
+    "tipo_mundo": "Fantasía",
+    "entornos": [
+      "Palacio",
+      "Campo",
+      "Isla",
+      "Viaje"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
-    "spicy": null,
+    "content_warnings": [
+      "Abuso de Poder",
+      "Abuso Emocional / Gaslighting",
+      "Abuso Infantil",
+      "Abuso Sexual",
+      "Acoso Sexual",
+      "Alcohol",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Distanciamiento Familiar / Rechazo",
+      "Maltrato / Muerte de Animal",
+      "Maltrato Físico",
+      "Manipulación Psicológica",
+      "Muerte",
+      "Relación Tóxica",
+      "Secuestro / Cautiverio",
+      "Sin Consentimiento (Non-Con)",
+      "Trauma Mental",
+      "Violación",
+      "Violencia Doméstica",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
     "formato": "Dúo",
     "adaptacion": null,
-    "sagaName": "Queen Hades",
+    "sagaName": "Novela independiente. El EPUB no la identifica como parte de una saga.",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#151515",
-    "ubicaciones": null
+    "spine_color": "#151515"
   },
   {
     "id": "b_1779462551001_lwu31",
@@ -76504,33 +79546,164 @@
     "cover": "https://s3.amazonaws.com/romance.io/books/large/65a65329cc58d24a3601d4fc.jpg",
     "synopsis": "Es la historia de amor navideña perfecta.\n\nMargot Murray es una empresaria recién soltera y de alto vuelo, sin ningún interés en un romance navideño cursi.\n\nBen Gibson es un enamorado desafortunado que necesita una mujer para llevar a casa durante las fiestas.\n\nJuntos, hacen un pacto: Margot consigue dos semanas maravillosas lejos de Londres, en una mansión de ensueño, a cambio de hacerse pasar por la novia de Ben.\n\nLa historia solo puede ir en una dirección. Margot está segura de que se enamorará de verdad.\n\nY lo hace.\n\nDe la hermana de Ben, Ellie.",
     "pages": 352,
-    "isbn": "9781405952149",
+    "isbn": "9781639106035",
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Comedia Romántica",
+      "Contemporánea",
+      "Drama"
     ],
     "subgenres": [
-      "Navidad"
+      "Navidad",
+      "Familia",
+      "Queer",
+      "Autodescubrimiento"
     ],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Consultora",
+      "Organizadora de eventos",
+      "Turismo"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rvqjb473",
+        "nombre": "Margot May Murray",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmy4rvqjbmfx",
+        "nombre": "Ellie Gibson",
+        "profesiones": [
+          "Turismo"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
     "tropes": [
       "Fake Relationship",
       "Secret Relationship",
       "Forced Proximity",
-      "Forbidden Love"
+      "Forbidden Love",
+      "Friends to Lovers",
+      "Hurt/Comfort",
+      "Strangers to Lovers",
+      "Vacation Romance"
     ],
-    "edad": [],
+    "edad": [
+      "25–39"
+    ],
     "pais_cultura": [
       "Reino Unido"
     ],
+    "ubicaciones": [
+      {
+        "pais": "Reino Unido",
+        "region": "Cheshire",
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Habitaciones de invitados",
+          "Dormitorio de Ellie",
+          "Comedor principal",
+          "Salones familiares",
+          "Chesterfield del salón",
+          "Jardines y terrenos de la finca",
+          "Lago y banco junto al agua donde Margot y Ellie comparten momentos románticos",
+          "Invernadero donde pasan parte de la noche",
+          "Zona de acceso y camino de entrada de la mansión",
+          "Casa del jardinero",
+          "Establos y zonas exteriores",
+          "Mercado navideño",
+          "Pista de hielo",
+          "Calles y comercios de Chester",
+          "Autopista M56",
+          "Antiguo apartamento de Margot en Islington",
+          "Antigua agencia de marketing de Margot en Soho",
+          "Apartamento de Margot",
+          "Parque de Manchester al que llevan a pasear a su perro"
+        ]
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Chester (Margot y Ellie realizan una salida y hacen compras navideñas",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "caps. 7–12). Manchester (aparece en el epílogo",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Gibson Manor",
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Reino Unido",
+        "region": null,
+        "ciudad": "Ellie en Manchester",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": "2023",
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Campo",
+      "Empresa",
+      "Restaurante",
+      "Viaje",
+      "Ciudad"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
+    "content_warnings": [
+      "Abandono",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Abuso Emocional / Gaslighting",
+      "Conflictos Familiares",
+      "Enfermedad Terminal",
+      "Homofobia",
+      "Lesbofobia",
+      "Manipulación Psicológica",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Queerofobia / LGTBfobia",
+      "Relación Tóxica",
+      "PTSD / Trauma",
+      "Trauma Mental",
+      "Violencia sobre Personajes Secundarios"
+    ],
     "spicy": 1,
+    "rapidez_romance": 4,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -76541,12 +79714,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#08ac84",
-    "ubicaciones": null
+    "spine_color": "#08ac84"
   },
   {
     "id": "b_1780041832000_mk5z4",
@@ -77001,31 +80176,135 @@
     "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1641325670i/57730503.jpg",
     "synopsis": "Tras un escándalo en Los Ángeles, la organizadora de eventos Morgan Ross se refugia en su pueblo natal, un lugar lleno de recuerdos dolorosos. Allí se reencuentra con Rachel Reed, su antigua mejor amiga y primer amor, quien ahora dirige la granja de árboles familiar.\n\nAl descubrir que la granja está en peligro debido a la presión corporativa, Morgan decide usar su talento para organizar una gran recaudación de fondos y salvar el sustento del pueblo.\n\nA pesar de la tensión del pasado y la innegable química actual, Morgan intenta convencerse de que su relación con Rachel será puramente profesional, aunque el ambiente navideño parece indicar lo contrario.",
     "pages": 320,
-    "isbn": "9781496738950",
+    "isbn": "9781496738967",
+    "wattpad": null,
+    "ship": [],
     "genres": [
       "Romance",
-      "Contemporánea"
+      "Contemporánea",
+      "Comedia Romántica",
+      "Drama"
     ],
     "subgenres": [
       "Navidad",
-      "Small Town"
+      "Small Town",
+      "Autodescubrimiento",
+      "Bisexual",
+      "Familia",
+      "Queer"
     ],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Granjera",
+      "Organizadora de eventos"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rsdplhv8",
+        "nombre": "Morgan Ann Ross",
+        "profesiones": [
+          "Organizadora de eventos"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 25
+      },
+      {
+        "id": "pmy4rsdplkj4",
+        "nombre": "Rachel Reed",
+        "profesiones": [
+          "Granjera"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 25
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
     "tropes": [
       "Second Chance Romance",
-      "Friends to Lovers"
+      "Friends to Lovers",
+      "Slow Burn",
+      "Found Family",
+      "Opposites Attract"
     ],
-    "edad": [],
-    "pais_cultura": [],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "California",
+        "ciudad": "Fern Falls",
+        "localidad": null,
+        "lugares": [
+          "Reed Family Tree Farm",
+          "Casa principal de la familia Reed",
+          "Cabaña de invitados de Rachel",
+          "Granero de la granja",
+          "Pajar donde Morgan y Rachel se reúnen y comparten momentos íntimos",
+          "Terreno de cultivo y venta de árboles de Navidad",
+          "Zona de acampada en el bosque",
+          "Hoguera del campamento",
+          "Lago donde Morgan y su padre visitan el banco conmemorativo de su madre",
+          "The Barnes Events Company",
+          "Sand Bar",
+          "Tienda general de Fern Falls",
+          "Mercado y calles comerciales del pueblo",
+          "Plaza y escenario del festival",
+          "Recinto de Enchanted Evenings",
+          "Casa de Jim",
+          "Casa de Regina en Pasadena",
+          "Nuevo estudio y galería de arte de Rachel en la antigua casa familiar",
+          "R&R Resort and Events Center"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": "2022",
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad",
+      "Campo",
+      "Oficina",
+      "Empresa",
+      "Cafetería",
+      "Restaurante",
+      "Viaje",
+      "Pueblo pequeño"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
+    "content_warnings": [
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Distanciamiento Familiar / Rechazo",
+      "Infidelidad",
+      "Muerte",
+      "Muerte de un Ser Querido"
+    ],
     "spicy": 4,
+    "rapidez_romance": 2,
     "formato": "Dúo",
     "adaptacion": null,
     "sagaName": "Fern Falls",
     "sagaNum": 1,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -77036,15 +80315,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
-    "spine_color": "#1a4695",
-    "ubicaciones": null
+    "spine_color": "#1a4695"
   },
   {
     "id": "b_1780044272388_0x83p",
@@ -82235,20 +85513,59 @@
     "cover": "https://s3.amazonaws.com/romance.io/books/large/68641990754ee7a4bc931446.jpg",
     "synopsis": "Rose necesita una esposa para ascender en el trabajo. Sierra necesita una esposa para cobrar su herencia. Casarse parece la solución perfecta… si no se odiaran.\n\nRose Cannon apenas mantiene su vida a flote, pero es impecable en su trabajo, hasta que finge estar comprometida con su caótica compañera de piso. Sierra Hayashi, incapaz de mantener una relación más de tres meses, ve acercarse la fecha límite para reclamar su herencia sin una esposa a la vista.\n\nUna noche impulsiva en Las Vegas lo cambia todo: un matrimonio de conveniencia que resuelve ambos problemas. Ahora solo queda lo más difícil: convivir, fingir amor… y descubrir si el desprecio que se tienen es tan real como creen.",
     "pages": 338,
-    "isbn": "9781917751025",
+    "isbn": "9781917751018",
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
     "subgenres": [
-      "BDSM"
+      "BDSM",
+      "Familia",
+      "Queer",
+      "Autodescubrimiento"
     ],
     "identidades": [
       "Grumpy",
-      "Sunshine"
+      "Sunshine",
+      "Femme"
     ],
-    "characters": [],
+    "characters": [
+      "Asistente / Secretaria",
+      "Investigadora"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rnjlk9ap",
+        "nombre": "Rose Charlotte Cannon",
+        "profesiones": [
+          "Investigadora"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 26
+      },
+      {
+        "id": "pmy4rnjlk0qq",
+        "nombre": "Sierra Kimiko Hayashi",
+        "profesiones": [
+          "Asistente / Secretaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 30
+      }
+    ],
     "dinamicas": [
-      "Grumpy × Sunshine"
+      "Grumpy × Sunshine",
+      "Femme × Femme",
+      "Caos × Control",
+      "Introvertida × Extrovertida",
+      "Switch × Switch"
     ],
     "tropes": [
       "Fake Relationship",
@@ -82258,19 +85575,82 @@
       "Second Chance Romance",
       "Forced Proximity",
       "Slow Burn",
-      "Workplace Romance"
+      "Workplace Romance",
+      "Roommates",
+      "Only One Bed",
+      "Opposites Attract",
+      "Hurt/Comfort",
+      "Sex Toys / Juguetes Sexuales"
     ],
-    "edad": [],
+    "edad": [
+      "25–39"
+    ],
     "pais_cultura": [
       "Estados Unidos"
     ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Washington",
+        "ciudad": "Seattle",
+        "localidad": null,
+        "lugares": [
+          "Apartamento compartido de Rose",
+          "Nuevo laboratorio de investigación en la quinta planta",
+          "Oficinas del bufete Michaelson and Hicks",
+          "Despacho de Lisa",
+          "Casa de Maggie",
+          "Casa y espacios familiares de los Cannon y los Hayashi",
+          "Sendero y bosque donde realizan una excursión y mantienen relaciones sexuales",
+          "Restaurante de comida china para llevar",
+          "Hospital donde ingresan a Rose después de la explosión",
+          "Hotel de Las Vegas",
+          "Strip de Las Vegas",
+          "Capilla Dearly Beloved"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Empresa",
+      "Cafetería",
+      "Restaurante",
+      "Ciudad",
+      "Viaje",
+      "Hospital"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Reino Unido"
+    ],
     "ambientacion": [],
-    "spicy": 4,
+    "content_warnings": [
+      "Abuso Emocional / Gaslighting",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Autolesión",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Depresión",
+      "Distanciamiento Familiar / Rechazo",
+      "Drogas / Consumo de Sustancias",
+      "Gordofobia / Fobia Corporal",
+      "Ideación Suicida",
+      "Infertilidad / Pérdida Gestacional",
+      "Racismo",
+      "Trauma Mental"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 3,
     "formato": "Trilogía",
     "adaptacion": null,
     "sagaName": "Spicy in Seattle",
     "sagaNum": 3,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -82281,15 +85661,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Reino Unido"
-    ],
-    "spine_color": "#9774a9",
-    "ubicaciones": null
+    "spine_color": "#9774a9"
   },
   {
     "id": "b_1780518266172_x96sn",
@@ -82450,35 +85829,154 @@
     "synopsis": "Tras quince años escribiendo una exitosa saga, Sophie Baxter decide pasar una temporada en Nueva Orleans para cerrar un ciclo y escribir su último libro. Lo que no espera es reencontrarse con Jazz Duvall, su intensa aventura de verano, ahora convertida en la ejecutiva al mando de la adaptación cinematográfica de su novela.\n\nJazz acaba de recibir el ascenso de su vida y no puede permitirse errores. Sophie quiere proteger su obra. Ambas acuerdan mantenerlo profesional… pero cuanto más trabajan juntas, más difícil resulta ignorar la atracción que nunca llegó a apagarse.\n\nEntre rodajes, decisiones creativas y sentimientos no resueltos, deberán decidir si su historia pertenece solo al pasado o si aún merece una segunda oportunidad.",
     "pages": 216,
     "isbn": null,
+    "wattpad": null,
+    "ship": [],
     "genres": [
-      "Romance"
+      "Romance",
+      "Contemporánea",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Queer",
+      "Autodescubrimiento",
+      "Familia",
+      "Música",
+      "Feminismo"
+    ],
+    "identidades": [
+      "Butch",
+      "Femme"
+    ],
+    "characters": [
+      "Escritora",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s8gg3ry0",
+        "nombre": "Sophie Baxter",
+        "profesiones": [
+          "Escritora"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": 40
+      },
+      {
+        "id": "pmy4s8gg34s6",
+        "nombre": "Jazlyn Duvall",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 30
+      }
+    ],
+    "dinamicas": [
+      "Butch × Femme",
+      "Dominante × Sumisa"
+    ],
     "tropes": [
       "Second Chance Romance",
-      "Workplace Romance"
+      "Workplace Romance",
+      "Strangers to Lovers",
+      "Sex Toys / Juguetes Sexuales"
     ],
-    "edad": [],
-    "pais_cultura": [],
+    "edad": [
+      "+40",
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Luisiana",
+        "ciudad": "Nueva Orleans",
+        "localidad": null,
+        "lugares": [
+          "Nueva Orleans: French Quarter",
+          "Tranvía de Nueva Orleans",
+          "Restaurante junto al lago Pontchartrain",
+          "Viviendas contiguas de Sophie",
+          "Casa de Sophie",
+          "Vivienda alquilada",
+          "Comedor social",
+          "Platós de rodaje",
+          "Oficinas del estudio",
+          "Salas de reuniones",
+          "Restaurante alquilado para el equipo de la película",
+          "Bares y locales de Bourbon Street. Los Ángeles: oficinas de Medusa Studios",
+          "Hotel Four Seasons",
+          "Salas de reuniones de producción",
+          "Platós y escenarios de rodaje",
+          "Aeropuerto. Ohio: localidad donde Sophie pasó su adolescencia y sufrió el abuso de su profesor. No es una localización visitada durante la trama principal. Michigan: lugar al que se trasladó la familia de Sophie después del juicio",
+          "Tampoco se visita durante la narración principal"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": "2020",
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Empresa",
+      "Ciudad",
+      "Restaurante",
+      "Viaje"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
-    "spicy": null,
-    "formato": null,
+    "content_warnings": [
+      "Abuso de Poder",
+      "Abuso Infantil",
+      "Abuso Sexual",
+      "Acoso Sexual",
+      "Adulto con Menor (relación)",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Autolesión",
+      "Bullying",
+      "Contenido Adulto (R18)",
+      "Depresión",
+      "Distanciamiento Familiar / Rechazo",
+      "Enfermedad Mental",
+      "Hospitalización Psiquiátrica",
+      "Homofobia",
+      "Ideación Suicida",
+      "Maltrato Físico",
+      "Muerte",
+      "PTSD / Trauma",
+      "Secuestro / Cautiverio",
+      "Trauma Mental",
+      "Vergüenza Sexual (Slut Shaming)",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 3,
+    "formato": "Saga",
     "adaptacion": null,
-    "sagaName": null,
+    "sagaName": "Novela independiente. El EPUB no la identifica como parte de una saga.",
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#3489c9",
-    "ubicaciones": null
+    "spine_color": "#3489c9"
   },
   {
     "id": "b_1780518602297_iqjia",
@@ -104863,37 +108361,155 @@
     "synopsis": "Kelly y Megan fueron mejores amigas y el primer amor de la otra hasta que Megan rompió el corazón de Kelly para irse a la universidad. Diez años después, el destino las reúne en un crucero por el Mediterráneo: Kelly trabaja allí como guía y Megan sube a bordo junto a su novia supermodelo.\n\nLa tensión estalla cuando Kelly es asignada como asistente de la pareja. Entre paisajes de la Toscana y vinos italianos, los sentimientos enterrados resurgen con fuerza. Mientras Megan lucha con su ansiedad y una relación en crisis, Kelly debe decidir si protege su corazón o se arriesga de nuevo. Un romance sáfico sobre cómo el pasado nunca se va del todo.",
     "pages": 273,
     "isbn": null,
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
-      "Romance"
+      "Romance",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Familia",
+      "Coming Out",
+      "Segunda Oportunidad"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "CEO",
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4s91pxixd",
+        "nombre": "Megan Doyle",
+        "profesiones": [
+          "CEO"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 28
+      },
+      {
+        "id": "pmy4s91pxyv5",
+        "nombre": "Kelly Smith",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 25
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
     "tropes": [
-      "Friends to Lovers"
+      "Friends to Lovers",
+      "Childhood Friends",
+      "Second Chance Romance",
+      "Forced Proximity",
+      "Vacation Romance",
+      "Secret Relationship",
+      "Love Triangle",
+      "Hurt/Comfort",
+      "Soulmates"
     ],
-    "edad": [],
-    "pais_cultura": [],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Francia"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Francia",
+        "region": "Provenza-Alpes-Costa Azul",
+        "ciudad": "Marsella",
+        "localidad": null,
+        "lugares": [
+          "Crucero: Allure of the Azure",
+          "Cubiertas de pasajeros",
+          "Cubierta 20 y jardín de la azotea",
+          "Cubierta de la piscina",
+          "Bares",
+          "Camarotes del personal",
+          "Mostrador de excursiones",
+          "Tienda Tiffany de la cubierta 10. Marsella: Port de Marseille Fos",
+          "Église Saint-Ferréol les Augustins",
+          "Carretera D164",
+          "Campos de lavanda y rutas ciclistas. Aix-en-Provence y alrededores: Château de Fonscolombe",
+          "Callejones",
+          "Paseo marítimo",
+          "Hotel Cap Estel",
+          "Galería de arte",
+          "Tienda Tiffany. Florencia",
+          "Cattedrale di Santa Maria del Fiore",
+          "Centro histórico",
+          "Restaurantes",
+          "Villa de Steve en las colinas toscanas",
+          "Viñedos",
+          "Campos de girasoles",
+          "Bodega y sala donde se encuentra el cuadro Alcoba de la Tranquilidad",
+          "Exposición de arte de Apocalipsis. Burlington",
+          "Bosque",
+          "Claro secreto denominado Alcoba de la Tranquilidad",
+          "Casa del árbol",
+          "Viviendas de las familias Doyle y Smith",
+          "Instituto de South Burlington"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Viaje",
+      "Ciudad",
+      "Empresa",
+      "Oficina",
+      "Restaurante",
+      "Cafetería",
+      "Instituto"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": null,
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Abuso de Poder",
+      "Adulto con Menor (relación)",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Autolesión",
+      "Conflictos Familiares",
+      "Depresión",
+      "Distanciamiento Familiar / Rechazo",
+      "Drogas / Consumo de Sustancias",
+      "Enfermedad Terminal"
+    ],
     "spicy": 3,
+    "rapidez_romance": 3,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
     "sagaNum": null,
     "source": "other",
+    "traduccion": null,
     "editions": [],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "spine_color": "#51524b",
-    "ubicaciones": null
+    "spine_color": "#51524b"
   },
   {
     "id": "b_1781437278594_7y4eg",
@@ -105068,28 +108684,143 @@
     "synopsis": "Lo que empezó como una noche de venganza se convierte en un vínculo imposible de romper. Abagail Kerrbox, una profesional que evita las emociones, debe recuperar un diamante familiar tras la ruptura de su sobrino. Allí topa con Nicola Bolsinger, la exprometida, quien atraviesa una crisis cargando con las deudas de su hermana. En un giro inesperado, Nicola acepta una propuesta indecente: convertirse en la amante de Abagail a cambio de dinero.\n\nBajo la frialdad de Abagail y el caos de Nicola, ambas descubren una conexión que desafía sus prejuicios. Nicola encuentra en la tía de su ex el apoyo que necesitaba, mientras que Abagail halla la pasión que su vida ordenada ignoraba. Un romance sáfico sobre segundas oportunidades y el peso de la familia.",
     "pages": 370,
     "isbn": "9781960221476",
+    "wattpad": null,
     "ship": [],
     "genres": [
       "Contemporánea",
-      "Romance"
+      "Romance",
+      "Drama"
     ],
-    "subgenres": [],
-    "identidades": [],
-    "characters": [],
-    "dinamicas": [],
+    "subgenres": [
+      "Autodescubrimiento",
+      "BDSM",
+      "Familia"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Empresaria",
+      "Camarera",
+      "Bartender",
+      "Asistente / Secretaria"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy4rx6jqa7y",
+        "nombre": "Nicola Bolsinger",
+        "profesiones": [
+          "Camarera"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 25
+      },
+      {
+        "id": "pmy4rx6jqr3j",
+        "nombre": "Abagail Kerrbox",
+        "profesiones": [
+          "Empresaria"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 50
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme",
+      "Fría × Cálida",
+      "Grumpy × Sunshine",
+      "Rich × Poor",
+      "Jefa × Subordinada",
+      "Switch × Switch",
+      "Seria × Divertida"
+    ],
     "tropes": [
-      "Age Gap"
+      "Age Gap",
+      "May-December Romance",
+      "Forced Proximity",
+      "Hurt/Comfort",
+      "Rich / Poor Romance",
+      "Secret Relationship",
+      "Opposites Attract",
+      "Unrequited Love",
+      "Sex Toys / Juguetes Sexuales"
     ],
-    "edad": [],
-    "pais_cultura": [],
+    "edad": [
+      "25–39",
+      "+40"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": "Massachusetts",
+        "ciudad": "Boston",
+        "localidad": null,
+        "lugares": [
+          "Casa de Abagail en las afueras de Boston",
+          "Bar propiedad de Abagail en Boston",
+          "Oficina y empresa de Abagail",
+          "Biblioteca de la casa",
+          "Dormitorio principal de Abagail",
+          "Habitación de invitados donde se aloja Nicola",
+          "Garaje y entrada de la casa",
+          "Coche de Nicola",
+          "Taller mecánico donde reparan el coche",
+          "Centro de rehabilitación Thrive Wellness",
+          "Hospital al que trasladan a Alanna tras una convulsión",
+          "Casa de Abagail en Cape Cod",
+          "Playa y entorno costero de Cape Cod",
+          "Casa y habitaciones familiares durante la estancia en Cape Cod",
+          "Oficina de la abogada de Abagail",
+          "Consulta médica privada de Nathalie y Lachlan",
+          "Bar y espacios de trabajo donde Nicola realiza sus turnos"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Empresa",
+      "Hospital",
+      "Ciudad",
+      "Viaje"
+    ],
+    "idioma_original": "Inglés",
+    "pais_origen": [
+      "Estados Unidos"
+    ],
     "ambientacion": [],
-    "content_warnings": [],
-    "spicy": 3,
+    "content_warnings": [
+      "Abuso Emocional / Gaslighting",
+      "Acoso / Hostigamiento",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Distanciamiento Familiar / Rechazo",
+      "Infidelidad",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Relación Tóxica",
+      "PTSD / Trauma",
+      "Trauma Mental"
+    ],
+    "spicy": 5,
+    "rapidez_romance": 3,
     "formato": "Trilogía",
     "adaptacion": null,
-    "sagaName": "Love in Massachusetts",
+    "sagaName": "Love in Massachusetts (aparece entre paréntesis en el título del EPUB).",
     "sagaNum": 3,
     "source": "other",
+    "traduccion": null,
     "editions": [
       {
         "lang": "EN",
@@ -105100,15 +108831,14 @@
     ],
     "saficlub": false,
     "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
     "canal_rec": false,
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": [],
-    "pais_origen": [
-      "Estados Unidos"
-    ],
-    "spine_color": "#0c1931",
-    "ubicaciones": null
+    "spine_color": "#0c1931"
   },
   {
     "id": "b_1781467632189_warku",
