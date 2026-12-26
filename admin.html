@@ -710,6 +710,7 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
           <button class="admin-filter-chip" id="afAfrican" onclick="setAdminFilter('african')">🪘 Africanas</button>
           <button class="admin-filter-chip" id="afWattpad" onclick="setAdminFilter('wattpad')">📙 Wattpad</button>
           <button class="admin-filter-chip" id="afRadar" onclick="setAdminFilter('radar')">📡 En el radar</button>
+          <button class="admin-filter-chip" id="afSinPantalla" onclick="setAdminFilter('sinpantalla')">📺 Con serie o película, sin fechas</button>
         </div>
         <span class="admin-results-count" id="adminResultsCount"></span>
       </div>
@@ -1239,6 +1240,46 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
 </div>
 <div class="sub-lbl">Adaptación</div>
 <div class="chip-group" id="adaptacionChips" style="margin-top:0"></div>
+<div id="pantallaRow" style="display:none;margin-top:8px">
+  <div class="form-row-half">
+    <div class="form-row">
+      <label class="form-label" for="fPantTitulo">Título de la serie o película</label>
+      <input type="text" id="fPantTitulo" placeholder="Solo si no se llama como el libro">
+    </div>
+    <div class="form-row">
+      <label class="form-label" for="fPantEstado">Estado</label>
+      <select id="fPantEstado">
+        <option value="">Automático (según las fechas)</option>
+        <option value="anunciada">Anunciada, sin fecha todavía</option>
+        <option value="emitida">Ya emitida</option>
+      </select>
+    </div>
+    <div class="form-row" style="grid-column:1/-1">
+      <label class="form-label">Estreno</label>
+      <div style="display:grid;grid-template-columns:64px minmax(0,1fr) 84px;gap:6px">
+        <input type="number" id="fPantIniD" placeholder="Día" min="1" max="31" aria-label="Estreno: día">
+        <select id="fPantIniM" aria-label="Estreno: mes"></select>
+        <input type="number" id="fPantIniA" placeholder="Año" min="1950" max="2100" aria-label="Estreno: año">
+      </div>
+    </div>
+    <div class="form-row" data-solo-serie style="grid-column:1/-1">
+      <label class="form-label">Último episodio</label>
+      <div style="display:grid;grid-template-columns:64px minmax(0,1fr) 84px;gap:6px">
+        <input type="number" id="fPantFinD" placeholder="Día" min="1" max="31" aria-label="Último episodio: día">
+        <select id="fPantFinM" aria-label="Último episodio: mes"></select>
+        <input type="number" id="fPantFinA" placeholder="Año" min="1950" max="2100" aria-label="Último episodio: año">
+      </div>
+    </div>
+  </div>
+  <div class="sub-hint" style="color:var(--muted)">Puedes poner solo el año, o mes y año. Si no sabes las fechas pero ya terminó, elige «Ya emitida».</div>
+  <div data-solo-serie>
+    <div class="sub-lbl">Días de emisión</div>
+    <div class="chip-group" id="pantDiasChips" style="margin-top:0"></div>
+  </div>
+  <div class="sub-lbl">Dónde verla <span class="sub-hint">(plataforma o canal · enlace opcional)</span></div>
+  <div id="pantDondeWrap"></div>
+  <button class="btn small" onclick="pantDonde.push({nombre:'',url:''});renderPantDonde()" type="button">+ Añadir plataforma</button>
+</div>
   </div>
 </div>
 <div class="chip-section" id="sec-ediciones">
@@ -1935,8 +1976,8 @@ function setAdminFilter(section) {
   adminFilterSection = section;
   // Reset all pages when section filter changes
   Object.keys(adminPages).forEach(k=>adminPages[k]=1);
-  const chips = {all:'afAll',thais:'afThais',other:'afOther',spanish:'afSpanish',baihee:'afBaihee',asian:'afAsian',african:'afAfrican',wattpad:'afWattpad',radar:'afRadar'};
-  const cls = {thais:'active-thais',other:'active-other',spanish:'active-spanish',baihee:'active-baihee',asian:'active-asian',african:'active-african',wattpad:'active-wattpad',radar:'active-radar'};
+  const chips = {all:'afAll',thais:'afThais',other:'afOther',spanish:'afSpanish',baihee:'afBaihee',asian:'afAsian',african:'afAfrican',wattpad:'afWattpad',radar:'afRadar',sinpantalla:'afSinPantalla'};
+  const cls = {thais:'active-thais',other:'active-other',spanish:'active-spanish',baihee:'active-baihee',asian:'active-asian',african:'active-african',wattpad:'active-wattpad',radar:'active-radar',sinpantalla:'active-spanish'};
   Object.entries(chips).forEach(([key,id]) => {
     const el = document.getElementById(id);
     if(!el) return;
@@ -2009,7 +2050,7 @@ function renderBookList() {
   // Apply search + section filter
   let filtered = books;
   if(searchQ) filtered = filtered.filter(b => (b.title+' '+(b.authors||[]).join(' ')).toLowerCase().includes(searchQ));
-  if(typeof adminFilterSection !== 'undefined' && adminFilterSection !== 'all') filtered = filtered.filter(b => b.source === adminFilterSection);
+  if(typeof adminFilterSection !== 'undefined' && adminFilterSection !== 'all') filtered = filtered.filter(b => adminFilterSection === 'sinpantalla' ? pantSinDatos(b) : b.source === adminFilterSection);
 
   const sections=[
     {key:'thais', icon:'🌸', label:'Libros Thais', cls:'section-header-thais'},
@@ -2115,6 +2156,7 @@ function openEditModal(id) {
   sel.spicy     =b.spicy||0;
   sel.formato   =b.formato||null;
   sel.adaptacion=b.adaptacion||null;
+  pantCargar(b.pantalla);
   sel.sagaName  =b.sagaName||'';
   sel.sagaNum   =b.sagaNum!=null?b.sagaNum:'';
   document.getElementById('fSagaName').value=sel.sagaName;
@@ -2194,6 +2236,7 @@ function clearForm() {
   document.getElementById('dupWarning').classList.remove('show');
   document.getElementById('dupOk').classList.remove('show');
   authors=[];editions=[];
+  pantCargar(null);
   hideAuthorSuggestions(true);
   sel={genres:[],subgenres:[],identidades:[],characters:[],dinamicas:[],tropes:[],spicy:null,rapidez_romance:null,formato:null,adaptacion:null,sagaName:'',sagaNum:'',source:'thais',edad:[],pais_cultura:[],pais_origen:[],content_warnings:[],ambientacion:[],epoca:null,tipo_mundo:null,entornos:[],idioma_original:null};
   setSource('thais');
@@ -2468,6 +2511,7 @@ function renderAllChips() {
   renderChipGroup('warningChips',CONTENT_WARNINGS,'content_warnings',false);
   renderSingleChips('formatoChips',    FORMATOS,    'formato',    'teal');
   renderSingleChips('adaptacionChips', ADAPTACIONES,'adaptacion', 'lavender');
+  renderPantallaRow();
   renderPaisOrigenChips('paisOrigenChips', PAIS_ORIGEN,'pais_origen');
   renderSingleChips('epocaChips',           EPOCAS,           'epoca',            'teal');
   renderSingleChips('tipoMundoChips',       TIPOS_MUNDO,      'tipo_mundo',       'lavender');
@@ -2873,6 +2917,84 @@ function collectUbicaciones(){
   return {data:out};
 }
 
+/* ── EN PANTALLA (serie o película del libro) ──
+   b.pantalla = {titulo, estado, estreno, final, dias, donde}; solo se guardan los campos rellenos.
+   Fechas como texto y con la precisión que se conozca: AAAA, AAAA-MM o AAAA-MM-DD. */
+const PANT_DIAS=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
+const PANT_MESES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+let pantDias=[], pantDonde=[];
+['fPantIniM','fPantFinM'].forEach(id=>{ document.getElementById(id).innerHTML='<option value="">Mes</option>'+PANT_MESES.map((m,i)=>`<option value="${String(i+1).padStart(2,'0')}">${m}</option>`).join(''); });
+function pantSinDatos(b){
+  const p=b.pantalla||{};
+  return (b.adaptacion==='Tiene serie'||b.adaptacion==='Tiene película')&&!p.estreno&&!p.estado;
+}
+function pantCargar(p){
+  p=p||{};
+  document.getElementById('fPantTitulo').value=p.titulo||'';
+  document.getElementById('fPantEstado').value=p.estado||'';
+  [['fPantIni',p.estreno],['fPantFin',p.final]].forEach(([id,f])=>{
+    const [y,m,d]=(f||'').split('-');
+    document.getElementById(id+'A').value=y||'';
+    document.getElementById(id+'M').value=m||'';
+    document.getElementById(id+'D').value=d?+d:'';
+  });
+  pantDias=[...(p.dias||[])];
+  pantDonde=(p.donde||[]).map(x=>({...x}));
+}
+function renderPantallaRow(){
+  const serie=sel.adaptacion==='Tiene serie';
+  document.getElementById('pantallaRow').style.display=(serie||sel.adaptacion==='Tiene película')?'':'none';
+  document.querySelectorAll('#pantallaRow [data-solo-serie]').forEach(el=>{ el.style.display=serie?'':'none'; });
+  document.getElementById('pantDiasChips').innerHTML=PANT_DIAS.map(d=>`<button type="button" class="chip-opt${pantDias.includes(d)?' active lavender':''}" onclick="togglePantDia('${d}')">${d}</button>`).join('');
+  renderPantDonde();
+}
+function togglePantDia(d){
+  pantDias=PANT_DIAS.filter(x=>x===d?!pantDias.includes(d):pantDias.includes(x));
+  renderPantallaRow();
+}
+function renderPantDonde(){
+  document.getElementById('pantDondeWrap').innerHTML=pantDonde.map((x,i)=>`<div class="form-row" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 30px;gap:6px;align-items:center">
+    <input type="text" placeholder="Plataforma o canal" value="${ubEsc(x.nombre)}" oninput="pantDonde[${i}].nombre=this.value">
+    <input type="url" placeholder="https://… (opcional)" value="${ubEsc(x.url)}" oninput="pantDonde[${i}].url=this.value">
+    <button class="edition-del" type="button" aria-label="Quitar plataforma" onclick="pantDonde.splice(${i},1);renderPantDonde()">✕</button>
+  </div>`).join('');
+}
+function pantLeerFecha(id,nombre){
+  const y=document.getElementById(id+'A').value.trim(), m=document.getElementById(id+'M').value, d=document.getElementById(id+'D').value.trim();
+  if(!y&&!m&&!d) return {};
+  if(!/^(19|20)\d\d$/.test(y)) return {error:`${nombre}: falta el año (con cuatro cifras)`};
+  if(!d) return {f:m?y+'-'+m:y};
+  if(!m) return {error:`${nombre}: has puesto el día, pero falta el mes`};
+  if(!/^\d+$/.test(d)||+d<1||+d>new Date(+y,+m,0).getDate()) return {error:`${nombre}: ese día no existe en ese mes`};
+  return {f:y+'-'+m+'-'+d.padStart(2,'0')};
+}
+function collectPantalla(){
+  const serie=sel.adaptacion==='Tiene serie';
+  if(!serie&&sel.adaptacion!=='Tiene película') return {};
+  const ini=pantLeerFecha('fPantIni','Estreno'), fin=serie?pantLeerFecha('fPantFin','Último episodio'):{};
+  if(ini.error||fin.error) return {error:ini.error||fin.error};
+  if(fin.f&&!ini.f) return {error:'Pon también la fecha de estreno (basta con el año)'};
+  // Se comparan solo las partes que tienen las dos fechas
+  const n=Math.min((ini.f||'').length,(fin.f||'').length);
+  if(n&&fin.f.slice(0,n)<ini.f.slice(0,n)) return {error:'El último episodio no puede ser anterior al estreno'};
+  const donde=[];
+  for(const x of pantDonde){
+    const nombre=x.nombre.trim(), url=(x.url||'').trim();
+    if(!nombre&&!url) continue;
+    if(!nombre) return {error:'Dónde verla: falta el nombre de la plataforma'};
+    if(url&&!/^https?:\/\//i.test(url)) return {error:'Dónde verla: el enlace debe empezar por https://'};
+    donde.push(url?{nombre,url}:{nombre});
+  }
+  const o={}, titulo=document.getElementById('fPantTitulo').value.trim(), estado=document.getElementById('fPantEstado').value;
+  if(titulo) o.titulo=titulo;
+  if(estado&&!(estado==='anunciada'&&ini.f)) o.estado=estado; // con fecha de estreno ya no hace falta «anunciada»
+  if(ini.f) o.estreno=ini.f;
+  if(fin.f) o.final=fin.f;
+  if(serie&&pantDias.length) o.dias=[...pantDias];
+  if(donde.length) o.donde=donde;
+  return {data:Object.keys(o).length?o:undefined};
+}
+
 /* ── SAVE / DELETE ── */
 function saveBook() {
   const title=document.getElementById('fTitle').value.trim();
@@ -2880,6 +3002,9 @@ function saveBook() {
   if(!authors.length){openFold('sec-basic');showToast('Añade al menos una autora','error');return;}
   const ubRes=collectUbicaciones();
   if(ubRes.error){openFold('sec-contexto');toggleUbicacion(ubRes.idx,true);showToast(ubRes.error,'error');return;}
+
+  const pantRes=collectPantalla();
+  if(pantRes.error){openFold('sec-formato');showToast(pantRes.error,'error');return;}
 
   const protagonistasOut=collectProtagonistas();
   const bookData={
@@ -2917,6 +3042,7 @@ function saveBook() {
     rapidez_romance: normalizeRapidez(sel.rapidez_romance), // null = sin definir; 0 se conserva como 0
     formato:   sel.formato,
     adaptacion:sel.adaptacion,
+    pantalla:  pantRes.data, // undefined = sin datos: no se escribe en el JSON
     sagaName:  document.getElementById('fSagaName').value.trim()||null,
     sagaNum:   document.getElementById('fSagaNum').value!==''?parseFloat(document.getElementById('fSagaNum').value):null,
     source:    sel.source||'thais',
@@ -3592,10 +3718,11 @@ var TP_CW_KEYS=[
 ];
 function tpWarnings(v,res){
   var n=0;
-  var sv=String(v==null?'':v).replace(/\([^()]*\)/g,' ').replace(/\.\s*$/,'');
+  var propios=CONTENT_WARNINGS.map(function(l){var m=l.match(/\(.*\)/);return m?cleanStr(m[0]):'';}).filter(Boolean);
+  var sv=String(v==null?'':v).replace(/\([^()]*\)/g,function(p){return propios.indexOf(cleanStr(p))>=0?p:' ';}).replace(/\.\s*$/,'');
   sv.split(sv.indexOf(';')>=0?/;/:/,|\sy\s(?=[a-záéíóúñ])/i).forEach(function(it){   /* tabla «Sí/No» → «;»: «Agarrones y tirones de pelo» es una sola */
-    it=it.replace(/\([^)]*\)/g,' ').replace(/\s+/g,' ').replace(/[.\s]+$/,'').trim();
-    if(!it||tpUnspec(it)||/^(ninguna?|sin)\b/i.test(it)) return;
+    it=it.replace(/\s+/g,' ').replace(/[.\s]+$/,'').trim();
+    if(!it||tpUnspec(it)||(!tpExact(it,CONTENT_WARNINGS)&&/^(ninguna?|sin)\b/i.test(it))) return;
     var low=tpNorm(it),found=[],ex=tpExact(it,CONTENT_WARNINGS);
     if(ex) found.push(ex);
     else TP_CW_KEYS.forEach(function(p){if(p[0].test(low)&&CONTENT_WARNINGS.indexOf(p[1])>=0&&found.indexOf(p[1])<0) found.push(p[1]);});
@@ -3780,7 +3907,7 @@ function tpAuthorNames(v){
   return v.split(/\s*[\/;&]\s*|\s+y\s+|\s+and\s+/i).map(function(a){return a.trim();}).filter(function(a){return a&&a.split(/\s+/).length<=5;});
 }
 function tpTitleFrom(v){
-  v=String(v==null?'':v).trim();
+  v=String(v==null?'':v).trim().replace(/\s*\((?=[^)]*(?:t[ií]tulo|portada|[\u0E00-\u0E7F\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]))[^)]*\)$/i,'');
   var m=v.match(/[«“"]([^»”"]{2,})[»”"]/);if(m) return m[1].trim();
   if(/\b(metadatos|identifican?|figura|aparece|indican?)\b/i.test(v)&&v.split(/\s+/).length>6){
     m=v.match(/\bcomo\s+(.+?)\s*$/i);if(m) return m[1].replace(/\.$/,'').trim();
@@ -4016,7 +4143,7 @@ function runTablePaste(text){
   if(!res.detected) return res;
   var unknown=res.unknown;
   var city='',region='',country='',others=[],lugaresGen=[],epocaRow=null,explicitN=null,explicitTotal=null;
-  var foreignUb=[],prot=[],sagaName='',sagaNum='',isbn='',year='',pages='',seccion='',spicyKV=null,periodoTxt='',titleDone=false,origenV='',epubLang=null,noTraduccion=false;
+  var deCiudad=[],foreignUb=[],prot=[],sagaName='',sagaNum='',isbn='',year='',pages='',seccion='',spicyKV=null,periodoTxt='',titleDone=false,origenV='',epubLang=null,noTraduccion=false;
 
   function loc(t){ /* texto libre de "País y localización" */
     var m;
@@ -4119,6 +4246,22 @@ function runTablePaste(text){
   var PROT_NEG=/^(ninguna?|no\b|sin\b|pendiente|provisional)|no\s+se\s+confirma|no\s+determinad|participa|se\s+presenta|aparece|sufic|confirm|opcional|inferid/i;
   function protKV(k,v,raw){
     var m;
+    function nombrada(P,t){var nt=' '+tpNorm(t)+' ';return tpNorm(P.nombre).split(' ').some(function(w){return w.length>=3&&nt.indexOf(' '+w+' ')>=0;});}
+    if(k==='identidades'){ /* «Lesbiana (Nuea y Prin, caps. 9); Femme (Prin, …)» */
+      var alguna=false;
+      v.split(';').forEach(function(seg){
+        var q=seg.match(/^\s*([^(]+?)\s*\(([^,)]*)/),et=q&&tpExact(q[1],IDENTIDADES);
+        if(et) pdOrder.forEach(function(id){var P=pd[id];if(nombrada(P,q[2])){alguna=true;if(P.ident.indexOf(et)<0) P.ident.push(et);}});
+      });
+      return alguna;
+    }
+    if(k==='profesionessecundarias'){ /* «Saeng Nuea: Empresaria. Prin: …»: solo lo que exista en la lista */
+      v.split(/\.\s+|;/).forEach(function(seg){
+        var q=seg.match(/^([^:]+):\s*(.+?)\.?\s*$/),et=q&&(tpExact(q[2],CHARACTERS)||(q[2].split(/\s+/).length<=3&&tpProfCanon(q[2])));
+        if(et) pdOrder.forEach(function(id){var P=pd[id];if(nombrada(P,q[1])) (P.extra=P.extra||[]).push(et);});
+      });
+      return true;
+    }
     if(/^protagonista\d+$/.test(k)){
       if(!tpUnspec(v)) pdGet(k.match(/\d+$/)[0]).nombre=protCleanName(v);
       return false;                                   /* el tratamiento genérico (ship) sigue haciéndose */
@@ -4202,7 +4345,12 @@ function runTablePaste(text){
       (canon.length?canon:parts).forEach(add);  /* «Empresaria y responsable del campamento» → solo Empresaria */
     }
     var done=false,m;
-    if(R.main){ /* «Modelo profesional (Modelo); trainee de idol… (Idol)» → Modelo, Idol */
+    m=String(R.main||'').match(/\bAdmin\s*:\s*([^.;(]+)/i);
+    if(m){
+      (tpExact(m[1],CHARACTERS)?[m[1]]:m[1].split(/,|\s+y\s+/)).forEach(function(x){var e=tpExact(x.trim(),CHARACTERS);if(e) add(e);});
+      done=out.length>0;
+    }
+    if(!done&&R.main){ /* «Modelo profesional (Modelo); trainee de idol… (Idol)» → Modelo, Idol */
       String(R.main).replace(/\(([^)]+)\)/g,function(_,c){c.split(/\s*[\/;,]\s*/).forEach(function(x){var e=tpExact(x.trim(),CHARACTERS);if(e) add(e);});return '';});
       done=out.length>0;
     }
@@ -4242,7 +4390,7 @@ function runTablePaste(text){
     var names=[],any=false;
     pdOrder.slice().sort(function(a,b){var na=/^\d+$/.test(a),nb=/^\d+$/.test(b);return (na&&nb)?(a-b):(na?-1:nb?1:0);}).forEach(function(id){
       var P=pd[id],bin=P.age?tpAgeBin(P.age):(P.catBin||null);
-      protProfResolve(P).forEach(function(x){if(P.prof.indexOf(x)<0) P.prof.push(x);});
+      protProfResolve(P).concat(P.extra||[]).forEach(function(x){if(P.prof.indexOf(x)<0) P.prof.push(x);});
       if(!P.nombre&&!P.prof.length&&!P.ident.length&&!P.age&&!bin) return;
       var ex=null;
       protDraft.forEach(function(x){if(!ex&&P.nombre&&(x.nombre||'').trim().toLowerCase()===P.nombre.toLowerCase()) ex=x;});
@@ -4327,7 +4475,7 @@ function runTablePaste(text){
     if(k.indexOf('orientacion')===0){res.filled+=tpScan(v,IDENTIDADES,sel.identidades);return true;}
     if(/^(pais|paisprincipal|paisdelahistoria|paisdeambientacion|paisdelaambientacion)$/.test(k)){if(!tpUnspec(v)) country=tpHead(v);return true;}
     if(/^(provinciaidentificada|estadoidentificado)$/.test(k)){if(!tpUnspec(v)&&(!region||TP_REG_VAGA.test(region))) region=tpRegionClean(v);return true;} /* la provincia concreta gana a «Norte de Tailandia» */
-    if(/^(estado|region|provincia|estadoprincipal|regionprincipal|regionoestado|regionoestadoprincipal|estadoregion|estadooregion|regionestadooprovincia|regionestadooprovinciaprincipal|regionestadoprovincia|regionestadoprovinciaprincipal)$/.test(k)){if(!tpUnspec(v)) region=tpRegionClean(v);return true;}
+    if(/^(estado|region|provincia|estadoprincipal|regionprincipal|regionoestado|regionoestadoprincipal|estadoregion|estadooregion|regionestadooprovincia|regionestadooprovinciaprincipal|regionestadoprovincia|regionestadoprovinciaprincipal)$/.test(k)){if(!tpUnspec(v)){region=tpRegionClean(v);var pv=TP_REG_VAGA.test(region)&&String(v).match(/provincia\s+de\s+([^,.;(]+)/i);if(pv) region=pv[1].trim();}return true;}
     if(/^(ciudad|ciudadprincipal|ciudaddelahistoria|ciudadidentificada)$/.test(k)){if(!tpUnspec(v)) city=tpHead(v);return true;}
     if(/^otrasciudades/.test(k)&&/mencionad|novisitad/.test(k)) return true; /* «Otras ciudades mencionadas»: no transcurre allí */
     if(/^(otrasciudades|ciudadadicional|ciudadesadicionales|ciudadsecundaria|ciudadessecundarias)/.test(k)){if(tpUnspec(v)) return true;tpPlaceHeads(String(v).indexOf(';')>=0?v:String(v).replace(/,\s+(?=[A-ZÁÉÍÓÚÑ])/g,';')).forEach(function(x){others.push(x);});return true;}
@@ -4346,6 +4494,12 @@ function runTablePaste(text){
     }
     if(/^otras?localizacion/.test(k)){
       var semi=/;/.test(v);
+      if(semi) v=String(v).split(';').filter(function(seg){
+        var q=seg.match(/^(.+,.+?)\s+en\s+([^,]+?)\.?\s*$/);
+        var c=q&&others.filter(function(o){return tpNorm(o)===tpNorm(q[2]);})[0];
+        if(c) q[1].split(/,|\s+y\s+/).forEach(function(x){x=x.trim();if(x) deCiudad.push([c,tpCap(x)]);});
+        return !c;
+      }).join(';');
       v=String(v).replace(/\s+y\s+(otr[oa]s)\s/i,', $1 ');
       if(!semi) v=v.split(/\.\s+/).map(function(f){return f.replace(/^(?:tambi[eé]n\s+)?(?:aparecen?|se\s+mencionan?|destacan?)\s+/i,'').replace(/^tambi[eé]n\s+/i,'');}).join(', ');
       var piezas=[];
@@ -4541,6 +4695,10 @@ function runTablePaste(text){
     else res.notes.push('Sin país, no se añadió: '+o);
   });
   foreignUb.forEach(function(f){addUb(f[0],'',f[1]);});
+  deCiudad.forEach(function(d){
+    var u=mainPais&&addUb(mainPais,'',d[0]);
+    if(u&&u.lugares.indexOf(d[1])<0){u.lugares.push(d[1]);res.filled++;}
+  });
   (function(){ /* sin fila «Sinopsis»: se compone con las filas de la sección «Sinopsis…» hasta el desenlace (sin spoilers) */
     var fs=document.getElementById('fSynopsis');if(!fs||fs.value.trim()) return;
     var parts=[],stop=false;
