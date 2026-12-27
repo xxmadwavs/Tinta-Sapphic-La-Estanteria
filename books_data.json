@@ -189612,5 +189612,229 @@
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": []
+  },
+  {
+    "id": "b_1798363304009_lx7ih",
+    "title": "Todas las veces que te miré demasiado",
+    "authors": [
+      "Lena Beltrán"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81yoB9NFVGL._SL1496_.jpg",
+    "synopsis": "Hay miradas que duran un segundo y otras que tardan años en entenderse.\n\nEste libro habla de todas esas veces en las que una chica te puso nerviosa antes de que supieras por qué.\n\nDe las manos que buscaste sin atreverte.\nDe los primeros besos.\nDe decir mi novia por primera vez.\nDe construir una vida en cosas pequeñas.\nY de aprender a seguir cuando esa vida cambia.\n\nTodas las veces que te miré demasiado recorre el descubrimiento, el deseo, el amor entre mujeres, la intimidad, la pérdida y todo lo que queda después.\n\nUn poemario sáfico ilustrado sobre mirar a otras mujeres hasta acabar reconociéndote a ti misma.",
+    "pages": 133,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea"
+    ],
+    "subgenres": [
+      "Poesía",
+      "Autodescubrimiento",
+      "Coming Out",
+      "Coming of Age",
+      "Queer"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [],
+    "protagonistas": [
+      {
+        "id": "pmy5n2ind8b1",
+        "nombre": "Narradora",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmy5n2ind0ao",
+        "nombre": "Amada",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Lesbian Awakening",
+      "Secret Relationship"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Instituto",
+      "Cafetería"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Alcohol",
+      "Lesbofobia"
+    ],
+    "spicy": 1,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1798363415749_mo08m",
+    "title": "A un paso de ti",
+    "authors": [
+      "Mia J. Hart"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71e7RZJBSOL._SL1500_.jpg",
+    "synopsis": "Katie Holm lleva doce años trabajando en Pike Ostrander y sabe perfectamente lo que quiere: convertirse en socia antes de que su jefe se jubile. Ha dedicado demasiado tiempo y esfuerzo a la agencia como para dejar que nadie se interponga en su camino.\nEntonces llega Annie Navarro desde Nueva York.\nBrillante, encantadora y con una trayectoria que habla por sí sola, Annie parece tener todas las papeletas para conseguir el puesto que Katie lleva tanto tiempo esperando. Y, para complicarlo todo un poco más, Gordon decide que las dos deberán trabajar juntas en la campaña más importante de la agencia.\nEncerradas en una sala de cristal y obligadas a compartir ideas, reuniones y jornadas interminables, Katie descubre que Annie es mucho más que una rival.\nPero enamorarse de alguien con quien compites por tu futuro profesional puede ser una pésima estrategia. Y ninguna de las dos está dispuesta a perder lo que tanto le ha costado conseguir.",
+    "pages": 132,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Familia"
+    ],
+    "identidades": [
+      "Femme"
+    ],
+    "characters": [
+      "Ejecutiva / Directiva"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy5n510b7zm",
+        "nombre": "Maren Holm",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 41
+      },
+      {
+        "id": "pmy5n510b37g",
+        "nombre": "Audrey Navarro",
+        "profesiones": [
+          "Ejecutiva / Directiva"
+        ],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": 41
+      }
+    ],
+    "dinamicas": [
+      "Femme × Femme"
+    ],
+    "tropes": [
+      "Workplace Romance",
+      "Strangers to Lovers",
+      "Rivals to Lovers",
+      "Forced Proximity"
+    ],
+    "edad": [
+      "+40"
+    ],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Port Ellery",
+        "localidad": null,
+        "lugares": [
+          "Edificio Ropewalk (sede de Pike Ostrander)",
+          "Pecera (oficina acristalada compartida",
+          "Sycamore Arms (apartamentos donde vive Audrey)",
+          "Heron Creek (casa de Maren junto al arroyo)",
+          "Salt Ledger (bar frecuentado",
+          "Pell's Crab House (restaurante del Muelle Viejo)",
+          "Callahan Hammock Works (fábrica de hamacas de Shellbank)",
+          "Lamplighter Inn (posada donde se alojan durante la tormenta)",
+          "Muelle de Fenwick",
+          "Muelle Viejo",
+          "Embarcadero de Larkin Point",
+          "Cardinal Research Studios (instalaciones donde realizan una investigación de mercado)",
+          "Faro de Hatcher Island",
+          "Antigua aduana del puerto",
+          "Club náutico de Port Ellery",
+          "Azotea del edificio Ropewalk",
+          "Apartamento de Audrey en los almacenes reformados del Muelle Viejo"
+        ]
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Oficina",
+      "Empresa",
+      "Ciudad",
+      "Isla",
+      "Restaurante",
+      "Viaje"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Alcohol",
+      "Muerte de un Ser Querido"
+    ],
+    "spicy": 3,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
   }
 ]
