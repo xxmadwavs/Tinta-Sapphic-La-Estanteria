@@ -189836,5 +189836,239 @@
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": []
+  },
+  {
+    "id": "b_1798363969479_cqv14",
+    "title": "La tregua de Valdelumbre",
+    "authors": [
+      "Tania Sánchez"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81id+0o1uIL._SL1500_.jpg",
+    "synopsis": "Julia buscaba catorce días de absoluta soledad en una cabaña perdida en la montaña para huir del ruido, de las expectativas familiares y de una ruptura que la dejó vacía. Lo último que esperaba era encontrarse dentro a Lucía: una mujer radiante, amante de los villancicos y de la Navidad, que había reservado exactamente el mismo alojamiento por un error informático. Entre normas de convivencia absurdas, risas imprevistas y un refugio improvisado frente a la chimenea, los muros de control que Julia tardó años en construir empiezan a derrumbarse. Pero cuando el miedo a sentir demasiado amenaza con destruirlo todo, ambas tendrán que decidir si se atreven a caminar sin caparazón o si dejan escapar el amor de sus vidas en una fría y dolorosa despedida.",
+    "pages": 211,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Comedia Romántica",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Navidad",
+      "Autodescubrimiento",
+      "Small Town",
+      "Familia"
+    ],
+    "identidades": [
+      "Butch"
+    ],
+    "characters": [
+      "Empleada",
+      "Escritora",
+      "Ilustradora / Dibujante"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy5nexl0wdk",
+        "nombre": "Julia",
+        "profesiones": [],
+        "identidades": [],
+        "edad": 34
+      },
+      {
+        "id": "pmy5nexl04lx",
+        "nombre": "Lucía Hurtado",
+        "profesiones": [
+          "Ilustradora / Dibujante"
+        ],
+        "identidades": [
+          "Butch"
+        ],
+        "edad": 32
+      }
+    ],
+    "dinamicas": [
+      "Grumpy × Sunshine",
+      "Fría × Cálida"
+    ],
+    "tropes": [
+      "Forced Proximity",
+      "Strangers to Lovers",
+      "Opposites Attract"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [],
+    "ubicaciones": [],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Pueblo pequeño",
+      "Ciudad",
+      "Empresa",
+      "Oficina",
+      "Viaje",
+      "Campo"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Alcohol",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)"
+    ],
+    "spicy": 3,
+    "rapidez_romance": 4,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "radar",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
+  },
+  {
+    "id": "b_1798364016913_274wa",
+    "title": "Una Navidad para entenderte",
+    "authors": [
+      "Mónica Benítez"
+    ],
+    "year": 2026,
+    "cover": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71gkSfcnz3L._SL1500_.jpg",
+    "synopsis": "Briar Larsen no espera que la quieran.\nEs autista, directa e incapaz de fingir ser alguien que no es. No entiende las normas sociales, detesta los cambios inesperados y jamás ha sido la primera elección de nadie.\n\nRachel Maddox es viuda después de sobrevivir a la peor llamada de su vida hace cinco años.\nDesde entonces vive sola con su hija y se ha dedicado a hacer lo único que sabe: trabajar, cuidar de Lucy y no pensar demasiado en el futuro.\nHasta que se muda y la niña decide cruzar el jardín.\n\nUna amistad improbable acaba convirtiéndose en algo que ninguna de las dos sabe cómo manejar. Porque Rachel no estaba lista para sentir de nuevo y Briar no estaba preparada para descubrir cuánto puede doler tener esperanza.\n\nUna teme no ser suficiente, la otra querer a alguien y volver a perderlo.",
+    "pages": 335,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Drama"
+    ],
+    "subgenres": [
+      "Autodescubrimiento",
+      "Familia",
+      "Navidad"
+    ],
+    "identidades": [],
+    "characters": [
+      "Doctora / Médica"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmy5nhh2vkjq",
+        "nombre": "Briar Larsen",
+        "profesiones": [],
+        "identidades": [],
+        "edad": null
+      },
+      {
+        "id": "pmy5nhh2wnm2",
+        "nombre": "Rachel Maddox",
+        "profesiones": [
+          "Doctora / Médica"
+        ],
+        "identidades": [],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Introvertida × Extrovertida",
+      "Fría × Cálida"
+    ],
+    "tropes": [
+      "Strangers to Lovers"
+    ],
+    "edad": [],
+    "pais_cultura": [
+      "Estados Unidos"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": [
+          "Barrio residencial donde viven Briar y Rachel",
+          "Casas contiguas de ambas protagonistas",
+          "Jardín compartido entre las propiedades",
+          "Oficina de la multinacional donde trabaja Briar",
+          "Hospital donde trabaja Rachel",
+          "Consulta de Camile",
+          "Colegio de Lucy",
+          "Parque infantil",
+          "Casa de Dorothy",
+          "Vivienda de Ruth",
+          "Casa de Claire",
+          "Centro comercial",
+          "Cafetería y restaurante",
+          "Cementerio improvisado en el jardín de Briar"
+        ]
+      },
+      {
+        "pais": "Estados Unidos",
+        "region": null,
+        "ciudad": "Walter",
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [
+      "Ciudad",
+      "Oficina",
+      "Empresa",
+      "Hospital",
+      "Viaje",
+      "Cafetería",
+      "Restaurante"
+    ],
+    "idioma_original": "Español",
+    "pais_origen": null,
+    "ambientacion": [],
+    "content_warnings": [
+      "Alcohol",
+      "Conflictos Familiares",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "Maltrato / Muerte de Animal",
+      "Contenido Adulto (R18)"
+    ],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "spanish",
+    "traduccion": null,
+    "editions": [],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": []
   }
 ]
