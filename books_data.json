@@ -112427,51 +112427,33 @@
     "wattpad": null,
     "ship": [],
     "genres": [
-      "Contemporánea",
-      "Fantasía",
-      "Fantasía Urbana",
-      "Romance",
       "Gótico",
+      "Romance",
+      "Fantasía",
       "Histórica",
-      "Drama",
-      "Horror",
-      "Aventura",
-      "Ciencia Ficción",
-      "Comedia Romántica",
-      "Dark Academia",
-      "Distopía",
       "Misterio",
-      "Psicológico",
-      "Paranormal",
-      "Juvenil",
+      "Drama",
       "New Adult"
     ],
     "subgenres": [
       "Magia",
-      "Omegaverse",
-      "Poliamor",
-      "Dark Romance",
-      "Coming of Age",
-      "Bisexual",
-      "BDSM",
-      "Bullying",
-      "Crimen",
-      "Feminismo",
-      "Interracial",
-      "Mafia",
-      "Música",
-      "Poesía",
-      "Navidad",
-      "Small Town",
-      "Viaje en el Tiempo",
-      "Universidad"
+      "Sobrenatural",
+      "Autodescubrimiento",
+      "Familia",
+      "Viaje en el Tiempo"
     ],
     "identidades": [
-      "Femme"
+      "Femme",
+      "Lesbiana",
+      "Introvertida",
+      "Nerd",
+      "Ice Queen",
+      "Grumpy"
     ],
     "characters": [
       "Bruja",
-      "Empleada"
+      "Empleada",
+      "Realeza"
     ],
     "protagonistas": [
       {
@@ -112496,6 +112478,33 @@
           "Femme"
         ],
         "edad": null
+      },
+      {
+        "id": "pmy8i4k5xw49",
+        "nombre": "Mina , hija del duque de Schwartzstein",
+        "profesiones": [
+          "Realeza"
+        ],
+        "identidades": [
+          "Femme",
+          "Lesbiana",
+          "Introvertida",
+          "Nerd"
+        ],
+        "edad": 20
+      },
+      {
+        "id": "pmy8i4k5y7cu",
+        "nombre": "Holda von Hohenfel, la Bruja",
+        "profesiones": [
+          "Bruja"
+        ],
+        "identidades": [
+          "Femme",
+          "Ice Queen",
+          "Grumpy"
+        ],
+        "edad": 416
       }
     ],
     "dinamicas": [
@@ -112535,27 +112544,81 @@
       "Vacation Romance",
       "Roommates",
       "Bodyguard / VIP",
-      "Reencarnación"
+      "Reencarnación",
+      "Strangers to Lovers",
+      "Stranded Together"
     ],
-    "edad": [],
-    "pais_cultura": [],
-    "ubicaciones": [],
+    "edad": [
+      "New Adult (18–24)",
+      "Inmortal (+100)"
+    ],
+    "pais_cultura": [
+      "Alemania"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Alemania",
+        "region": "Ducado de Schwartzstein",
+        "ciudad": "Blumwald",
+        "localidad": null,
+        "lugares": [
+          "Castillo de la Bruja",
+          "Torre de la rueca",
+          "Estudio de Holda",
+          "Jardín amurallado",
+          "Sala de verano",
+          "Bosque y montañas",
+          "Palacio de Verano",
+          "Catedral de Blumwald",
+          "Casa de los Hässler",
+          "Tumba de la madre de Mina"
+        ]
+      }
+    ],
     "epoca": "Histórica",
     "periodo": "Siglo XIX, en un contexto histórico inspirado en la unificación alemana.",
-    "tipo_mundo": "Fantasía",
+    "tipo_mundo": "Realista con elementos sobrenaturales",
     "entornos": [
       "Pueblo pequeño",
       "Palacio",
-      "Ciudad"
+      "Ciudad",
+      "Campo"
     ],
-    "idioma_original": null,
+    "idioma_original": "Inglés",
     "pais_origen": [
       "Reino Unido"
     ],
     "ambientacion": [],
-    "content_warnings": [],
+    "content_warnings": [
+      "Abandono",
+      "Abuso de Poder",
+      "Abuso Emocional / Gaslighting",
+      "Abuso Infantil",
+      "Alcohol",
+      "Ansiedad / Ataques de Pánico",
+      "Autolesión",
+      "Conflictos Familiares",
+      "Contenido Adulto (R18)",
+      "Depresión",
+      "Disociación",
+      "Distanciamiento Familiar / Rechazo",
+      "Ideación Suicida",
+      "Maltrato / Muerte de Animal",
+      "Maltrato Físico",
+      "Manipulación Psicológica",
+      "Misoginia",
+      "Muerte",
+      "Muerte de un Ser Querido",
+      "PTSD / Trauma",
+      "Relación Tóxica",
+      "Secuestro / Cautiverio",
+      "Suicidio / Intento de Suicidio",
+      "Trauma Mental",
+      "Violencia Gráfica",
+      "Violencia sobre Personajes Secundarios"
+    ],
     "spicy": 3,
-    "rapidez_romance": null,
+    "rapidez_romance": 2,
     "formato": null,
     "adaptacion": null,
     "sagaName": null,
@@ -160610,135 +160673,6 @@
     "spine_color": "#b3b2cb"
   },
   {
-    "id": "b_1792053659651_exg67",
-    "title": "Like Wife Khun Sam",
-    "authors": [
-      "Chao Fa Phraya Fon"
-    ],
-    "year": 2022,
-    "cover": "https://cdn-local.mebmarket.com/meb/server1/191128/Thumbnail/book_detail_large.gif?3",
-    "synopsis": "El señor Sam de los rumores no se parece mucho al de verdad. Ella parece… un poco coqueta, ¿no?\n.\n.\nDos grandes familias muy conocidas están a punto de dar una buena noticia.\n\nEste rumor tan extendido parece bastante cierto.\n\nPorque se han filtrado unas fotos en las que se ve a las dos grandes familias firmando un acuerdo de alianza.\n\nMuchos sienten lástima por la joven de la familia Zhang.\n\nDicen que casarse con el señor San no es diferente a ser un cisne con el ala rota.\n\n\n\n«¿Qué opinas de los rumores sobre ti antes de casarte con la hija de la familia Zhang?»\n«No tengo respuesta».\n«¿Eso significa que la señorita Zhang será una cisne con el ala rota?»\n«¿Acaso tengo alas?»",
-    "pages": 373,
-    "isbn": null,
-    "wattpad": null,
-    "ship": [],
-    "genres": [
-      "Romance",
-      "Contemporánea",
-      "Comedia Romántica"
-    ],
-    "subgenres": [
-      "Mafia"
-    ],
-    "identidades": [
-      "Femme",
-      "Masc"
-    ],
-    "characters": [
-      "Empresaria",
-      "CEO"
-    ],
-    "protagonistas": [
-      {
-        "id": "pmvr6m15swmb",
-        "nombre": "Samkarat",
-        "profesiones": [
-          "Empresaria"
-        ],
-        "identidades": [
-          "Masc"
-        ],
-        "edad": null
-      },
-      {
-        "id": "pmvr6m15ss2l",
-        "nombre": "Klin-Ai",
-        "profesiones": [],
-        "identidades": [
-          "Femme"
-        ],
-        "edad": null
-      }
-    ],
-    "dinamicas": [
-      "Masc × Femme",
-      "Protectora × Delicada"
-    ],
-    "tropes": [
-      "Arranged Marriage",
-      "Unrequited Love",
-      "Friends to Lovers"
-    ],
-    "edad": [
-      "25–39"
-    ],
-    "pais_cultura": [
-      "Tailandia",
-      "China",
-      "Japón"
-    ],
-    "ubicaciones": [
-      {
-        "pais": "Tailandia",
-        "region": null,
-        "ciudad": null,
-        "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "Japón",
-        "region": null,
-        "ciudad": null,
-        "localidad": null,
-        "lugares": []
-      },
-      {
-        "pais": "China",
-        "region": null,
-        "ciudad": null,
-        "localidad": null,
-        "lugares": []
-      }
-    ],
-    "epoca": "Contemporánea",
-    "periodo": null,
-    "tipo_mundo": "Realista",
-    "entornos": [],
-    "idioma_original": "Tailandés",
-    "pais_origen": [
-      "Tailandia"
-    ],
-    "ambientacion": [],
-    "content_warnings": [],
-    "spicy": 4,
-    "rapidez_romance": 3,
-    "formato": null,
-    "adaptacion": null,
-    "sagaName": null,
-    "sagaNum": null,
-    "source": "radar",
-    "traduccion": null,
-    "editions": [
-      {
-        "lang": "TH",
-        "store": "MEB",
-        "url": "https://www.mebmarket.com/ebook-191128-%E0%B8%94%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A0%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%AA%E0%B8%B2%E0%B8%A1"
-      }
-    ],
-    "saficlub": false,
-    "safi_categories": [],
-    "thaiclub": false,
-    "thai_categories": [],
-    "publicar_desde": null,
-    "radar_llega": "2026-12-28",
-    "radar_destino": "thais",
-    "canal_rec": false,
-    "canal_month": null,
-    "my_rec": false,
-    "my_rec_categories": [],
-    "spine_color": "#6e7847"
-  },
-  {
     "id": "b_1792055621326_p6bb3",
     "title": "The Forbidden Dance",
     "authors": [
@@ -190120,5 +190054,132 @@
     "canal_month": null,
     "my_rec": false,
     "my_rec_categories": []
+  },
+  {
+    "id": "b_1792053659651_exg67",
+    "title": "Like Wife Khun Sam",
+    "authors": [
+      "Chao Fa Phraya Fon"
+    ],
+    "year": 2022,
+    "cover": "https://cdn-local.mebmarket.com/meb/server1/191128/Thumbnail/book_detail_large.gif?3",
+    "synopsis": "El señor Sam de los rumores no se parece mucho al de verdad. Ella parece… un poco coqueta, ¿no?\n.\n.\nDos grandes familias muy conocidas están a punto de dar una buena noticia.\n\nEste rumor tan extendido parece bastante cierto.\n\nPorque se han filtrado unas fotos en las que se ve a las dos grandes familias firmando un acuerdo de alianza.\n\nMuchos sienten lástima por la joven de la familia Zhang.\n\nDicen que casarse con el señor San no es diferente a ser un cisne con el ala rota.\n\n\n\n«¿Qué opinas de los rumores sobre ti antes de casarte con la hija de la familia Zhang?»\n«No tengo respuesta».\n«¿Eso significa que la señorita Zhang será una cisne con el ala rota?»\n«¿Acaso tengo alas?»",
+    "pages": 373,
+    "isbn": null,
+    "wattpad": null,
+    "ship": [],
+    "genres": [
+      "Romance",
+      "Contemporánea",
+      "Comedia Romántica"
+    ],
+    "subgenres": [
+      "Mafia"
+    ],
+    "identidades": [
+      "Femme",
+      "Masc"
+    ],
+    "characters": [
+      "Empresaria",
+      "CEO"
+    ],
+    "protagonistas": [
+      {
+        "id": "pmvr6m15swmb",
+        "nombre": "Samkarat",
+        "profesiones": [
+          "Empresaria"
+        ],
+        "identidades": [
+          "Masc"
+        ],
+        "edad": null
+      },
+      {
+        "id": "pmvr6m15ss2l",
+        "nombre": "Klin-Ai",
+        "profesiones": [],
+        "identidades": [
+          "Femme"
+        ],
+        "edad": null
+      }
+    ],
+    "dinamicas": [
+      "Masc × Femme",
+      "Protectora × Delicada"
+    ],
+    "tropes": [
+      "Arranged Marriage",
+      "Unrequited Love",
+      "Friends to Lovers"
+    ],
+    "edad": [
+      "25–39"
+    ],
+    "pais_cultura": [
+      "Tailandia",
+      "China",
+      "Japón"
+    ],
+    "ubicaciones": [
+      {
+        "pais": "Tailandia",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "Japón",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      },
+      {
+        "pais": "China",
+        "region": null,
+        "ciudad": null,
+        "localidad": null,
+        "lugares": []
+      }
+    ],
+    "epoca": "Contemporánea",
+    "periodo": null,
+    "tipo_mundo": "Realista",
+    "entornos": [],
+    "idioma_original": "Tailandés",
+    "pais_origen": [
+      "Tailandia"
+    ],
+    "ambientacion": [],
+    "content_warnings": [],
+    "spicy": 4,
+    "rapidez_romance": 3,
+    "formato": null,
+    "adaptacion": null,
+    "sagaName": null,
+    "sagaNum": null,
+    "source": "thais",
+    "traduccion": null,
+    "editions": [
+      {
+        "lang": "TH",
+        "store": "MEB",
+        "url": "https://www.mebmarket.com/ebook-191128-%E0%B8%94%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A0%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%AA%E0%B8%B2%E0%B8%A1"
+      }
+    ],
+    "saficlub": false,
+    "safi_categories": [],
+    "thaiclub": false,
+    "thai_categories": [],
+    "publicar_desde": null,
+    "canal_rec": false,
+    "canal_month": null,
+    "my_rec": false,
+    "my_rec_categories": [],
+    "spine_color": "#6e7847"
   }
 ]
